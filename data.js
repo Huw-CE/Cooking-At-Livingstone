@@ -11023,6 +11023,1170 @@ SALSA ROMESCO
 3. Place a layer of fresh fig leaves directly onto the clean barbecue grill grate. Arrange the sardines on top of the fig leaves and cover with another layer of fig leaves.
 4. Grill over the hot coals for 3 minutes, then carefully flip the leaves and sardines together and cook for another 2-3 minutes until the fish is cooked through and aromatic.
 5. Transfer the sardines to a platter, discard the charred fig leaves, drizzle with extra virgin olive oil, and serve hot with charred lemon halves for squeezing.`
+  },
+  {
+    id: 328,
+    title: "Chocolate Mousse Tart with Ginger-Poached Pears",
+    author: "Helen Goh",
+    book: "Baking and the Meaning of Life",
+    serves: "6–8",
+    time: "1 hr 45 mins plus chilling",
+    category: "Dessert",
+    ingredients: [
+      "Chocolate pastry:",
+      "265 g plain flour, plus extra for dusting",
+      "100 g icing sugar",
+      "35 g unsweetened cocoa powder (preferably Dutch-processed)",
+      "¼ teaspoon fine sea salt",
+      "200 g unsalted butter, cold and cut into roughly 10 pieces, plus extra, softened, for greasing",
+      "1 egg yolk",
+      "20 ml water, ice-cold",
+      "1 teaspoon vanilla extract",
+      "Ginger-poached pears:",
+      "220 g demerara (or caster) sugar",
+      "juice and peel of 1 small lemon",
+      "1 cinnamon stick",
+      "60 g fresh ginger, sliced",
+      "750 ml water",
+      "3 ripe small pears, peeled, quartered and cored",
+      "Chocolate mousse filling:",
+      "200 g dark chocolate (about 70% cocoa), roughly chopped",
+      "150 g unsalted butter, diced",
+      "3 large eggs",
+      "50 g caster sugar",
+      "To finish:",
+      "dolloping cream, to serve"
+    ],
+    method: `1. To make the pastry, place the flour, icing sugar, cocoa powder and salt in a food processor and pulse a few times to combine. Add the butter and process until the mixture is the consistency of crumbs. In a separate bowl, lightly whisk together the egg yolk, water and vanilla and add this to the dough crumbs, then pulse until the mix just comes together.
+
+2. Tip the dough out onto a lightly floured work surface – it will be slightly soft and tacky to the touch. Dust your hands lightly with flour and pat the dough into a ball, then divide it in two. Wrap each half loosely in plastic wrap and press gently to form 2 flattish discs. You will only be using one disc for this recipe – refrigerate this for at least 1 hour (and up to 3 days) before using. Freeze the other disc for another time.
+
+3. To poach the pears, combine all the ingredients except the pears in a small but deep saucepan and place over medium–high heat. Bring to a boil, then reduce the heat and simmer for 5 minutes. Lower the pears into the simmering syrup and cover with a piece of baking paper. Place a small heatproof plate on top to keep the pears submerged and lower the heat to medium–low. Cook the pears until just tender, 15–20 minutes depending on their size and ripeness. Remove the pan from the heat, then lift the pears out with a slotted spoon and transfer to a plate to cool.
+
+4. To reduce the poaching liquid to a syrup, remove all but 250 ml of the liquid from the pan (dilute this excess with sparkling water for a refreshing drink), then return the pan to the stove. Boil the liquid over high heat (I like to keep the aromatics in) for 6–7 minutes, until it develops a syrupy consistency. Remove from the heat and set aside to glaze the warm tart later.
+
+5. To line the tart shell, use butter to lightly grease the base and sides of a 23 x 3.5 cm tart tin with a removable base. Remove the pastry from the fridge. If it has been in the fridge for more than an hour, allow it to rest at room temperature for a few minutes. Tap the pastry with a rolling pin to soften it slightly before rolling out to about 4 mm thick. Roll the pastry up around the floured rolling pin, then carefully unroll it over the tin. Using your thumb, gently press the pastry into the edges of the tin and trim the overhang with a small metal spatula. Chill in the fridge for about 30 minutes (and up to 1 day ahead).
+
+6. When you are ready to blind-bake the pastry, preheat the oven to 180°C fan-forced. Remove the tart case from the fridge and line it with a large piece of baking paper. Fill with baking beans, then place the tart case onto a baking tray and onto the middle rack of the oven. Bake for 20 minutes, then remove from the oven, scoop out the baking beans and remove the baking paper. Return the tart (still on the baking tray) to the oven for another 10 minutes, until the base is cooked. Remove from the oven (leave the oven on) and set aside.
+
+7. Meanwhile, blot the excess syrup from the pears using paper towel. Leaving the pears intact at the tip, cut each into thin slices, then leave them on the chopping board.
+
+8. Next, make the chocolate mousse filling. Place the chocolate and butter in a large heatproof bowl over a saucepan of simmering water, making sure the base of the bowl is not touching the water. Stir occasionally until melted, then remove from the heat and set aside to cool for about 10 minutes.
+
+9. Place the eggs and sugar in the bowl of an electric mixer fitted with the whisk attachment and beat on high speed for about 10 minutes, until the mixture is very pale, thick and foamy and has tripled in volume. Remove the bowl from the machine and, using a large slotted spoon or hand-held whisk, gently fold one-third of the egg and sugar mix into the melted chocolate and butter. Gently fold in the rest of the mixture until thoroughly combined, then scrape the chocolate mousse into the tart case. Take care not to knock out the air you've worked so hard to create!
+
+10. Now place the pears on top of the mousse: using a small metal spatula, pick up one of the sliced pears and gently lay it on top of the mousse, fanning the slices out slightly. Repeat with the remaining pears until the tart is covered, then bake for about 30 minutes, until just set. To test, gently tap the centre of the tart with your fingers – it should feel set, but not too firm.
+
+11. Remove the tart from the oven and place onto a wire rack. While still warm, brush the pears gently with the reduced poaching liquid. When the tart has cooled down, remove it from the tin and transfer to a plate. Serve with a dollop of cream on the side.
+
+Preparation Tips:
+
+The chocolate pastry can be made up to 3 days ahead and kept refrigerated.
+
+The pears can be poached a day ahead and refrigerated until ready to bake.`
+  },
+  {
+    id: 329,
+    title: "Pistachio & Dried Sour Cherry Scrolls",
+    author: "Helen Goh",
+    book: "Baking and the Meaning of Life",
+    serves: "Makes 12",
+    time: "1 hr 30 mins plus overnight proving",
+    category: "Baking",
+    ingredients: [
+      "Pistachio paste:",
+      "150 g raw, shelled and unsalted pistachios",
+      "120 g caster sugar",
+      "2 tablespoons water",
+      "1 tablespoon neutral oil",
+      "⅛ teaspoon flaky sea salt",
+      "150 g white chocolate, roughly chopped",
+      "¼ teaspoon almond extract (optional, but recommended)",
+      "Milk bun dough:",
+      "280 ml full-cream milk",
+      "550 g plain flour",
+      "1¼ teaspoons active dried yeast",
+      "30 g caster sugar",
+      "1 teaspoon fine sea salt",
+      "2 eggs",
+      "50 g unsalted butter, softened, plus extra for greasing",
+      "150 g dried sour cherries, roughly chopped if they are large (or dried cranberries or currants)",
+      "350 g pistachio paste (see recipe opposite, or store-bought; see Preparation tip)",
+      "Lemon cream cheese icing:",
+      "160 g cream cheese, chopped into chunks if firm",
+      "finely grated zest of 1 small lemon",
+      "200 g icing sugar, sifted",
+      "1 teaspoon vanilla extract",
+      "To finish:",
+      "finely chopped pistachios, for sprinkling"
+    ],
+    method: `1. If making the pistachio paste, follow the recipe below at least a day before commencing the rest of this recipe. The paste will need this time to firm up so it's easier to spread.
+
+2. Preheat the oven to 120°C fan-forced. Spread the pistachios on a baking tray lined with baking paper and place the tray in the oven while making the caramel. The aim here is not to toast the nuts but merely to warm them so they can be folded more easily into the caramel.
+
+3. Combine the sugar and water in a small saucepan and stir over low heat until the sugar dissolves. Increase the heat to medium and bring the syrup to a boil. Do not stir the syrup, but swirl the pan gently a few times. Continue to simmer for about 4–5 minutes, until the mixture forms a honey-coloured caramel. Remove the nuts from the oven and tip them into the caramel, then return the baking paper to the tray. Stir to coat the nuts, then scrape the pistachio caramel back onto the lined tray. Using a spatula, spread out into a single layer and leave for about 30 minutes to harden.
+
+4. When the praline has hardened, use a rolling pin to bash it into rough pieces, then transfer to a food processor. Process until the mixture goes from a coarse powder to a rough paste – this will take 5–10 minutes depending on the strength of the machine. Stop every so often to scrape the sides. Add the oil and salt and continue to blitz until smooth and runny, about 5 minutes. Leave the mix in the food processor and set aside.
+
+5. Melt the white chocolate in a small heatproof bowl over a saucepan of just-simmering water, making sure the base of the bowl is not touching the water. Stir the chocolate occasionally to evenly melt, then scrape it into the food processor with the pistachio paste and almond extract (if using). Process for about 3 minutes, until smooth, then transfer to a clean jar.
+
+6. To make the bun dough, combine 100 ml of the milk and 20 g of the flour in a small saucepan over medium–low heat. Cook, whisking continually, until a thick paste forms. Remove from the heat, scrape the paste into a small bowl and cool to room temperature.
+
+7. Warm the remaining 180 ml of milk in the same saucepan over medium–low heat. When lukewarm, remove from the heat, add the yeast and set aside for 5 minutes.
+
+8. Meanwhile, place the remaining 530 g of flour and the sugar and salt in the bowl of an electric mixer. Use a hand whisk to combine, then add the eggs, yeast mixture and the cooled flour paste. Attach the dough hook and beat on medium–low speed for about 2 minutes, scraping the bowl down with a spatula once or twice to ensure the dough is evenly mixed. Add the butter, about a tablespoon at a time, then increase the speed to medium and beat for another 2 minutes. The dough will begin to leave the side of the bowl and wind itself up the dough hook. Scrape down the hook and the side of the bowl and continue to beat for another minute or two.
+
+9. Reduce the speed to low and add the sour cherries. Knead for a few seconds to incorporate, then transfer the dough into a buttered bowl. Cover and set aside in a warm place for 20–30 minutes to activate the yeast, then refrigerate overnight.
+
+10. When the dough has doubled in size and is ready to be baked, line a baking tray (about 30 x 20 cm) with baking paper.
+
+11. Remove the dough from the fridge and scrape it out onto a lightly floured work surface. Roll out into a rectangle 50 x 30 cm with the long side closest to you, stretching and pulling it to size if necessary. Spread the pistachio paste over the rectangle, leaving a 1 cm border all around.
+
+12. Starting from the long side, roll the dough into a sausage. Gently squeeze or pull the roll to coax it to an even thickness. With the seam-side down, trim the ends, then cut the roll into 12 equal scrolls, 4–5 cm thick. Arrange the scrolls on the tray in a 4 x 3 arrangement, close together (but not touching), then cover and leave in a warm place to prove until almost doubled in size – 60–90 minutes.
+
+13. Preheat the oven to 180°C fan-forced. Bake the scrolls for about 25 minutes until golden brown.
+
+14. While the buns are in the oven, prepare the icing. Place the cream cheese and lemon zest in the bowl of an electric mixer fitted with the paddle attachment and beat on medium–high speed until light and creamy. Add the sifted icing sugar and the vanilla extract and beat on medium–low speed until smooth.
+
+15. Remove the scrolls from the oven and leave to stand for about 10 minutes before spooning the icing over the top and sprinkling with chopped pistachios. Allow the buns to cool for about 30 minutes, then gently tear them apart to serve.
+
+Preparation Tips:
+
+I include a recipe here for pistachio paste (which should be made at least a day and up to a week ahead of the buns), but it is increasingly available in specialist stores and some supermarkets, and you can absolutely use the store-bought option. Buy one that is sweetened and creamy, rather than the pure nut paste (you'll need around 350 g for this recipe). The milk bun dough has little sugar, and the bun is all the more delicious when the filling has some sweetness and creamy luxury.
+
+The dough is much easier to work with if chilled, so after an initial rest at room temperature, place it in the fridge to slowly prove overnight.`
+  },
+  {
+    id: 330,
+    title: "Dutch Baby Pancake with Mortadella & Rocket",
+    author: "Helen Goh",
+    book: "Baking and the Meaning of Life",
+    serves: "4–6",
+    time: "40 mins",
+    category: "Breakfast",
+    ingredients: [
+      "75 g plain flour",
+      "20 g parmesan cheese, finely grated, plus extra, shaved, for topping",
+      "¼ teaspoon fine sea salt",
+      "⅛ teaspoon freshly cracked black pepper",
+      "2 large eggs",
+      "125 ml full-cream milk",
+      "15 g unsalted butter",
+      "2 teaspoons olive oil",
+      "30 g rocket leaves",
+      "olive oil and lemon juice, to dress the rocket",
+      "4 thin slices edam cheese (about 60 g)",
+      "4 large slices mortadella (about 60 g)"
+    ],
+    method: `1. Whisk the flour, parmesan, salt and pepper in a medium mixing bowl and make a well in the centre. Crack the eggs into the well, whisk to break them up, then slowly add the milk. Continue to whisk, gradually drawing in the flour until the mixture is smooth. Transfer the batter to a jug, cover and refrigerate until ready to bake (it can be kept in the fridge for up to 2 days).
+
+2. Preheat the oven to 190°C fan-forced and place a large, deep ovenproof frying pan, about 25 cm in diameter, into the oven to heat up for about 5 minutes. Meanwhile, take the batter out of the fridge and stir well.
+
+3. Remove the empty pan from the oven and add the butter and olive oil. Swirl the pan until the butter has melted, then return it to the oven. Pull the oven rack out slightly, then carefully pour the batter into the pan all at once. Push the rack back into the oven and bake for about 25 minutes, until the pancake is golden brown and puffed up.
+
+4. Meanwhile, dress the rocket leaves lightly with olive oil and lemon juice.
+
+5. When the pancake is cooked, lift it out of the pan with a spatula and slide it onto a large plate. Drape the slices of cheese on the base of the pancake, followed by the slices of mortadella. Top with the dressed rocket leaves and shave extra parmesan cheese all over. Serve immediately.
+
+Preparation Tips:
+
+Have the pan very hot before pouring the batter in – this is key to the pancake's impressive rise.
+
+Have your toppings ready to go as soon as the pancake comes out of the oven because it will deflate almost immediately. While that doesn't affect the taste or texture, you won't want to miss the gasps when your guests see that glorious puffed-up pancake emerge.`
+  },
+  {
+    id: 331,
+    title: "Plum & Pistachio Bars",
+    author: "Helen Goh",
+    book: "Baking and the Meaning of Life",
+    serves: "Makes 8",
+    time: "1 hr 30 mins plus chilling",
+    category: "Baking",
+    ingredients: [
+      "Pastry base:",
+      "300 g plain flour, plus extra for dusting",
+      "90 g icing sugar",
+      "¼ teaspoon fine sea salt",
+      "200 g unsalted butter, cold, cut into cubes",
+      "1 large egg yolk",
+      "20 ml water, ice-cold",
+      "Plum and pistachio filling:",
+      "80 g self-raising flour",
+      "½ teaspoon baking powder",
+      "¼ teaspoon fine sea salt",
+      "150 g unsalted butter, softened",
+      "150 g caster sugar",
+      "zest of 1 lemon",
+      "3 eggs",
+      "40 g ground almonds",
+      "40 g ground pistachios",
+      "¼ teaspoon almond extract (optional)",
+      "6 small red plums, de-stoned, each cut into 6 wedges/slices",
+      "To finish:",
+      "icing sugar, for dusting"
+    ],
+    method: `1. To make the pastry, combine the flour, icing sugar and salt in a food processor. Process for a few seconds, then add the butter and pulse a few times until the mixture is the consistency of crumbs. Lightly whisk together the egg yolk and water, then add this to the mix, pulsing just to combine.
+
+2. Tip the dough out onto a lightly floured work surface – it will be quite soft and slightly sticky. Dust your hands lightly with flour, pat the dough to form a ball, then divide it in two. Wrap each half loosely in plastic wrap and press gently to form 2 flattish discs. You will only be using one disc for this recipe – refrigerate for at least 1 hour (and up to 3 days) before using. Freeze the other for another time.
+
+3. Meanwhile, line the base and sides of a 20 cm square cake tin, ideally with a removable base, with baking paper. If your tin doesn't have a removable base, extend the baking paper 5 cm over the side of the tin; this will help with removing the cake later.
+
+4. Remove the pastry from the fridge. If it has been in the fridge for longer than 1 hour, allow it to rest at room temperature for a few minutes. Tap the pastry with a rolling pin to soften it slightly before rolling it out to 4 mm thick. Place the cake tin on the pastry to use as a guide to cut out a 20 cm square. Using your rolling pin to help lift the square, gently lower it into the base of the tin and prick it all over with a fork. Refrigerate for 30 minutes. Meanwhile, preheat the oven to 180°C fan-forced.
+
+5. Bake the pastry base for 15–17 minutes or until golden brown. Remove from the oven and set aside to cool slightly. Reduce the oven temperature to 160°C fan-forced.
+
+6. To make the filling, sift the flour, baking powder and salt into a medium bowl. Place the butter, caster sugar and lemon zest in the bowl of an electric mixer fitted with the paddle attachment and beat on medium speed until just combined – not light and fluffy. Add the eggs, one at a time, and beat for a minute between each addition. Once the eggs are incorporated, reduce the speed to low and add the sifted dry ingredients, followed by the ground almonds, pistachios and almond extract (if using). Mix until just combined, then scrape onto the pastry base and smooth into an even layer using an offset spatula or spoon. Place the plums in a single layer on top – they will eventually sink, but need to be exposed to the heat of the oven in the first instance.
+
+7. Bake for about 45 minutes or until golden brown and firm – tap the centre of the cake with your three middle fingers to check. When cooked, transfer to a wire rack and cool completely. Using the baking paper, lift the cake out of the tin. Dust liberally with icing sugar and slice into 8 even bars.
+
+Preparation Tip:
+
+You can substitute the plums with apricots, raspberries or pitted cherries (the sour morello variety are particularly good here).`
+  },
+  {
+    id: 332,
+    title: "Jude's 'Bababka' with Chocolate & Halva",
+    author: "Helen Goh",
+    book: "Baking and the Meaning of Life",
+    serves: "8",
+    time: "1 hr 15 mins plus overnight proving",
+    category: "Baking",
+    ingredients: [
+      "Dough:",
+      "200 ml full-cream milk, lukewarm",
+      "2 teaspoons instant active dried yeast",
+      "525 g plain flour, plus extra for dusting",
+      "50 g caster sugar",
+      "1 teaspoon fine sea salt",
+      "1 egg, plus 1 egg yolk",
+      "finely grated zest of 1 orange",
+      "150 g unsalted butter, softened, plus about 15 g for greasing",
+      "Chocolate halva filling:",
+      "80 g dark chocolate (70% cocoa), roughly chopped",
+      "70 g unsalted butter",
+      "50 g soft light brown sugar",
+      "25 g unsweetened cocoa powder (preferably Dutch-processed)",
+      "1½ tablespoons cream or full-cream milk",
+      "1 teaspoon vanilla extract",
+      "⅛ teaspoon fine sea salt",
+      "150 g halva",
+      "Glaze:",
+      "60 g soft light brown sugar",
+      "60 ml water",
+      "To finish:",
+      "icing sugar, for dusting"
+    ],
+    method: `1. Combine the milk and yeast in a medium bowl or jug. Stir well and set aside for a few minutes.
+
+2. Meanwhile, place the flour, sugar and salt in the bowl of an electric mixer and use a hand whisk to combine. Add the whole egg, egg yolk and orange zest, followed by the milk and yeast mixture. Attach the dough hook to the mixer and mix on medium speed for about 2 minutes.
+
+3. Reduce the speed to medium–low, then add the butter, about a tablespoon at a time. When all the butter has been added, increase the speed to medium and keep mixing for about 5 minutes, until the dough starts to come away from the side of the bowl. Scrape down the side a few times with a flexible spatula to make sure it is mixed evenly – it will feel soft and supple and slightly sticky.
+
+4. Scrape the dough out onto a lightly floured work surface and knead for a couple of minutes until smooth (a dough scraper is your best friend here – use it to lift and scrape the dough off the bench as you knead it), then place the dough into a lightly buttered bowl. Cover and set aside in a warm place for 20–30 minutes for the yeast to start working its magic, then refrigerate for 4–6 hours, until the dough has doubled in size. (If proving overnight, it's fine to leave in the fridge for up to 15 hours.)
+
+5. Make the filling by putting all the ingredients except the halva in a small saucepan. Place over low heat and stir gently until smooth and combined, then set aside for about 5 minutes, to cool to a spreadable paste.
+
+6. Brush the inside of a 23 cm bundt tin liberally with the extra softened butter, then sprinkle with some flour. Rotate and tap the tin to coat it in flour, then turn upside down over the sink or a bin and tap to remove the excess flour. Set aside for now.
+
+7. When the dough has risen, lightly dust your work surface with flour, then remove the dough from the fridge and roll into a rectangle about 50 x 40 cm. Using a small spatula, spread the chocolate paste across the dough, leaving a 2 cm border all around, then crumble the halva all over.
+
+8. Starting with the long side, carefully roll up the dough until you have a long, sausage-shaped bundle. Pinch the seam to seal, then with the seam facing up, gently lower into the prepared bundt tin, coiling it around the central funnel. Pinch the ends together to form a closed circle, then cover with a plate or plastic wrap and allow the dough to rise until doubled in size; this should take 1–2 hours, depending on the temperature in the kitchen.
+
+9. Preheat the oven to 180°C fan-forced.
+
+10. When the dough has risen, bake it for about 40 minutes, until deep golden brown, and a skewer inserted into the centre comes out with just a few chocolate streaks. Remove from the oven and let the babka cool in the tin for about 5 minutes.
+
+11. Meanwhile, make the glaze. Combine the sugar and water in a small saucepan and stir over low heat. When the sugar has dissolved, increase the heat to medium–low and simmer the glaze for about 2 minutes.
+
+12. Invert the babka onto a wire rack and brush with the glaze. Allow to cool for at least 30 minutes before dusting with icing sugar and slicing.
+
+13. The babka will keep for up to 3 days, covered in an airtight container.
+
+Preparation Tip:
+
+This soft dough is much easier to handle when allowed to rise slowly in the fridge after a brief initial prove. The cold dough is easier to roll out, and the chocolate filling will spread more evenly. To streamline the process, start the dough the day before you want to bake the babka and prove in the fridge overnight.`
+  },
+  {
+    id: 333,
+    title: "Matildas Tribute Cake",
+    author: "Helen Goh",
+    book: "Baking and the Meaning of Life",
+    serves: "8–10",
+    time: "1 hr 30 mins",
+    category: "Cakes",
+    ingredients: [
+      "Sponge:",
+      "170 g unsalted butter, at room temperature, cut into 2 cm cubes",
+      "130 g caster sugar",
+      "finely grated zest of 1 large lemon",
+      "4 egg yolks (reserve the whites for the meringue)",
+      "170 g plain flour",
+      "2 teaspoons baking powder",
+      "¼ teaspoon fine sea salt",
+      "30 g desiccated coconut",
+      "100 ml full-cream milk",
+      "1 teaspoon vanilla extract",
+      "Meringue:",
+      "4 egg whites (reserved from the sponge)",
+      "1 teaspoon lemon juice",
+      "¼ teaspoon fine salt",
+      "1 teaspoon vanilla extract",
+      "220 g caster sugar",
+      "Filling:",
+      "6 large kiwi fruit (about 700 g unpeeled)",
+      "pulp from 4 large passionfruit (about 150 g)",
+      "250 ml crème fraîche",
+      "250 ml thickened (double) cream",
+      "50 g icing sugar",
+      "1½ teaspoons vanilla extract"
+    ],
+    method: `1. Grease and line two 23 cm springform cake tins with baking paper.
+
+2. To make the sponge, place the butter, sugar and lemon zest in the bowl of an electric mixer fitted with the paddle attachment and beat on medium–high speed for about 2 minutes, until light and creamy. Add the egg yolks, one at a time, beating well until combined.
+
+3. Sift the flour, baking powder and salt together in a bowl, then stir in the coconut. With the mixer on low speed, gradually add the dry ingredients to the butter mixture, alternating with the milk and vanilla. Divide the batter evenly between the prepared tins (about 340 g in each), then use a small spatula to spread it into a thin, even layer. Set aside for now.
+
+4. Preheat the oven to 180°C fan-forced.
+
+5. To make the meringue, clean the mixing bowl and dry well. Place the egg whites, lemon juice, salt and vanilla into the bowl then, using the whisk attachment, beat on medium–high speed for about 1 minute, until the mixture turns white and soft peaks begin to form. Add the sugar, a tablespoon at a time, and continue to whisk on high speed for 2–3 minutes, until the egg whites are stiff and glossy.
+
+6. Divide the meringue evenly between the cake tins – about 175 g in each. (Yes, the meringue goes directly on top of the cake batter!) Using a small spatula, spread the meringue to form an even layer over the cake batter, then place the tins in the oven. Immediately lower the temperature to 160°C and bake for 30 minutes, until the meringue has formed a hard crust and is just beginning to brown. Remove from the oven and place the tins on a wire rack to cool completely.
+
+7. Meanwhile, peel and cut the kiwi fruit into small pieces – about 1½ cm. You should have about 550 g. Store in an airtight container until serving.
+
+8. Just before serving, transfer half the kiwi fruit to a medium bowl, then add half the passionfruit pulp. Using a potato masher or fork, roughly crush the kiwi. This will form the middle fruit layer.
+
+9. Place the crème fraîche, cream, icing sugar and vanilla in the bowl of an electric mixer fitted with the whisk attachment and whisk on medium–high speed for about 2 minutes, until soft peaks form. Be careful not to overwhip – you want soft undulating waves that just hold their shape.
+
+10. To assemble, release the cakes from the springform tins. Place one of the cakes, meringue-side up, on a serving plate. Spoon about one-quarter of the cream on top and spread to form a thin layer, then spoon the crushed kiwi–passionfruit mix evenly all over. Now spread another quarter of the cream over the fruit, leaving a clear border all around so that the fruit is visible at the edges (the cream helps to keep the two layers together). Place the second cake on top, meringue-side up, and spread the remaining cream on top. Spoon chopped kiwi fruit evenly all over and dribble the remaining passionfruit pulp over the cake.
+
+11. Serve immediately. This cake is best eaten on the day it's made, but leftovers can be refrigerated for another day.
+
+Preparation and Serving Tips:
+
+The method of baking the meringue directly on top of the cake batter and then stacking the cakes makes this quite a showstopper. You'll need 2 tins with removable bases because the cake, with its delicate meringue top, cannot be inverted to release it from the tin.
+
+The cakes can be made a day ahead, but assemble and decorate on the day of serving.`
+  },
+  {
+    id: 334,
+    title: "Chocolate Tahini Cake with Sesame Brittle",
+    author: "Helen Goh",
+    book: "Baking and the Meaning of Life",
+    serves: "10–12",
+    time: "1 hr 45 mins",
+    category: "Cakes",
+    ingredients: [
+      "Cake:",
+      "230 g plain flour",
+      "280 g caster sugar",
+      "1 teaspoon bicarbonate of soda",
+      "½ teaspoon fine sea salt",
+      "125 g dark chocolate (70% cocoa), chopped into roughly 1 cm pieces",
+      "125 ml water from a recently boiled kettle",
+      "130 g tahini",
+      "120 ml sunflower oil",
+      "finely grated zest of 1 large orange",
+      "100 g plain kefir drink or buttermilk",
+      "2 large eggs, at room temperature, lightly beaten",
+      "Sesame brittle:",
+      "45 g white sesame seeds",
+      "15 g black sesame seeds",
+      "50 g liquid glucose",
+      "50 g caster sugar",
+      "25 g unsalted butter",
+      "pinch of fine sea salt",
+      "Buttercream:",
+      "200 g unsalted butter, soft but not oily",
+      "200 g icing sugar",
+      "140 g tahini",
+      "pinch of fine sea salt"
+    ],
+    method: `1. Preheat the oven to 175°C fan-forced and line the base and sides of two 20 cm round cake tins with baking paper.
+
+2. To make the cake, combine the flour, sugar, bicarbonate of soda and salt in a medium bowl and set aside for now.
+
+3. Place the chocolate in a large heatproof mixing bowl and pour the hot water over it. Let it stand for a minute, then whisk lightly using a hand whisk until the chocolate has melted. Add the tahini, oil and orange zest, whisk to combine, then add the kefir (or buttermilk) and eggs. Whisk together until the mixture is smooth, then sift the combined dry ingredients into the chocolate mixture. Gently fold the dry ingredients into the wet mixture until fully combined, then divide the batter between the two lined cake tins.
+
+4. Bake for about 35 minutes, until a skewer inserted into the middle of the cakes comes out clean. Remove from the oven and transfer to a wire rack to cool for 30 minutes before taking the cakes out of the tins. Cool completely before icing.
+
+5. Meanwhile, make the sesame brittle. Preheat the oven to 170°C fan-forced and line a baking tray with baking paper. Spread the sesame seeds out on the tray and toast in the oven for 10 minutes. Leave the oven on at the same temperature after removing the seeds.
+
+6. Cut 2 large pieces of baking paper to fit a large baking tray, then set aside.
+
+7. Combine the liquid glucose, sugar, butter and salt in a small saucepan and place over low heat. Stir gently until the butter melts, then increase the heat and bring the mixture to a boil. Remove the pan from the heat and add the sesame seeds by lifting the baking paper and tipping the seeds straight into the syrup. Stir through to combine.
+
+8. Place one of the sheets of baking paper on a heatproof work surface and, taking care as it will be very hot, pour the sesame caramel onto the centre of the baking paper. Cover with the other sheet of baking paper, then use a rolling pin to spread and flatten the sesame caramel to about 2 mm thick.
+
+9. Slide the paper and caramel onto the large baking tray, then slowly peel off the top sheet of baking paper. Bake for 15–20 minutes until golden brown. Remove from the oven and set aside to cool completely until the brittle hardens.
+
+10. To make the buttercream, combine the butter and icing sugar in the bowl of an electric mixer fitted with the paddle attachment and beat on low speed for about 1 minute, then increase the speed to medium–high and continue beating for about 2 minutes, until light and fluffy. Add the tahini and salt, then beat for another minute, until fully combined and smooth.
+
+11. When you are ready to assemble, place one of the cakes on a serving plate and spread half the tahini buttercream evenly over the top. Stack the second cake on top and spread the remaining buttercream over, keeping it loose and wavy. Just before serving, break up pieces of the sesame brittle and press them gently onto the buttercream. Place the extra sesame brittle in a small bowl to serve alongside the cake.
+
+Preparation and Serving Tips:
+
+Use the best tahini you can find, and remember to stir the jar well before using.
+
+Liquid glucose can be bought from large supermarkets or online.
+
+The sesame brittle can be made ahead and stored in an airtight container. This recipe makes more brittle than is needed for the cake, so serve the extra alongside the cake, or keep it in an airtight container for snacking. In theory, it will last up to a week, but trust me, it will be gone long before that. If you don't want to make the sesame brittle, buy the commercial type, or leave it out altogether.`
+  },
+  {
+    id: 335,
+    title: "Celebration Cake",
+    author: "Helen Goh",
+    book: "Baking and the Meaning of Life",
+    serves: "12–16",
+    time: "2 hrs 30 mins plus chilling",
+    category: "Cakes",
+    ingredients: [
+      "Sponge:",
+      "6 large eggs, separated",
+      "230 g caster sugar, plus 50 g extra",
+      "100 ml sunflower oil",
+      "180 ml champagne (or sparkling wine such as prosecco)",
+      "1 teaspoon vanilla extract",
+      "½ teaspoon fine sea salt",
+      "225 g self-raising flour",
+      "1¼ teaspoon cream of tartar",
+      "Filling:",
+      "6 egg yolks (freeze the egg whites for another recipe)",
+      "110 g caster sugar",
+      "190 ml champagne (or sparkling wine such as prosecco)",
+      "350 g blackcurrant jam",
+      "220 ml pure (double) cream",
+      "Blackcurrant icing:",
+      "150 g unsalted butter, at room temperature",
+      "300 g icing sugar, sifted",
+      "1 teaspoon vanilla extract",
+      "pinch of fine sea salt",
+      "30 ml (double) cream",
+      "To finish (optional):",
+      "fresh blackcurrants (or other berries) and blackcurrant or mint leaves, to garnish"
+    ],
+    method: `1. Preheat the oven to 160°C fan-forced. Line the base of two deep 20 cm round cake tins with baking paper – do not line or grease the sides.
+
+2. To make the sponge, place the 6 egg yolks and 230 g of sugar in a large mixing bowl and use a hand-held whisk to mix together until light and creamy. Stir in the oil, champagne, vanilla and salt, then sift in the flour and whisk gently to combine.
+
+3. Place the 6 egg whites in the bowl of an electric mixer fitted with the whisk attachment and whisk on medium–high speed until frothy, about 30 seconds, then add the cream of tartar. Whisk for about 1 minute, until soft peaks form, then, still on medium–high speed, drizzle in the extra 50 g of sugar. When all the sugar has been added, increase the speed to high and beat until firm peaks form, about 1 minute.
+
+4. Transfer about one-third of the egg white mixture into the champagne batter and fold through gently with a large whisk until almost incorporated. Fold in the remaining egg whites, using a light hand to avoid deflating the batter too much, but ensuring the egg whites are fully blended into the batter.
+
+5. Scrape the batter into the two prepared tins (about 560 g each) then, one at a time, drop the tins onto the kitchen bench from about a 20 cm height to break the large air bubbles. Bake for about 40 minutes or until a skewer inserted into the middle of the cakes comes out clean.
+
+6. When the cakes come out of the oven, immediately drop the tins twice on the heatproof work surface from about a 20 cm height – this feels counterintuitive, I know, but it helps to prevent the cakes from sinking in the middle. Place the cakes on a wire rack to cool completely in their tins.
+
+7. While the cakes are in the oven, make the champagne cream filling. Start by making a champagne sabayon: place the egg yolks, sugar and champagne in a medium heatproof bowl and whisk until combined. Set the bowl over a saucepan of gently simmering water, making sure the base of the bowl is not touching the water. Whisk the mixture continually in a figure-8 pattern, making sure the whisk is always in contact with the base and sides of the bowl. When the mixture thickens, after around 5–7 minutes, remove the bowl from the heat but keep whisking (ideally, over a bowl of ice) for another 2 minutes, then whisk occasionally until the mixture is cool. Scrape the mix into a container and refrigerate until cold – it will be whipped with cream before assembling.
+
+8. Meanwhile, put the blackcurrant jam in a small saucepan over low heat. Stir regularly until warm, then remove from the heat. Pass the jam through a fine-mesh sieve into a small bowl, pressing firmly to extract as much jam as possible. Discard the solids. This will leave you with approximately 250 g of sieved jam, although it may be a little more depending on the jam. Set aside 50 g of the sieved jam in another small bowl for the blackcurrant icing. The larger quantity will be used to spread on the cake layers.
+
+9. When the cakes are completely cool and ready to be assembled, finish making the champagne cream filling. Place the 220 ml of cream in the bowl of an electric mixer fitted with the whisk attachment and beat on medium–high speed until soft waves form. Remove the cold champagne sabayon from the fridge and add it into the whipped cream. Mix on low speed until smooth, thick and combined, then place in the fridge.
+
+10. Run a thin, flexible knife or a long metal spatula around the sides of the tins, pressing as close as possible to avoid tearing the cakes. Turn the cakes out and slice them in half horizontally, so that you have four equal round cakes.
+
+11. To assemble, place one of the sponge circles on a serving plate or cake stand. Spread one-third (60 g) of the sieved blackcurrant jam evenly over the cake, then spread 165 g of the champagne cream evenly on top. Place another sponge neatly on top and repeat with the same amount of jam and cream. Continue layering with the remaining two cake circles, ending with exposed sponge on the top layer (without jam or champagne cream). Wrap the whole cake in plastic wrap and refrigerate for at least 2 hours or overnight.
+
+12. When the cake has had its time in the fridge, make the blackcurrant icing. Place the butter and icing sugar in the bowl of an electric mixer fitted with the paddle attachment and beat on medium speed for about 2 minutes, until smooth and creamy. Add the vanilla, salt and cream, then beat on medium–high speed for another 2 minutes, until light and creamy. Finally, add the reserved 50 g of sieved blackcurrant jam and beat on low just to combine.
+
+13. Remove the cake from the fridge and run a spatula around the sides to tidy it up before spreading the blackcurrant icing over the top and sides of the cake. Refrigerate for at least 2 hours or overnight. Garnish with blackcurrants or berries and blackcurrant or mint leaves (optional) before serving.
+
+Preparation and Serving Tips:
+
+Strawberry is a great substitute for blackcurrant in this cake. Indeed, I suspect a strawberry and champagne pairing might be many people's preference. Simply substitute strawberry jam for the blackcurrant variety. Just make sure to sieve the jam to remove the seeds – this will make it easier to apply onto the delicate sponge layers.
+
+All the elements can be prepared a day ahead, and the assembled cake will slice more neatly if it has been refrigerated for at least 2 hours to help the layers meld together.`
+  },
+  {
+    id: 336,
+    title: "Italian Breakfast Cake with Olive Oil & Polenta",
+    author: "Helen Goh",
+    book: "Baking and the Meaning of Life",
+    serves: "8",
+    time: "1 hr 10 mins",
+    category: "Cakes",
+    ingredients: [
+      "10 g butter, softened, for brushing",
+      "200 g plain flour, plus a little extra for dusting",
+      "100 g polenta",
+      "1½ teaspoons baking powder",
+      "¼ teaspoon fine sea salt",
+      "200 g caster sugar",
+      "finely grated zest of 1 large orange",
+      "seeds from ½ vanilla bean",
+      "3 eggs, plus 2 egg whites",
+      "100 ml light olive oil",
+      "250 ml thickened (double) cream",
+      "marmalade and yoghurt, to serve"
+    ],
+    method: `1. Brush the inside of a 23 cm bundt tin with the softened butter, then sprinkle with the extra flour and rotate to coat the whole inner surface. Turn the tin upside down over the sink or a bin and tap to remove the excess flour, then place the tin in the fridge until ready to bake.
+
+2. Preheat the oven to 170°C fan-forced.
+
+3. Sift the flour, polenta, baking powder and salt into a bowl and set aside for now.
+
+4. Place the sugar, orange zest and vanilla seeds into the bowl of an electric mixer and rub together firmly between your thumb and fingers. After a couple of minutes, the sugar will be very fragrant and be tinged orange. Add the eggs and egg whites and beat with the whisk attachment on medium–high speed until light and frothy, about 3–4 minutes. Gradually add the oil, then the cream and mix until well combined. Reduce the speed to low and add the sifted dry ingredients in a few batches, mixing just until combined.
+
+5. Scrape the batter into the prepared tin and bake for about 50 minutes, or until a skewer inserted into the cake comes out clean.
+
+6. Allow to cool for about 20 minutes before turning the cake out onto a plate. If not eating for several hours, invert the cake but leave the tin on top to keep it from drying out.
+
+7. Serve sliced with marmalade and yoghurt.`
+  },
+  {
+    id: 337,
+    title: "Favourite Orange Cake",
+    author: "Helen Goh",
+    book: "Baking and the Meaning of Life",
+    serves: "8–10",
+    time: "2 hrs 30 mins",
+    category: "Cakes",
+    ingredients: [
+      "2 medium oranges, about 170 g each",
+      "330 g plain flour",
+      "2 teaspoons baking powder",
+      "¼ teaspoon bicarbonate of soda",
+      "¼ teaspoon fine sea salt",
+      "170 g unsalted butter, cut into roughly 6 pieces, then left at room temperature",
+      "330 g caster sugar",
+      "3 large eggs, at room temperature",
+      "170 ml full-cream milk",
+      "Icing:",
+      "60 g unsalted butter, cut into roughly 4 pieces, then left at room temperature",
+      "180 g icing sugar, sifted",
+      "finely grated zest of 1 orange",
+      "20 ml full-cream milk",
+      "½ teaspoon vanilla extract"
+    ],
+    method: `1. Put the oranges in a small saucepan (for which you have a lid) and cover with cold water. Place the pan over medium–high heat and when it comes to a boil, reduce the heat to low and partially cover with the lid. Simmer gently for about 1 hour, until the oranges are completely soft. Use a small knife with a sharp point to check; it should penetrate the orange without resistance.
+
+2. With a slotted spoon, lift out the oranges (discard the water) and place on a plate. When cool enough to handle, cut the oranges into roughly 8 pieces and place in a food processor, along with any juice. Process to a fine purée, then measure out 250 g and scrape into a small bowl. The remainder will not be used and can be frozen for another use (it is uncommonly good in a carrot cake, for example).
+
+3. Preheat the oven to 175°C fan-forced and line the base and sides of a 20 cm round cake tin with baking paper.
+
+4. Sift the flour, baking powder, bicarbonate of soda and salt into a medium bowl.
+
+5. Combine the butter and sugar in the bowl of an electric mixer fitted with the paddle attachment and beat on medium speed for 2–3 minutes, until fully combined and pale but not quite fluffy. It won't be entirely creamy, as there is proportionally more sugar than butter.
+
+6. Scrape down the sides of the bowl, then add the eggs, one at a time, beating well between each addition. Add the orange purée and mix on low speed just until combined, then add one-third of the flour mix, followed by half the milk. Keeping the mixer on low speed, mix for a few seconds, then repeat with another third of the flour mix and the remaining milk. Remove the bowl from the mixer and fold through the remaining third of the flour mix with a rubber spatula.
+
+7. Scrape the batter into the prepared cake tin and bake for about 70 minutes, or until a skewer inserted into the middle of the cake comes out clean. Place on a wire rack to cool for about 20 minutes, then turn the cake out to cool completely.
+
+8. For the icing, combine the butter, icing sugar and orange zest in the bowl of the electric mixer fitted with the paddle attachment. Beat on low speed for 30 seconds to combine, then increase to medium speed and beat for about 3 minutes. Return the speed to low, add the milk and vanilla, then increase the speed to high and beat for another 3 minutes until light and fluffy.
+
+9. Transfer the cooled cake to a serving plate, spread the icing thickly on top and serve.
+
+Preparation Tips:
+
+Choose oranges that are heavy for their size and with relatively thin skin – they're less likely to be full of the white bitter pith. Boiling the whole oranges tempers the bitterness without diluting the flavour. They take about an hour to soften, but do so largely unattended.
+
+The purée can be prepared up to 2 days ahead and kept refrigerated until needed.`
+  },
+  {
+    id: 338,
+    title: "Kopi Cakes with Peanut Honeycomb",
+    author: "Helen Goh",
+    book: "Baking and the Meaning of Life",
+    serves: "Makes 1 loaf or 8 mini loaves",
+    time: "1 hr 15 mins",
+    category: "Cakes",
+    ingredients: [
+      "Cake:",
+      "180 g self-raising flour",
+      "1 teaspoon ground cinnamon",
+      "¼ teaspoon fine sea salt",
+      "180 g unsalted butter, cut into roughly 6 pieces, then left at room temperature",
+      "100 g caster sugar",
+      "80 g soft dark brown sugar",
+      "3 large eggs, at room temperature",
+      "10 g instant coffee powder, dissolved in 20 ml water from a recently boiled kettle",
+      "Icing:",
+      "1 tablespoon instant coffee powder",
+      "2 teaspoons boiling water",
+      "130 g unsalted butter, cut into roughly 4–5 pieces, then left at room temperature",
+      "200 g condensed milk",
+      "pinch of fine sea salt",
+      "Peanut honeycomb (optional):",
+      "70 g caster sugar",
+      "30 g golden syrup or honey",
+      "1 tablespoon water",
+      "70 g roasted peanuts",
+      "pinch of fine sea salt",
+      "¼ teaspoon bicarbonate of soda"
+    ],
+    method: `1. Grease and line the base and sides of 8 mini loaf tins (approximately 7 x 4 x 4 cm deep) or 1 standard loaf tin (approximately 1 kg capacity, roughly 20 x 10 cm) with baking paper.
+
+2. Preheat the oven to 160°C fan-forced.
+
+3. To make the cake, sift the flour, cinnamon and salt into a medium bowl and set aside. Place the butter and sugars in the bowl of an electric mixer fitted with the paddle attachment and beat on medium–high speed until light and creamy – about 2 minutes.
+
+4. Reduce the speed to medium and add the eggs one at a time, beating well and scraping down the base and sides of the bowl after each addition. The mixture will look curdled at this stage, but don't worry – it will come together at the end. Add the sifted dry ingredients and the coffee, then mix on medium–low speed just until it is combined.
+
+5. Scrape the batter into the prepared tins and bake for about 25 minutes (50–55 minutes for the larger loaf tin) – a skewer inserted into the middle of the cake should come out clean. Place the tins on a wire rack and allow to cool for about 15 minutes before turning the cakes out to cool completely.
+
+6. While the cakes are in the oven, make the icing. Place the coffee in a small bowl and pour the boiling water over. Stir well to combine, then set aside to cool to room temperature. Place the butter in the bowl of an electric mixer fitted with the whisk attachment and whisk on medium–high speed for about 1 minute, until the butter is light and creamy. Reduce the speed to medium and very slowly drizzle in the condensed milk, stopping the mixer to scrape the base and sides of the bowl from time to time. Add the coffee, 1 teaspoon at a time, ensuring each addition is combined before adding the next. Add the salt and whisk for a further minute or until the icing is soft and silky. Set aside in a cool place until ready to assemble. If it is a hot day, refrigerate for 30 minutes before using. If the icing is in the fridge for longer and firms up, you may need to re-whip it.
+
+7. To make the peanut honeycomb, if using, line a baking tray with baking paper. Combine the caster sugar, golden syrup (or honey) and water in a small saucepan. Place over low heat, stirring until the sugar has dissolved. Without stirring, bring to a low simmer and cook until the mixture has just turned golden brown and reached 149°C (hard crack stage) on a candy thermometer (about 3–5 minutes). Add the peanuts and salt, stir to combine, then quickly stir in the bicarbonate of soda. When it foams up, pour the honeycomb onto the lined baking tray, then set it aside to cool completely.
+
+8. When you are ready to serve, break the honeycomb into smaller pieces and place it in a ziplock bag. Roughly bash the bag a few times with a rolling pin to lightly crush the honeycomb. Spread (or pipe) the icing thickly on top of the little loaves, then sprinkle with the peanut honeycomb. Serve at room temperature.
+
+Preparation Tip:
+
+The peanut honeycomb is gilding the lily somewhat, so don't feel you have to make it, but for textural crunch, it adds another dimension to the cake. It can be made in advance and stored in an airtight container for up to 2 days.`
+  },
+  {
+    id: 339,
+    title: "Roasted Vegetable 'Pasties' with Kimchi & Cheddar",
+    author: "Helen Goh",
+    book: "Baking and the Meaning of Life",
+    serves: "Makes 16 small pasties",
+    time: "2 hrs plus chilling",
+    category: "Baking",
+    ingredients: [
+      "Pastry:",
+      "360 g plain flour, plus extra for dusting",
+      "140 g plain wholemeal flour",
+      "1 teaspoon fine sea salt",
+      "½ teaspoon freshly cracked black pepper",
+      "300 g unsalted butter, fridge-cold, cut into ¾ cm cubes",
+      "60 ml water, ice-cold",
+      "60 ml full-cream milk, fridge-cold",
+      "2 teaspoons lemon juice or vinegar",
+      "Filling:",
+      "400 g kabocha squash or pumpkin (squash), peeled and cut into 1½ cm pieces",
+      "250 g parsnips, peeled and cut into 1½ cm pieces",
+      "150 g celery (2 large ribs), cut into 1½ cm pieces",
+      "50 ml extra virgin olive oil",
+      "1½ teaspoons fine sea salt",
+      "½ teaspoon freshly cracked black pepper",
+      "1 small onion, peeled and finely diced",
+      "1 small leek, trimmed, halved lengthways and sliced thinly",
+      "2 teaspoons gochugaru (optional; see Preparation tip)",
+      "150 g of your favourite kimchi, roughly chopped",
+      "200 g mature cheddar cheese, coarsely grated",
+      "15 g flat-leaf parsley leaves, roughly chopped",
+      "To finish:",
+      "1 egg, for egg wash",
+      "a pinch of fine sea salt"
+    ],
+    method: `1. Begin by making the pastry. Place the flours, salt and pepper in the bowl of a food processor and pulse to combine. Add the butter and pulse until the butter is distributed through the flour and the mixture looks crumbly. Combine the cold water, milk and lemon juice or vinegar and drizzle this over the flour mix, then pulse until the pastry looks like it's just about to come together. At this point, stop and tip the mix out onto a clean work surface. Gather the pieces and press together until the dough forms one craggy piece, then knead gently for just a few moments until smooth. Divide the dough into 2 roughly equal pieces, then wrap each piece loosely in plastic wrap or wax paper. Press gently to form 2 flattish discs and refrigerate for at least 1 hour and up to 2 days.
+
+2. To make the vegetable filling, preheat the oven to 165°C fan-forced.
+
+3. In a mixing bowl, toss the squash, parsnips and celery with 30 ml of the oil, 1 teaspoon of the salt and ¼ teaspoon of the pepper, then spread the vegetables on a large baking tray in a single layer. Roast for 50 minutes, turning the vegetables occasionally, until they are tender but have not taken on too much colour.
+
+4. While the vegetables are roasting, heat the remaining 20 ml of olive oil in a sauté pan and cook the onion and leek over medium–low heat, seasoning with the remaining ½ teaspoon of salt and ¼ teaspoon of black pepper. Cook, stirring regularly, for 8–10 minutes, until they soften but haven't taken on too much colour. Add the gochugaru (if using) and cook for 1 minute, then transfer to a large mixing bowl.
+
+5. When the roasted vegetables have had their time in the oven, transfer them to the bowl with the onion and leek. Add the kimchi, cheese and parsley, then toss everything gently to combine. The pasty filling can be used once cooled, or keep it refrigerated for up to 2 days.
+
+6. When you are ready to make the pasties, line 2 baking trays with baking paper. To prepare the egg wash, place the egg in a small bowl, add a pinch of salt and whisk lightly with a fork.
+
+7. Remove one of the pastry discs from the fridge and allow it to soften a little – for about 15 minutes – before unwrapping onto a lightly floured work surface. Flour the rolling pin lightly as well, then tap it firmly all over the pastry to soften it a little further, so it is less likely to crack. As the pastry becomes more malleable, roll it out to a thickness of around 3 mm then, using a side plate or a saucepan approximately 12 cm in diameter as a template, cut out 5 or 6 circles. Re-roll the offcuts, flouring the bench lightly as you go, and cut out another 2 or 3 circles. You should have 8 altogether. If you didn't manage to get 8, re-roll the offcuts once more.
+
+8. Place a heaped tablespoon of filling (about 45 g) onto the centre of each pastry circle, leaving a clear border all around. Brush the borders with the egg wash then, working one at a time, gather the sides up and over the filling to form a half-moon shape and press firmly to seal the edges. Crimp the edges in any style you please, then transfer to one of the lined baking trays. Brush the pasties evenly with the egg wash, then place in the fridge to chill. Repeat with the remaining pastry disc to make 8 more pasties. The pasties may be frozen for up to 2 months at this stage.
+
+9. When ready to bake, preheat the oven to 180°C fan-forced. Bake the pasties for 30–35 minutes until crisp and golden. Allow the pasties to cool on the tray for a few minutes before transferring onto a wire rack to cool further. The pasties are best eaten when they are warm.
+
+Preparation Tips:
+
+Both the filling and pastry can be made up to 2 days ahead, and assembled on the day of serving. The pasties freeze well if 16 seems too many for 1 day.
+
+Gochugaru is a coarsely ground Korean red pepper with a smoky, sweet and moderately spicy flavour. Substitute with paprika and a pinch of cayenne.`
+  },
+  {
+    id: 340,
+    title: "Lemon Ricotta Cheesecake",
+    author: "Helen Goh",
+    book: "Baking and the Meaning of Life",
+    serves: "10–12",
+    time: "1 hr 30 mins plus chilling",
+    category: "Dessert",
+    ingredients: [
+      "Base:",
+      "110 g plain flour",
+      "100 g ground almonds",
+      "40 g caster sugar",
+      "40 g soft light brown sugar",
+      "1 teaspoon baking powder",
+      "¼ teaspoon fine sea salt",
+      "65 g unsalted butter, at room temperature, diced",
+      "Cheesecake:",
+      "200 g caster sugar",
+      "finely grated zest of 2 lemons",
+      "450 g cream cheese, chopped into chunks if firm",
+      "150 g ricotta cheese",
+      "25 g potato (or plain) flour",
+      "¼ teaspoon fine sea salt",
+      "4 large eggs, separated",
+      "50 ml lemon juice",
+      "a drop or 2 of Boyajian lemon oil (optional but recommended; see Preparation tip)",
+      "150 g pure (double) cream, cold",
+      "To finish:",
+      "crème fraîche and raspberries, to serve"
+    ],
+    method: `1. Preheat the oven to 190°C fan-forced and line the base and sides of a 23 cm round cake tin with a removable base with baking paper.
+
+2. To make the cheesecake base, place the flour, ground almonds, sugars, baking powder and salt in the bowl of a food processor and pulse a few times to aerate and combine. Add the butter and pulse until the mix looks like fine crumbs. Tip the crumbs into the base of the prepared cake tin, then use the back of a spoon to spread into an even layer. Press the crumbs firmly to form an even base, using the spoon to smooth it out further if necessary. Bake for 15 minutes, then remove it from the oven and set aside to cool. Leave the oven on at the same temperature, ready to bake the cheesecake.
+
+3. To make the cheesecake, place 150 g of the sugar and the lemon zest in the food processor and process for about 15 seconds. Add the cream cheese, ricotta, flour and salt and process until smooth, then add the egg yolks. Process for a few seconds to combine, then add the lemon juice and lemon oil if you have it. Process briefly to a smooth, runny mix, then pour into a large mixing bowl and set aside for now.
+
+4. Without washing the bowl of the food processor, add the cream. Process until soft waves form, about 45 seconds, then scrape it into the bowl with the cream cheese mix. Using a hand whisk, whisk gently until just combined, then set aside.
+
+5. Place the egg whites in the bowl of an electric mixer fitted with the whisk attachment and beat on medium–high speed until white and foamy. Drizzle in the remaining 50 g of sugar and continue to beat until soft peaks form. Add half of the whipped egg whites into the bowl with the cream cheese mixture and fold through with the hand whisk until almost combined, then repeat with the remaining egg whites, folding through until fully combined. Scrape the mix into the cooled cheesecake base and give the tin a couple of raps on the kitchen bench to dispel some air bubbles.
+
+6. Bake for 10 minutes then, without opening the oven door, lower the oven temperature to 150°C fan-forced. Bake for another 50 minutes, then switch the oven off, leaving the cheesecake in the oven for another hour or so. Remove from the oven and, when completely cooled, cover and refrigerate for at least 4 hours and up to 3 days.
+
+7. When ready to serve, remove the ring from the cake tin and peel away the baking paper, then transfer the cheesecake onto a serving plate. Top with crème fraîche and raspberries. Slice the cheesecake with a hot knife (dip the knife in hot water, then wipe dry) before serving.
+
+Preparation Tip:
+
+A drop of Boyajian lemon oil adds a beautiful fragrance to this cheesecake. It's expensive, but lasts for a long time if kept in the fridge.`
+  },
+  {
+    id: 341,
+    title: "Fruit & Nut Biscotti with Orange & Fennel",
+    author: "Helen Goh",
+    book: "Baking and the Meaning of Life",
+    serves: "Makes about 30",
+    time: "1 hr 20 mins",
+    category: "Baking",
+    ingredients: [
+      "240 g plain flour",
+      "100 g caster sugar",
+      "1 teaspoon baking powder",
+      "½ teaspoon fine sea salt",
+      "finely grated zest of 1 orange",
+      "3 teaspoons fennel seeds, toasted and lightly crushed",
+      "50 g unsalted butter, softened",
+      "2 large eggs, lightly beaten",
+      "1 teaspoon vanilla extract",
+      "40 g pistachios, raw, shelled and unsalted",
+      "120 g roasted whole almonds (preferably with skin on), roughly chopped",
+      "80 g dried apricots, roughly chopped",
+      "60 g dried blueberries or cranberries",
+      "50 g currants",
+      "200 g white chocolate, roughly chopped, for coating"
+    ],
+    method: `1. Line the base and sides of a 30 x 20 cm baking tin with baking paper, allowing a generous overhang on all sides to help lift the biscotti out once baked.
+
+2. Preheat the oven to 175°C fan-forced.
+
+3. Sift the flour, sugar, baking powder and salt into a large bowl. Stir in the orange zest and crushed fennel seeds, then add the softened butter. Rub the butter between your fingers to incorporate it into the flour until the mixture looks slightly sandy.
+
+4. Whisk the eggs and vanilla in a small bowl, then add this to the flour mix. Use a large spatula to mix until it is a craggy dough, then add the pistachios, almonds, apricots, blueberries (or cranberries) and currants. Mix and knead gently to bring together, forming a heavy, tacky dough.
+
+5. Transfer the dough to the prepared baking tin. Using a spatula, press the dough into an even layer as best you can, then, with a damp hand, pat the dough with your palm to even it further.
+
+6. Bake for about 30 minutes, until the top is golden brown all over. Remove the tin from the oven and allow it to rest for about 10 minutes, until just cool enough to handle. Meanwhile, reduce the oven temperature to 150°C fan-forced.
+
+7. Using the overhanging baking paper as a handle, lift the slab of biscotti out of the tin and place it on a cutting board. Cut the biscotti into fingers roughly 2 cm wide x 10 cm long... the best way to do this is to firstly cut the slab in half to get two rectangular pieces measuring 30 x 10 cm. Using a big sharp knife and pressing down on the biscotti rather than using a sawing motion, cut parallel to the short side into 2 cm wide fingers. You will have 15 fingers per rectangle, though it's common for a few pieces at the ends to break or crumble.
+
+8. Arrange the biscotti fingers over 2 large baking trays spaced a few centimetres apart, then place the trays into the oven. Bake for about 20 minutes – the biscotti should take on just a little colour during that time and be firm in the middle. Remove from the oven and cool completely.
+
+9. When the biscotti have cooled, melt the white chocolate in a small heatproof bowl over a small saucepan of barely simmering water. Stir gently until melted, then remove from the heat.
+
+10. Line a large baking tray with baking paper. Dip one side of each biscotti into the melted chocolate, then use a small spatula to even out the chocolate. Place on the lined baking tray and leave in a cool place for the chocolate to set firmly before storing in an airtight container.
+
+Preparation Tips:
+
+Unlike regular biscotti, the method of smooshing the sticky dough into a baking tin for the first bake is easy and unfussy. Once baked a second time, the biscotti will keep in an airtight container for a week.
+
+Don't forgo the white chocolate, even if you think it's a bit naff. It goes so well, and adds a note of luxury to this down-homey but special treat.`
+  },
+  {
+    id: 342,
+    title: "'Iced VoVo'™ Mini Cakes",
+    author: "Helen Goh",
+    book: "Baking and the Meaning of Life",
+    serves: "Makes 12",
+    time: "1 hr 30 mins",
+    category: "Cakes",
+    ingredients: [
+      "Cakes:",
+      "180 g unsalted butter, soft but not oily, cut into roughly 6 cubes, plus extra 15 g for greasing",
+      "180 g plain flour, plus extra for dusting",
+      "180 g caster sugar",
+      "50 g ground almonds",
+      "1½ teaspoons baking powder",
+      "¼ teaspoon fine sea salt",
+      "3 large eggs, at room temperature",
+      "50 ml full-cream milk, at room temperature",
+      "2 teaspoons sunflower or other neutral oil",
+      "1 teaspoon vanilla extract",
+      "Jam:",
+      "350 g sour cherry (or other red) jam",
+      "1 tablespoon water",
+      "Mascarpone cream:",
+      "100 g mascarpone",
+      "100 g thickened (double) cream",
+      "50 g icing sugar, sifted",
+      "To finish:",
+      "60 g desiccated coconut",
+      "12 fresh cherries"
+    ],
+    method: `1. Preheat the oven to 170°C fan-forced. Brush 12 dariole moulds or a 12-hole muffin tin with the extra softened butter. Sprinkle a little of the extra flour in each mould or muffin hole, then rotate to ensure the base and sides are floured. Turn it upside down over a sink or bin and tap to remove the excess flour.
+
+2. To make the cake batter, sift the flour, sugar, ground almonds, baking powder and salt into the bowl of an electric mixer fitted with the paddle attachment, then add the butter. Beat on low speed for 1 minute, until the mixture resembles large wet crumbs.
+
+3. Place the eggs, milk, oil and vanilla extract in a medium bowl or jug and whisk with a fork to combine. With the mixer on low speed, add the egg mixture to the bowl and beat on low speed for 30 seconds, then increase the speed to medium–high and beat for about 1 minute, until the batter is smooth and light. Divide the batter evenly between the moulds or muffin holes, about 65 g each, then bake on the middle rack of the oven (if using dariole moulds, place them on a baking tray) for 20 minutes, or until a skewer inserted into one of the cakes comes out clean.
+
+4. Allow the cakes to cool for 10 minutes before loosening the edges with a small palette knife. Place a sheet of baking paper on top of the muffin tin, then place a wire rack on top and invert to release the cakes. If the cakes were baked in individual moulds, invert and release the cakes one at a time onto a baking tray lined with baking paper. Set aside for the cakes to cool completely. Trim to level the cakes if they have formed a dome (see Preparation tip).
+
+5. Meanwhile, combine 250 g of the jam and the water in a small saucepan. Place over medium heat until the jam is warm and loosened. Using a sieve, strain the jam into a heatproof bowl and set aside to cool completely.
+
+6. To prepare the mascarpone cream, place the mascarpone, cream and icing sugar in the bowl of an electric mixer fitted with the whisk attachment. Whisk on low speed until combined (around 1 minute), scrape down the bowl, then increase the speed to medium and whip for around 2 minutes, until peaks form. Scrape the mascarpone cream into a piping bag fitted with a 1½ cm nozzle and refrigerate until needed.
+
+7. To assemble, place the coconut in a small bowl. Brush the sides of each cake with the cooled jam, then, working one at a time, roll the cakes in the coconut so that the sides brushed with jam are covered in the coconut.
+
+8. Place the cakes on a serving plate and pipe a ring of mascarpone cream around the top of each sponge. Fill the space created by the ring with about 1 teaspoon of the remaining jam, then place a cherry on top.
+
+Preparation Tips:
+
+If the cakes have domed in the centre during baking, level the tops (which will become the base when they are inverted) so the cakes sit stably on the serving plate.
+
+If you don't have a piping bag to pipe the mascarpone cream around the edges of the cakes, use a ziplock bag and snip one of the ends to create a hole for piping.`
+  },
+  {
+    id: 343,
+    title: "Anzac Cake",
+    author: "Helen Goh",
+    book: "Baking and the Meaning of Life",
+    serves: "8",
+    time: "1 hr 15 mins",
+    category: "Cakes",
+    ingredients: [
+      "Cake:",
+      "100 g rolled oats",
+      "200 ml coconut milk (see Preparation tip)",
+      "170 g plain flour",
+      "1¼ teaspoons baking powder",
+      "¼ teaspoon bicarbonate of soda",
+      "¼ teaspoon fine sea salt",
+      "120 g unsalted butter, at room temperature, plus extra for greasing",
+      "100 g soft light or dark brown sugar",
+      "100 g golden syrup",
+      "2 large eggs, at room temperature",
+      "Topping:",
+      "75 g unsalted butter",
+      "95 g soft light brown sugar",
+      "95 g dried shredded coconut",
+      "60 ml thickened or pure (double) cream",
+      "¼ teaspoon fine sea salt",
+      "To finish:",
+      "icing sugar, for dusting",
+      "whipped cream, to serve"
+    ],
+    method: `1. Preheat the oven to 175°C fan-forced. Grease a 20 x 10 cm loaf tin (1 kg capacity), then line with baking paper, leaving some overhang to lift the cake out once baked.
+
+2. Place the oats in a food processor and pulse a few times. Transfer to a bowl with the coconut milk, stir to combine, then set aside to soak.
+
+3. Sift the flour, baking powder, bicarbonate of soda and salt into a bowl and set aside.
+
+4. Combine the butter, brown sugar and golden syrup in the bowl of an electric mixer fitted with the paddle attachment and mix on medium–high for about 2 minutes, until creamy. Add the eggs, one at a time, beating well after each addition. Scrape down the sides of the bowl, then add the soaked oats and liquid. Beat on low speed until just combined, then add the sifted dry ingredients. Mix for a few seconds, then fold them in by hand using a flexible spatula until combined. Scrape the batter into the prepared tin.
+
+5. Place the tin on a baking tray, then bake for 45–50 minutes, or until a skewer inserted into the cake comes out clean.
+
+6. Meanwhile, place all the topping ingredients in a saucepan and stir over low heat until the butter is melted. Spoon the topping mixture evenly over the surface of the cake when it comes out of the oven, then pop back into the oven for 15 minutes until golden brown.
+
+7. Cool in the tin for 15 minutes before lifting out onto a wire rack to cool completely. Sift some icing sugar over and serve with whipped cream.
+
+Preparation and Serving Tips:
+
+Coconut milk from a tin, rather than the kind sold in a carton, will yield a richer, more fragrant crumb.
+
+The cake needs no adornment except for a light dusting of icing sugar and perhaps a sprig of rosemary in the centre.`
+  },
+  {
+    id: 344,
+    title: "Apple Cakes with Ginger Glaze",
+    author: "Helen Goh",
+    book: "Baking and the Meaning of Life",
+    serves: "Makes 8 mini cakes or 1 large cake",
+    time: "1 hr 20 mins",
+    category: "Cakes",
+    ingredients: [
+      "Apples:",
+      "4 large apples, preferably 2 Granny Smith and 2 Pink Lady",
+      "50 g caster sugar",
+      "30 ml apple cider vinegar",
+      "¼ teaspoon ground cinnamon",
+      "⅛ teaspoon fine sea salt",
+      "20 g unsalted butter, plus extra, softened, for brushing",
+      "Cake:",
+      "225 g plain flour, plus extra for dusting",
+      "1 teaspoon ground ginger",
+      "1 teaspoon ground cinnamon",
+      "1½ teaspoons baking powder",
+      "½ teaspoon bicarbonate of soda",
+      "¼ teaspoon fine sea salt",
+      "160 g caster sugar",
+      "zest of 1 large lemon (reserve juice for the glaze)",
+      "2 large eggs",
+      "100 g sour cream",
+      "150 ml light olive (or sunflower) oil",
+      "1 teaspoon vanilla extract",
+      "Glaze:",
+      "120 g icing sugar, sifted",
+      "½ teaspoon ground ginger",
+      "1–2 tablespoons lemon juice"
+    ],
+    method: `1. Peel and core the apples, then cut into roughly 1 cm dice – you should have about 500 g in total. Place the apples, sugar, cider vinegar, cinnamon and salt into a medium bowl and toss to combine. Allow to macerate at room temperature for about 20 minutes (and up to 1 hour), until the apples have softened a little and released their juices.
+
+2. Meanwhile, grease 8 mini bundt tins (see Preparation tip) with the extra softened butter, then sprinkle each with some flour and rotate to cover the entire tin. Turn the tins upside down over the sink or a bin and tap to remove the excess flour, then set aside in a cool place.
+
+3. When the apples have had their macerating time and have exuded their juices, place a large, wide (preferably non-stick) sauté pan over medium–high heat and add the butter and the apples, along with the juices. Cook, tossing regularly, for about 8 minutes, until the juices evaporate and the apples are beginning to soften and take on some colour. Remove from the heat and set aside to cool to room temperature.
+
+4. Preheat the oven to 165°C fan-forced.
+
+5. To make the cake batter, sift the flour, ginger, cinnamon, baking powder, bicarbonate of soda and salt into a medium mixing bowl and set aside.
+
+6. Combine the sugar and lemon zest in a large mixing bowl and rub together firmly between your thumb and fingers for a few minutes to release the fragrant oils. Add the eggs and whisk together until smooth, then add the sour cream, oil and vanilla. Whisk until thoroughly combined, then add the cooled apple mix and stir gently to combine. Add the sifted dry ingredients and fold everything together with a large flexible spatula until just combined.
+
+7. Using a large spoon, divide the batter evenly between the prepared bundt tins (about 130 g each), then place them on a baking tray. Bake for 15–17 minutes or until a skewer inserted in the middle comes out clean. Let the cakes sit on a wire rack for 10 minutes to cool slightly before turning them out onto a tray lined with baking paper.
+
+8. While the cakes are cooling, combine all the ingredients for the glaze in a small bowl and whisk until smooth. The glaze should be thick but still able to run off a spoon. When the cakes are just barely warm, drizzle the glaze over the top – it should spread itself out evenly, then begin to set into a thin, crusty icing after a few minutes.
+
+Preparation Tip:
+
+Instead of 8 mini bundt cakes, the recipe can be used to bake 1 large bundt cake (same temperature, but bake for 40–45 minutes) or a round 20 cm cake (same temperature, but bake for 55–60 minutes). The bundt has a shorter oven time because the central tube of the tin helps to conduct heat, meaning it bakes faster.`
+  },
+  {
+    id: 345,
+    title: "Perfect Vanilla Cupcakes",
+    author: "Helen Goh",
+    book: "Baking and the Meaning of Life",
+    serves: "Makes 12",
+    time: "1 hr",
+    category: "Cakes",
+    ingredients: [
+      "Cupcakes:",
+      "190 g plain flour",
+      "½ teaspoon baking powder",
+      "¼ rounded teaspoon bicarbonate of soda",
+      "¼ rounded teaspoon fine sea salt",
+      "2 large eggs",
+      "200 g caster sugar",
+      "140 g unsalted butter, very soft",
+      "2 teaspoons sunflower or other neutral oil",
+      "seeds from ½ vanilla bean",
+      "1 teaspoon vanilla extract",
+      "130 ml plain unsweetened kefir drink or buttermilk",
+      "Vanilla icing:",
+      "130 g unsalted butter, soft but not oily",
+      "500 g icing sugar, sifted",
+      "2 teaspoons vanilla extract",
+      "⅛ teaspoon fine sea salt",
+      "60 ml full-cream milk, at room temperature"
+    ],
+    method: `1. Preheat the oven to 160°C fan-forced, and line a 12-hole muffin tin with cupcake liners.
+
+2. To make the cupcakes, first sift the flour, baking powder, bicarbonate of soda and salt into a medium bowl, and set aside for now.
+
+3. Place the eggs and sugar in a food processor and process for 30 seconds to combine. Add the softened butter and process for about a minute, until the mixture is smooth and creamy and the butter is fully incorporated. Add the oil and vanilla (both seeds and extract) and pulse for a few seconds to combine. Now add about half of the sifted dry ingredients and half the kefir (or buttermilk). Pulse 10 times, then add the remaining flour and kefir and pulse another 10 times. Scrape the bowl down with a flexible spatula and pulse a further 10 times until the batter is smooth and creamy.
+
+4. Spoon the batter into the 12 muffin holes, filling them about two-thirds up the sides – about 60 g per cupcake. A large latch-release ice-cream scoop is very useful here if you have one.
+
+5. Bake the cakes for about 20 minutes, or until a skewer inserted into the middle of the cakes comes out clean. Transfer the muffin tin to a wire rack to cool for a few minutes. When cool enough to handle, remove the cupcakes and place on the rack to cool completely. Meanwhile, make the icing.
+
+6. For the vanilla icing, place the butter and half the icing sugar in the bowl of an electric mixer fitted with the paddle attachment and beat on medium–low speed for about 1 minute, until the mixture comes together. Add the vanilla and salt, then increase the speed to medium and beat for another couple of minutes until light and creamy. Reduce the speed to low and gradually add the milk, then add the rest of the icing sugar, 1 heaped spoonful at a time, mixing well between each addition. When all the icing sugar has been added, increase the speed to medium–high and beat for another couple of minutes until light and fluffy. Cover and leave at room temperature for up to 1 day until ready to use.
+
+7. Spread the tops of the cooled cupcakes with the icing, swirling decoratively as you please. Leave the cupcakes plain or scatter cake sprinkles on top.
+
+Preparation and Serving Tips:
+
+The key to success with this beautiful crumb is the consistency of the butter – it must be soft without any part of it melting. Leave the butter at room temperature on the kitchen bench overnight for best results.
+
+Small fresh fruit like berries are delightful as a decoration, especially if making the cakes for an afternoon tea or as part of a dessert table for an event. Alternatively, scatter with sprinkles if making the cupcakes for a birthday party.`
+  },
+  {
+    id: 346,
+    title: "Napkin Cakes with Jam & White Chocolate Cream",
+    author: "Helen Goh",
+    book: "Baking and the Meaning of Life",
+    serves: "Makes 12 individual cakes",
+    time: "1 hr 30 mins plus chilling",
+    category: "Cakes",
+    ingredients: [
+      "Fresh blackberry and lime jam:",
+      "600 g blackberries, halved if large",
+      "200 g caster sugar",
+      "finely grated zest of 1 lime, plus 2 tablespoons juice",
+      "White chocolate cream:",
+      "100 g white chocolate buttons (or chopped into 1 cm pieces, if in a block)",
+      "100 ml pure (double) cream, plus 160 ml extra",
+      "Sponge cake:",
+      "70 ml full-cream milk",
+      "1 teaspoon vanilla bean paste",
+      "4 eggs, separated",
+      "50 ml sunflower oil",
+      "40 g plain flour",
+      "35 g cornflour",
+      "¼ teaspoon fine sea salt",
+      "¼ teaspoon cream of tartar",
+      "70 g caster sugar",
+      "To serve:",
+      "icing sugar, for dusting"
+    ],
+    method: `1. To make the jam, put the blackberries in a medium pan and cook over low heat for about 3 minutes, to a soft pulp, pressing on the fruit as it cooks. Add the sugar and lime juice and stir over low heat until the sugar dissolves, then increase the heat to medium–high and boil rapidly for 20–25 minutes, until the setting point is reached, 105°C on a candy thermometer. Remove from the heat and stir in the lime zest, then set aside to cool completely.
+
+2. To make the white chocolate cream, start by making a ganache: place the white chocolate in a medium bowl and set aside. Put the 100 ml cream in a small, heavy-based saucepan and place over medium–low heat. Cook until just starting to simmer, then pour the cream over the chocolate. Allow to sit for 3 minutes, for the chocolate to soften, then gently stir until melted and fully combined. Cover and refrigerate until cold – about 3 hours (and up to 3 days).
+
+3. To make the sponge cake, preheat the oven to 160°C fan-forced.
+
+4. Line the base of a large baking tray (approximately 40 x 33 cm) with baking paper; do not line or grease the sides.
+
+5. Combine the milk and vanilla bean paste in a small saucepan, bring to a simmer, then set aside and cool to tepid.
+
+6. In a large mixing bowl, whisk the egg yolks and oil together, then add the tepid vanilla milk. Use a hand whisk to combine, then sift in the flour, cornflour and salt, folding through to incorporate.
+
+7. Place the egg whites and cream of tartar in the bowl of an electric mixer fitted with the whisk attachment and beat on medium–high speed until soft peaks form. Continue to beat while drizzling in the sugar, 1 tablespoon at a time, and keep beating for another minute or so, until firm peaks form. Using a large hand whisk, gently fold about one-third of the egg white mix into the yolk mixture, then fold in the remaining two-thirds. Swap the whisk for a large flexible spatula and gently fold until the egg white mixture is incorporated into the yolk mixture.
+
+8. Scrape the batter evenly into the prepared baking tray, using a palette knife to gently smooth the surface. Bake for 10–12 minutes, or until the cake bounces back when lightly pressed, then transfer to a wire rack to cool for about 10 minutes.
+
+9. To release the cake from the tin, run a small knife around the sides, then sift some icing sugar to lightly dust the top of the cake. Place a large piece of baking paper on top of the cake, then put a large cutting board on top of the tray and flip it over to release the cake. Carefully peel away the original sheet of baking paper, which will now be on top. Cut the cake into 12 even squares of 10 cm. (Depending on the size of your baking tray, you may have some offcuts or end up with fewer than 12 squares.)
+
+10. To complete the white chocolate cream filling, place the cold white chocolate ganache in the bowl of an electric mixer fitted with the whisk attachment. Add the remaining 160 ml of cream and whip on medium–high speed until soft waves form. The cream should be firm enough to spoon onto the cakes, but do not overwhip, or it will turn grainy.
+
+11. To assemble the little cakes, place a spoonful of the white chocolate cream in the middle of each square, top with a spoonful of the blackberry lime jam, then gently fold the sponge diagonally so that 2 points join. To serve, arrange the napkin cakes, slightly overlapping, on a serving plate and dust lightly with icing sugar.`
+  },
+  {
+    id: 347,
+    title: "Donovans Chocolate Hazelnut Bombe Alaska",
+    author: "Helen Goh",
+    book: "Baking and the Meaning of Life",
+    serves: "12–16",
+    time: "2 hrs plus overnight freezing",
+    category: "Dessert",
+    ingredients: [
+      "No-churn ice cream:",
+      "1 tin (400 g) condensed milk",
+      "120 g hazelnut praline paste (or Nutella)",
+      "30 g unsweetened cocoa powder",
+      "1 teaspoon vanilla extract",
+      "pinch of fine sea salt",
+      "500 ml pure (double) cream",
+      "Chocolate cake base:",
+      "250 g caster sugar",
+      "120 g dark chocolate (about 70% cocoa), roughly chopped",
+      "100 g unsalted butter, cut into a few pieces",
+      "200 ml water from a recently boiled kettle",
+      "230 g plain flour",
+      "10 g unsweetened cocoa powder",
+      "¾ teaspoon bicarbonate of soda",
+      "¼ teaspoon fine sea salt",
+      "100 g plain unsweetened kefir drink (or buttermilk)",
+      "1 egg, plus 1 egg yolk",
+      "1 teaspoon vanilla extract",
+      "Meringue:",
+      "210 g caster sugar",
+      "60 ml water",
+      "140 g egg whites (from about 4 large eggs)",
+      "1 teaspoon lemon juice or ½ teaspoon cream of tartar",
+      "Chocolate sauce:",
+      "40 g caster sugar",
+      "25 g unsweetened cocoa powder",
+      "pinch of flaky sea salt",
+      "80 g dark chocolate (about 70% cocoa), finely chopped",
+      "1 teaspoon vanilla extract",
+      "200 ml pure (double) cream",
+      "2 tablespoons water from a recently boiled kettle",
+      "To finish:",
+      "120 g roasted hazelnuts, roughly chopped, to serve (optional)"
+    ],
+    method: `1. Start by making the no-churn ice cream. Line a 1 litre pudding-shaped bowl with plastic wrap, making sure there is a generous overhang all around.
+
+2. Place the condensed milk, hazelnut praline paste, cocoa powder, vanilla and salt in a large mixing bowl and use a hand whisk to mix together until fully combined. Set aside for now.
+
+3. Put the cream in the bowl of an electric mixer fitted with the whisk attachment and beat on medium–high speed until soft waves form. Working with about one-third of the whipped cream at a time, fold into the hazelnut mixture – be gentle but thorough. The cream should remain airy and there should not be any visible white streaks.
+
+4. Pour the mixture into the prepared bowl, smooth the top so it is even, then fold the plastic wrap over to cover. Place into the freezer until completely frozen, about 12 hours.
+
+5. Once the ice cream has frozen, make the cake base. Preheat the oven to 160°C fan-forced. Line the base and sides of a rectangular baking tin (approximately 20 x 30 cm) with baking paper.
+
+6. Combine the sugar, chocolate and butter in a large saucepan, pour the hot water over, then place the pan over low heat. Stir occasionally until melted and smooth, then remove from the heat. Sift the flour, cocoa powder, bicarbonate of soda and salt directly into the mixture in the pan, then use a hand whisk to combine until smooth. Add the kefir (or buttermilk), whole egg, egg yolk and vanilla and whisk until smooth. Pour the batter into the prepared baking tin and bake for 20–25 minutes, until a skewer inserted into the centre of the cake comes out clean. Remove from the oven and place on a wire rack to cool.
+
+7. Once the cake has cooled, you are ready to assemble the ice-cream cake. Unmould the ice cream by wetting a clean tea towel under the hot tap, then wringing it out and draping it over the round surface of the bowl. After about a minute, tug gently on the plastic wrap to loosen the ice cream then, using the plastic wrap, lift the ice cream out of the bowl and invert it onto the centre of the sponge – the flat side of the ice cream should now be sitting stably on the cake. Leave the plastic wrap on. With a sharp knife, cut the cake around the ice cream (you may need to raise the plastic wrap from the edges a little to avoid it being snagged) so that the now-circular cake matches the base of the ice cream. Save the offcuts for snacking, they're delicious.
+
+8. Now the ice-cream cake is ready to go back into the freezer. Transfer it to a serving plate (this is the plate on which you will both freeze and eventually serve the bombe) and place it in the freezer, where it will stay until you are ready to cover it with the meringue (you can do this anytime up to a week after freezing).
+
+9. To make the syrup for the meringue, combine 150 g of the sugar with the water in a small saucepan. Place the pan over low heat and stir gently. When the sugar has dissolved, increase the heat to medium–high and bring the syrup to a boil. Do not stir the syrup once it starts to boil, but swirl the pan gently from time to time. Using a candy thermometer, boil the syrup for about 5 minutes, until it reaches 121°C ('firm ball' stage).
+
+10. While the syrup is cooking, place the egg whites in the bowl of an electric mixer fitted with the whisk attachment. The trick here is in the timing – the whites need to be whipped to softly stable peaks at the same time as the sugar syrup reaches the right temperature. Beat the egg whites on medium–low speed until frothy. Add the lemon juice or cream of tartar and continue beating on medium–low until soft peaks form. When the syrup is nearly at 117°C, gradually drizzle in the remaining 60 g of sugar, then increase the speed of the mixer to medium–high and continue to whip the egg whites.
+
+11. When the syrup reaches 121°C, 'firm ball' stage, remove the pan from the heat and slowly pour the hot syrup into the beating egg whites in a thin and steady stream. Try to pour the syrup close to the edge of the bowl to avoid getting it directly onto the whisk, to prevent splattering. When all the syrup has been added, increase the speed to high and continue whisking for about 5–8 minutes, until the meringue is thick, glossy and has cooled to room temperature.
+
+12. You are now ready to cover the ice-cream cake with the meringue. If you are piping little 'kisses', spoon some of the meringue into a large piping bag fitted with a 1 cm nozzle and pipe kisses onto the ice-cream cake, starting at the base. Spoon more of the meringue into the piping bag as needed, until the whole bombe is covered. If you are not piping the meringue, spread it thickly all over the ice-cream cake with a spatula, creating peaks and swirls as you go.
+
+13. When the ice-cream cake is covered with meringue, return the bombe alaska to the freezer, where it will keep until ready to serve (for up to another 7 days).
+
+14. When you are almost ready to serve, make the chocolate sauce. Place the sugar, cocoa powder and salt in a heatproof bowl, add the chocolate and vanilla, then set aside. Put the cream in a small saucepan and place over medium–low heat. When it comes to a simmer, remove from the heat and pour it over the chocolate mix. Add the hot water and allow it to sit for 30 seconds, then whisk to a smooth sauce and decant it into a pouring jug.
+
+15. When ready to serve, remove the bombe alaska from the freezer and use a kitchen blowtorch to gently caramelise the meringue until golden brown.
+
+16. Cut the bombe alaska into thin slices with a hot knife (dip the knife into a jug of hot water then wipe dry before cutting each slice), drizzle with chocolate sauce and scatter the roasted hazelnuts on top, if using. Serve immediately.
+
+Preparation and Serving Tips:
+
+A simpler alternative to piping the meringue is to thickly spread it over the ice-cream cake and then use a spatula to form swirls all over (as shown in the photo). It will be just as impressive!
+
+Once taken out of the freezer, the ice cream won't melt, but will soften into a mousse-like consistency, so don't worry if it can't be served immediately.
+
+The whole bombe can be assembled and kept for up to 1 week in the freezer until ready to serve.`
+  },
+  {
+    id: 348,
+    title: "Carrot Layer Cake with Buckwheat Praline GF",
+    author: "Helen Goh",
+    book: "Baking and the Meaning of Life",
+    serves: "8",
+    time: "1 hr 30 mins",
+    category: "Cakes",
+    ingredients: [
+      "Cake:",
+      "50 g raisins",
+      "30 ml orange juice",
+      "170 g buckwheat flour",
+      "150 g soft dark brown sugar",
+      "50 g ground almonds",
+      "1 teaspoon (gluten-free) baking powder",
+      "1 teaspoon bicarbonate of soda",
+      "1 teaspoon ground ginger",
+      "¼ teaspoon fine sea salt",
+      "150 ml vegetable oil",
+      "2 large eggs",
+      "1 teaspoon vanilla extract",
+      "200 g carrots, coarsely grated",
+      "Buckwheat praline:",
+      "30 g buckwheat groats",
+      "30 g caster sugar",
+      "Icing:",
+      "100 g unsalted butter, softened",
+      "100 g soft dark brown sugar",
+      "220 g cream cheese, chopped into chunks if firm",
+      "1 teaspoon vanilla extract",
+      "pinch of flaky sea salt"
+    ],
+    method: `1. For the cake, combine the raisins and orange juice in a small jar and leave on the kitchen bench to macerate.
+
+2. Preheat the oven to 160°C fan-forced. Grease and line a baking tin approximately 23 x 33 x 2½ cm with baking paper, allowing a generous overhang on the sides to help lift the cake out once baked.
+
+3. Place the buckwheat flour, brown sugar, ground almonds, baking powder, bicarbonate of soda, ground ginger and salt in a large bowl and use a hand whisk to combine.
+
+4. In a separate, medium bowl, whisk together the oil, eggs and vanilla extract, then pour this mixture into the dry ingredients. Add the grated carrot and raisins (including the orange juice) and mix with a large flexible spatula until just combined. Scrape the mixture into the tin and spread to form one even, shallow layer. Bake for about 20 minutes, or until a skewer inserted into the centre comes out clean. Allow the cake to cool in the tin for about 15 minutes before lifting it out onto a wire rack to cool completely.
+
+5. Meanwhile, to make the praline, line a small baking tray with baking paper and set aside. Place the buckwheat groats in a small, dry frying pan and shake gently over medium–low heat for about 3 minutes, until they just begin to take on some colour. Tip the groats out onto a plate. Return the still-warm frying pan to the stove over medium heat and add the caster sugar. Without stirring, allow the sugar to slowly melt, then gently swirl and tilt the pan so the sugar melts and caramelises evenly. When it turns amber and just begins to smoke a little, remove from the heat and stir in the toasted buckwheat groats. Tip the mix onto the lined baking tray and allow to cool completely before breaking it up into small pieces. Store in an airtight container until you are ready to sprinkle the praline on the cake.
+
+6. To make the icing, place the butter and brown sugar in the bowl of an electric mixer fitted with the paddle attachment and beat on medium speed, scraping down the bowl occasionally, for about 2 minutes, until pale and creamy. Add the cream cheese, one-quarter at a time, and continue to beat for 2–3 minutes, until the icing is smooth and light. Add the vanilla and salt, beating until just combined, then set the icing aside until ready to use.
+
+7. To assemble, transfer the cake to a cutting board. With the long side of the cake facing you, cut the cake into 3 even pieces (approximately 11 x 23 cm). Evenly spread one-third of the icing onto one piece of the cake, top with a second piece of cake and another one-third of the icing, then place the third piece of cake on top. Spread evenly with the remaining icing, then refrigerate for at least 1 hour.
+
+8. To serve, trim the edges of the cake using a long serrated knife, to form a neat rectangle, then sprinkle the top with the buckwheat praline.
+
+Preparation and Serving Tips:
+
+Buckwheat in all forms – groats, flakes and flour – is available in health food stores or online.
+
+The cake is best sliced and served when cold.`
   }];
 
 
@@ -11052,7 +12216,8 @@ const CUISINE_META = {
   "Vicky Bennison":      { cuisine: "Italian",            flag: "🇮🇹" },
   "Simon Bajada":        { cuisine: "Baltic",             flag: "🌲" },
   "Tama Carey":          { cuisine: "Sri Lankan",         flag: "🇱🇰" },
-  "Emma Warren":         { cuisine: "Spanish",            flag: "🇪🇸" }
+  "Emma Warren":         { cuisine: "Spanish",            flag: "🇪🇸" },
+  "Helen Goh":           { cuisine: "Australian",         flag: "🇦🇺" }
 };
 
 const RECIPE_SUMMARIES = {
@@ -11378,6 +12543,27 @@ const RECIPE_SUMMARIES = {
   325: "The Catalan fricando: thin veal or beef slices braised with wild mushrooms and finished with a picada.",
   326: "Duck breast rendered to a crisp skin and served pink with roasted cherries and their sharp, syrupy pan juices.",
   327: "Whole sardines salted and grilled hard over charcoal, served with nothing more than lemon and good olive oil.",
+  328: "Crisp chocolate pastry filled with airy dark chocolate mousse and fanned ginger-poached pears, glazed with spiced syrup.",
+  329: "Enriched milk bun scrolls rolled with homemade pistachio praline paste and dried sour cherries, finished with lemon cream cheese icing.",
+  330: "A dramatic oven-puffed parmesan pancake, crisp at the edges and custardy in the centre, draped with edam, mortadella and dressed rocket.",
+  331: "A Bakewell reimagined: crisp shortcrust under a nutty almond-pistachio frangipane studded with fresh plums, cut into portable bars.",
+  332: "A buttery orange-scented babka baked in a bundt tin, swirled with dark chocolate paste and crumbled halva, brushed with sugar glaze.",
+  333: "Coconut sponge baked under a crisp meringue crust, layered with crème fraîche cream, kiwi fruit and passionfruit in Aussie green and gold.",
+  334: "A double-decker chocolate cake enriched with tahini and orange zest, iced with tahini buttercream and shattered sesame brittle.",
+  335: "Champagne-soaked sponge layered with blackcurrant jam and custard cream, capturing the flavour of a Kir Royale in cake form.",
+  336: "A rustic olive oil and polenta bundt with orange and vanilla, crumbly and fragrant, served with marmalade and yoghurt.",
+  337: "Whole boiled oranges puréed into a dense, moist citrus cake, crowned with creamy orange icing for a creamsicle finish.",
+  338: "Cinnamon-spiced coffee loaves in the Malaysian kopi style, iced with whipped condensed milk butter and shards of peanut honeycomb.",
+  339: "Flaky wholemeal pasties packed with slow-roasted squash, parsnip and celery, sharpened with kimchi and bound with mature cheddar.",
+  340: "A Polish-style baked cheesecake on an almond crumb base: dense yet creamy, sharp with lemon, served with crème fraîche and raspberries.",
+  341: "Twice-baked biscotti loaded with almonds, pistachios, apricots and currants, scented with orange and fennel and coated in white chocolate.",
+  342: "A homage to the Iced VoVo biscuit: almond sponge cakes topped with sour cherry jam, mascarpone cream, coconut and a fresh cherry.",
+  343: "Anzac biscuit flavours in loaf form: oats soaked in coconut milk, golden syrup and brown sugar, under a chewy coconut topping.",
+  344: "Mini bundts folded with cider-macerated caramelised apples and warm spice, finished with a sharp lemon and ginger glaze.",
+  345: "Tender, moist vanilla cupcakes made in a food processor with kefir and vanilla bean, piled with silky vanilla buttercream.",
+  346: "Featherlight sponge squares folded like napkins around fresh blackberry lime jam and whipped white chocolate cream.",
+  347: "A showstopper of no-churn hazelnut praline ice cream on chocolate cake, cloaked in Italian meringue with warm chocolate sauce.",
+  348: "A gluten-free layered carrot cake built on buckwheat flour and ground almonds, iced with brown sugar cream cheese and buckwheat praline.",
 };
 
 // Build ingredient → recipe map
@@ -11818,7 +13004,8 @@ const AUTHOR_META = {
   "Vicky Bennison":     { initials:"VB", color:"#A0803A", bg:"rgba(160,128,58,0.12)", desc:"The filmmaker behind the Pasta Grannies films, recording Italian women in their eighties and nineties making pasta by hand before the knowledge goes." },
   "Simon Bajada":       { initials:"SB", color:"#4A6B8A", bg:"rgba(74,107,138,0.12)", desc:"An Australian food writer and photographer living in Stockholm. Baltic maps the rye, dairy, forest and preserving traditions of Estonia, Latvia and Lithuania." },
   "Tama Carey":         { initials:"TC", color:"#CC7A22", bg:"rgba(204,122,34,0.12)", desc:"Chef at Sydney's Lankan Filling Station. Lanka Food is Sri Lankan cooking taken seriously: two curry powders, coconut everywhere, and heat that is built rather than added." },
-  "Emma Warren":        { initials:"EW", color:"#A63A3A", bg:"rgba(166,58,58,0.12)",  desc:"Spanish home cooking from a cook who learned it in Catalan and Balearic kitchens. Spanish at Home is sofrit, picada and long braises, the foundations rather than the flourishes." }
+  "Emma Warren":        { initials:"EW", color:"#A63A3A", bg:"rgba(166,58,58,0.12)",  desc:"Spanish home cooking from a cook who learned it in Catalan and Balearic kitchens. Spanish at Home is sofrit, picada and long braises, the foundations rather than the flourishes." },
+  "Helen Goh":          { initials:"HG", color:"#B0583F", bg:"rgba(176,88,63,0.12)", desc:"Ottolenghi's long-time pastry collaborator and co-author of Sweet, writing from Melbourne and London. Baking and the Meaning of Life is baking as an act of giving, remembering and belonging, with the precision to back it up." }
 };
 
 // ══════════════════════════════════════════════════════

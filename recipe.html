@@ -393,6 +393,10 @@
   gap: 8px;
 }
 .method-panel h2 em { font-style: italic; color: var(--rust); }
+.method-text a.xref, .ingredients-list a.xref { color: var(--rust); text-decoration: underline; text-underline-offset: 2px; }
+.alts-note { margin-top: 20px; font-size: 14px; color: var(--muted); }
+.alts-note ul { margin: 6px 0 0 18px; padding: 0; }
+.alts-note a.xref { color: var(--rust); text-decoration: underline; }
 .method-text {
   font-size: 15px;
   line-height: 1.85;
@@ -484,6 +488,25 @@
 
 <script src="data.js"></script>
 <script>
+// Turn recipe.xrefs [[phrase, id], ...] into links to the referenced recipe.
+function linkRefs(text, recipe) {
+  let html = escHtml(text);
+  (recipe.xrefs || []).forEach(([phrase, id]) => {
+    html = html.split(escHtml(phrase)).join(`<a class="xref" href="recipe.html?id=${id}">${escHtml(phrase)}</a>`);
+  });
+  return html;
+}
+
+// Referenced recipes that aren't in the collection: link an alternative (on-site id or external URL).
+function altsHtml(recipe) {
+  if (!recipe.alts || !recipe.alts.length) return '';
+  const items = recipe.alts.map(([ref, label, target]) => {
+    const href = typeof target === 'number' ? `recipe.html?id=${target}` : escHtml(target);
+    const ext = typeof target === 'number' ? '' : ' target="_blank" rel="noopener"';
+    return `<li>${escHtml(ref)}: <a class="xref" href="${href}"${ext}>${escHtml(label)}</a></li>`;
+  }).join('');
+  return `<div class="alts-note"><strong>Not in this collection. Alternatives:</strong><ul>${items}</ul></div>`;
+}
 
 const favIds = loadFavs();
 window.lvFavIds = favIds; // auth.js uses this to sync UI after sign-in
@@ -612,15 +635,17 @@ if (!recipe) {
           <div class="ingredients-panel is-active" id="panel-ingredients">
             <h2><em>Ingredients</em></h2>
             <ul class="ingredients-list">
-              ${recipe.ingredients.map(i => `<li>${escHtml(i)}</li>`).join('')}
+              ${recipe.ingredients.map(i => `<li>${linkRefs(i, recipe)}</li>`).join('')}
             </ul>
+            ${altsHtml(recipe)}
             ${recipe.ingredients.length ? `<p class="ingredient-count-note">${recipe.ingredients.length} ingredient${recipe.ingredients.length!==1?'s':''}</p>` : ''}
           </div>
 
           <!-- METHOD -->
           <div class="method-panel" id="panel-method">
             <h2><em>Method</em></h2>
-            <div class="method-text">${escHtml(recipe.method)}</div>
+            <div class="method-text">${linkRefs(recipe.method, recipe)}</div>
+            ${altsHtml(recipe)}
           </div>
 
         </div>

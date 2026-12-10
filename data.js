@@ -549,6 +549,7 @@ Slice the meat into 2 cm-thick slices, arrange on plates and spoon over the sauc
       "4 tablespoons coriander leaves, roughly chopped",
       "2 tablespoons fried shallot slices, see Glossary"
     ],
+    alts: [["Ginger garlic paste (page 436)", "Dishoom's ginger and garlic pastes", "https://www.psychologies.co.uk/?p=2372"]],
     method: `Place the ginger garlic paste, salt, lemon juice, turmeric, coriander, chilli and half the pepper in a bowl and mix to combine. Rub into the chicken. Place in the fridge to marinate for 2 hours.
 
 Heat the oil in a large frying pan over medium heat. Add the remaining black pepper and the onion and cook, stirring, for 5 minutes or until softened and starting to colour. Reduce heat slightly, stir in the onion puree and cook for a further 10 minutes or until onion is browned. Increase heat to medium-high, add the chicken with its marinade and cook for 5 minutes to remove any excess liquid. Add 1 cup (250 ml) water and simmer, turning the chicken halfway through, for 15 minutes or until chicken is just cooked through. Check seasoning and add a little extra salt, if necessary. Transfer to a serving dish and garnish with shredded ginger, coriander leaves and fried shallots.`
@@ -608,6 +609,7 @@ Heat the mustard oil in a large frying pan over medium heat. Add the mustard, fe
       "1/2 teaspoon garam masala",
       "2 tablespoons chopped coriander leaves"
     ],
+    alts: [["Ginger garlic paste (page 436)", "Dishoom's ginger and garlic pastes", "https://www.psychologies.co.uk/?p=2372"]],
     method: `Heat 2 teaspoons of oil in a wide-based frying pan over medium-low heat. Add the spices and cook until they start to pop, stirring occasionally and taking care not to burn, for 10 minutes or until just starting to brown. Add the chilli and ginger garlic paste and cook for 2 minutes or until fragrant. Stir through the ground cumin and cook for a further 1 minute. Add the duck pieces and mix thoroughly with the onion, using tongs to roll the pieces in the pan to coat. Cook for 2-3 minutes before adding the tomato, tomato paste, salt, orange juice and 1/2 cup (125 ml) water. Bring to the boil and reduce heat to low and simmer, turning the duck halfway through cooking, for 45 minutes or until duck is tender. Add a little extra water if the sauce dries out too much. The sauce should cling to the duck when finished, not be too wet. Remove the cinnamon stick. Season with salt and sprinkle with the garam masala. Top with the coriander leaves and serve with chapati.`
   },
   {
@@ -646,6 +648,7 @@ Heat the mustard oil in a large frying pan over medium heat. Add the mustard, fe
       "1/4 cup fried shallot slices, see Glossary",
       "1/4 cup fried curry leaves"
     ],
+    alts: [["Ginger garlic paste (page 436)", "Dishoom's ginger and garlic pastes", "https://www.psychologies.co.uk/?p=2372"]],
     method: `Soak the kokum in 100 ml water for 30 minutes. Discard kokum and reserve water.
 
 Season the rice flour with a little salt and pepper and dust the fish in the flour to lightly coat, shaking off any excess. Heat the oil in a deep-fryer or large saucepan to 180C. Fry the fish in batches, 2 pieces at a time, taking care not to break it. Remove and drain on paper towel. In the same oil, fry the eggplant for 3-4 minutes or until golden. Drain and set aside.
@@ -679,6 +682,7 @@ Mix together the ground spices and salt in a small bowl. Add to the onion, stir 
       "225 g thick plain yoghurt",
       "75 ml buttermilk"
     ],
+    alts: [["Ginger garlic paste (page 436)", "Dishoom's ginger and garlic pastes", "https://www.psychologies.co.uk/?p=2372"]],
     method: `To make the yoghurt marinade, place all the ingredients together in a bowl and mix to combine. Massage the marinade into the duck until thoroughly coated. Set aside for 30 minutes.
 
 Heat the mustard oil in a large, deep saucepan over medium heat. Add the garlic and onion and cook, stirring, for 3 minutes or until softened and starting to colour. Add the duck with the marinade and 100 ml water and stir to combine. Cover with a lid, reduce heat to low and simmer for 25 minutes. Turn the duck pieces over in the gravy and cook for a further 25 minutes or until cooked. You may need to add a little extra water if the gravy dries out too much. Remove lid, add the vinegar and cook for 2-3 minutes. Remove from heat and stir through the coriander and chilli. Serve with chapati or roti.`
@@ -779,6 +783,7 @@ Without removing the shells, butterfly the prawns by making a split down the cen
       "1 tablespoon tamarind puree",
       "1 tablespoon caster sugar"
     ],
+    alts: [["Ginger garlic paste (page 436)", "Dishoom's ginger and garlic pastes", "https://www.psychologies.co.uk/?p=2372"]],
     method: `Place the turmeric, chilli powder, ground coriander, salt and vegetable oil in a bowl and mix to make a paste. Add the prawns and toss to coat well. Set aside.
 
 To make the tamarind sauce, heat the oil in a frying pan over medium heat. Add the mustard seeds and fenugreek seeds and cook for 30 seconds or until they start to pop, taking care not to let them burn. Add the shallot and green chilli and cook for 2 minutes or until softened but not coloured. Stir in the ginger garlic paste and curry leaves and cook for 1 minute. Add the tomato and cook for 2 minutes or until softened. Add the ground spices, salt, tamarind and sugar and bring to a simmer. Cook for 5 minutes or until the sauce thickens. Remove from heat and set aside. If you want to make the sauce ahead of time, you'll need to reheat it in a frying pan or saucepan. Make sure it's hot when the prawns are being cooked, so you can do the final assembly.
@@ -809,6 +814,7 @@ To cook the prawns, heat a frying pan over high heat. Add the prawns and cook fo
       "2 teaspoons black peppercorns",
       "2 small dried chillies"
     ],
+    alts: [["Ginger garlic paste (page 436)", "Dishoom's ginger and garlic pastes", "https://www.psychologies.co.uk/?p=2372"]],
     method: `To make the black pepper masala, place all the ingredients in a frying pan over low heat and dry roast for 1 minute or until fragrant. Allow to cool before grinding to a fine powder in a spice grinder.
 
 Heat the oil in a heavy-based frying pan over medium heat. Add the cinnamon and cardamom and cook for 20 seconds. Add the onions and cook for 4 minutes or until softened and starting to colour. Stir in the black pepper masala and cook for 1 minute or until fragrant. Add the ginger garlic paste, curry leaves, tomato and salt and cook, stirring, for 2 minutes. Add the chicken and cook for 2 minutes, stirring to coat the chicken in the spice mix. Add 100 ml water (the water is to stop the masala base from burning, not to make a sauce), cover pan with a lid, reduce heat to low and cook for 6 minutes. Turn the chicken and cook for a further 6 minutes or until tender. The chicken should be nicely coated with the cooked masala paste. Stir through the lime juice and discard the cinnamon stick. Top with fried curry leaves and serve with appams or steamed rice.`
@@ -1182,6 +1188,7 @@ Serve in warmed bowls, finishing with the remaining parmesan and some cracked pe
       "sea salt and freshly ground pepper",
       "4 tablespoons smoked ricotta salata, or grated parmesan, or olive oil, or fresh basil leaves"
     ],
+    alts: [["Basic / Napoli tomato sauce (page 219)", "Gourmet Traveller basic tomato sauce", "https://www.gourmettraveller.com.au/recipe/chefs-recipes/basic-tomato-sauce-recipe-17023/"]],
     method: `For the cannelloni, lay out the pasta sheets on a lightly floured workbench or wooden board and cut a 9 cm (3 1/4 inch) square, using a ruler if you roll it around your rolling pin the edges should naturally overlap by 3-4 cm (depending on how much you adjust the size of the square, based on the thickness of your rolling pin). Once you get the size right, cut the pasta sheets into squares.
 
 Lightly brush the front edge of a pasta square with water and wrap it around the rolling pin, pressing down firmly where the two edges meet. Gently pull the cannelloni off the rolling pin and place it upright on the work surface so it holds its shape. Repeat until all the cannelloni are made, then leave to dry for several hours, preferably overnight.
@@ -1252,6 +1259,7 @@ Serve in warmed bowls.`
       "squeeze of lemon juice",
       "fennel fronds, to garnish - optional"
     ],
+    alts: [["Basic / Napoli tomato sauce (page 219)", "Gourmet Traveller basic tomato sauce", "https://www.gourmettraveller.com.au/recipe/chefs-recipes/basic-tomato-sauce-recipe-17023/"]],
     method: `To prepare the prawns, take the head off the body, remove the liver parts under cold running water and reserve the head for the sauce. Peel the shell off the body, leaving only the tail segment, then remove the dark digestive tract that runs the length of the body. Reserve the shells for the sauce as well.
 
 For the sauce, place a saucepan over medium heat, add half the olive oil and the reserved prawn heads and shells and cook really well for 5-6 minutes, stirring so they colour evenly. Add the herbs and Napoli tomato sauce and bring to a slow simmer. Add the remaining olive oil, cover the pan with a lid and cook the sauce over the lowest possible heat for 45 minutes, stirring occasionally to make sure it doesn't catch on the bottom. Pass through a colander with large holes, pushing with the back of a ladle to squeeze the juices out of the prawn heads.
@@ -1775,6 +1783,7 @@ Press scoops of the banana coconut ice-cream between slices of apple to make san
       "baby (micro) parsley leaves (optional), to serve",
       "seeded crackers (see recipe, right), or vegetable chips, to serve"
     ],
+    xrefs: [["seeded crackers (see recipe, right)", 64]],
     method: `Place the cashews in a large bowl, cover with the warm water and allow to soak for 1 hour. Drain and set aside.
 
 Place the kale in a bowl, cover with the boiling water and allow to stand for 1-2 minutes. Drain and pat dry with paper towel. Place the cashews and kale in a food processor and process until finely chopped. Add the oil, garlic, lemon juice, tahini, cold water, salt and pepper and process until smooth. Refrigerate until chilled.
@@ -2326,7 +2335,7 @@ Brush the chicken with oil and sprinkle with salt and pepper. Heat a char-grill 
 
 Combine the flour and salt in the bowl of an electric mixer fitted with the dough hook attachment. Add the yeast mixture and the remaining milk and mix on low speed to form a shaggy dough. Add the egg and butter, increase the speed to medium and knead for 5-7 minutes or until the dough is smooth and elastic and pulls away from the side of the bowl.
 
-Cover the bowl of your mixer with plastic wrap and set aside in a warm place for 1-1 1/2 hours or until the dough has doubled in size (see page 334 for my favourite proving options).
+Cover the bowl of your mixer with plastic wrap and set aside in a warm place for 1-1 1/2 hours or until the dough has doubled in size.
 
 Generously spray a 27 cm (10 3/4 inch) bundt tin with oil or brush it with melted butter.
 
@@ -2360,6 +2369,8 @@ For the glaze, whisk the sour cream, icing sugar and vanilla together, adding 3-
       "2 teaspoons vanilla bean paste",
       "1/4 teaspoon almond extract"
     ],
+    xrefs: [["Sweet bread dough (page 336)", 87]],
+    alts: [["Crème pâtissière (page 385)", "Pastry cream (Sally's Baking Addiction)", "https://sallysbakingaddiction.com/pastry-cream-recipe/"]],
     method: `Knock back the risen bread dough. Turn the dough out onto your lightly floured bench and roll it into a large rectangle, approximately 30 x 40 cm (12 x 16 inches). I try to roll it out really evenly for the best end result.
 
 Spread the creme patissiere over the dough and scatter the diced apple over the top. Roll it up into a tight log, then cut the log into 2.5 cm (1 inch) scrolls.
@@ -2401,7 +2412,7 @@ Once the dough comes away from the side of the bowl, add the butter and mix unti
 
 Turn the dough out onto your lightly floured bench, flour your hands and bring the dough together into a ball.
 
-Place the dough in a large, lightly oiled bowl and cover with plastic wrap to create a nice humid environment. Leave the dough in a warm place to rise for 1-1 1/2 hours or until it has doubled in size (see page 334 for my favourite proving options).
+Place the dough in a large, lightly oiled bowl and cover with plastic wrap to create a nice humid environment. Leave the dough in a warm place to rise for 1-1 1/2 hours or until it has doubled in size.
 
 Once the dough has doubled, knock it back (the best bit) by pressing down on the dough to knock out all of that beautiful air trapped inside. Turn the dough out onto a very lightly floured bench and gently push out the excess air. At this point, the dough is ready to shape into whatever yeasty bake you are making.`
   },
@@ -2428,7 +2439,7 @@ Once the dough has doubled, knock it back (the best bit) by pressing down on the
 
 Meanwhile, combine the flour and salt in the bowl of an electric mixer fitted with the dough hook attachment. Add the yeast mixture, warm water, butter and egg and mix for 7-10 minutes on medium speed or until the dough pulls away from the side of the bowl.
 
-Turn the dough out onto your lightly floured bench and bring it into a ball. Transfer the dough to a lightly oiled bowl and cover the bowl with plastic wrap. Set aside in a warm place for 1-1 1/2 hours or until the dough has doubled in size (see page 334 for my favourite proving options).
+Turn the dough out onto your lightly floured bench and bring it into a ball. Transfer the dough to a lightly oiled bowl and cover the bowl with plastic wrap. Set aside in a warm place for 1-1 1/2 hours or until the dough has doubled in size.
 
 Sprinkle a baking tray with cornmeal or semolina. Lightly flour your bench, gently turn the dough out and lightly press down to spread it out until it's around 2.5 cm (1 inch) thick. Use a 6 cm (2 1/2 inch) ring cutter to cut out 10 muffins. Place the muffins on the baking tray and sprinkle them with more cornmeal or semolina. Set aside in a warm place for around 30 minutes or until the muffins are puffy.
 
@@ -2458,6 +2469,8 @@ Split the muffins and eat them while they're still warm, or toast them. Spread l
       "90 g (3 1/4 oz) icing (confectioners') sugar",
       "1 teaspoon vanilla bean paste"
     ],
+    xrefs: [["Sweet bread dough (page 336)", 87]],
+    alts: [["Hazelnut praline paste (page 388)", "Hazelnut praline paste (A Baking Journey)", "https://www.abakingjourney.com/hazelnut-praline-paste/"]],
     method: `For the filling, mix the brown sugar, cinnamon and butter together to form a paste. Set aside.
 
 Knock back the risen bread dough. Turn the dough out onto your lightly floured bench and roll it into a large rectangle, approximately 30 x 40 cm (12 x 16 inches). I try to roll it out really evenly for the best end result. Spread the butter mixture over the dough and sprinkle the hazelnut meal over the top. Roll the dough up into a tight log, then cut the log into 2.5 cm (1 inch) scrolls.
@@ -2497,6 +2510,7 @@ Mix it up! If you want to go hard on the hazelnut flavour, leave out the coffee 
       "Vanilla chantilly cream (page 385), to serve",
       "Fresh berries, mango and passionfruit, to serve"
     ],
+    alts: [["Vanilla chantilly cream (page 385)", "Crème chantilly (Baking Like a Chef)", "https://www.bakinglikeachef.com/chantilly-cream-recipe-creme-chantilly/"]],
     method: `Preheat the oven to 180C (350F). Line a 23 cm (9 inch) round cake tin with baking paper.
 
 Using an electric mixer fitted with the whisk attachment, whisk the egg whites and salt until foaming. Slowly add the caster sugar and whisk until a thick meringue has formed.
@@ -2572,6 +2586,8 @@ Pour the ganache all over the top of the cheesecake - it will set as it hits the
       "Vanilla chantilly cream (page 385)",
       "Icing (confectioners') sugar, for dusting"
     ],
+    xrefs: [["Sweet bread dough (page 336)", 87]],
+    alts: [["Vanilla chantilly cream (page 385)", "Crème chantilly (Baking Like a Chef)", "https://www.bakinglikeachef.com/chantilly-cream-recipe-creme-chantilly/"]],
     method: `Knock back the risen bread dough. Turn the dough out onto your lightly floured bench and divide it into 10 even pieces. To shape the dough into perfect balls, cup your hand around a dough ball and move it in a circular motion until it forms a smooth ball.
 
 Line a baking tray with baking paper or a silicone baking mat and place the balls on the tray, leaving 5 cm (2 inches) between them to allow for rising (you don't want them to be touching each other when baking). Set aside in a warm place for 30 minutes or until puffy and doubled in size. Meanwhile, preheat the oven to 180C (350F).
@@ -2597,7 +2613,7 @@ Slice each bun across the top without cutting through to the base. Fill the slit
       "120 g (4 1/4 oz) almond meal",
       "30 g (1 oz) dark cocoa powder",
       "1 1/2 teaspoons baking powder",
-      "1 large gelatine leaf (see page 16)",
+      "1 large gelatine leaf",
       "600 ml (21 fl oz) thickened (whipping) cream",
       "1 teaspoon vanilla bean paste",
       "200 g (7 oz) dark chocolate (minimum 54%), chopped",
@@ -3553,6 +3569,7 @@ When all the rice cakes are crunchy, place them in a bowl with the Korean sweet 
       "1 teaspoon ground sumac",
       "1 tablespoon toasted flaked almonds (optional)"
     ],
+    alts: [["Taratoor (page 42)", "Taratoor, in Rumi extract (Readings)", "https://www.readings.com.au/news/a-recipe-from-rumi"], ["Toum (page 34)", "Toum from Rumi, shared by Nigella", "https://www.nigella.com/instagram/18087497044484164"]],
     method: `Preheat your oven to 200C (400F).
 
 Line a baking tray with baking paper and brush it with a little olive oil.
@@ -3585,6 +3602,7 @@ If using the flaked almonds, you could simply sprinkle them on top or get pretty
       "2 flatbreads, cut into 3 cm (1 1/4 in) triangles and fried (see page 49)",
       "Ground sumac, for garnish"
     ],
+    alts: [["Toum (page 34)", "Toum from Rumi, shared by Nigella", "https://www.nigella.com/instagram/18087497044484164"]],
     method: `Drain the chickpeas then place in a saucepan with plenty of cold water. Bring to the boil over a high heat, then reduce the heat to low and simmer for 1 hour, or until tender. Remove from the heat, stir in the salt, then leave to cool in the liquid.
 
 While the chickpeas are cooling, preheat a charcoal barbecue. Cut the zucchini in half lengthways and place in a bowl. Add 2 tablespoons of the olive oil, season with salt and pepper and toss to coat well.
@@ -3665,6 +3683,7 @@ I would suggest leaving it for 5 minutes after mixing then coming back to it wit
       "50 ml (1 3/4 fl oz) Lemon dressing (page 46)",
       "3 green almonds, finely sliced"
     ],
+    alts: [["Taratoor (page 42)", "Taratoor, in Rumi extract (Readings)", "https://www.readings.com.au/news/a-recipe-from-rumi"]],
     method: `Fill two small bowls with cold water and ice and set aside.
 
 Fill a small pot with heavily salted water and bring to the boil over a high heat. Add the peas to the pot and boil for 1 minute before removing with a slotted spoon and placing in the iced water. Drain once cold.
@@ -3698,6 +3717,7 @@ Place all the ingredients in a bowl, adding the dressings last, and mix well. Se
       "1 tablespoon ground sumac",
       "1 teaspoon Turkish chilli powder"
     ],
+    alts: [["Taratoor (page 42)", "Taratoor, in Rumi extract (Readings)", "https://www.readings.com.au/news/a-recipe-from-rumi"], ["Baharat (page 24)", "Baharat, in Rumi extract (Readings)", "https://www.readings.com.au/news/a-recipe-from-rumi"]],
     method: `Remove the chicken from the fridge about 20 minutes before you want to cook it and preheat your oven to 220C (425F).
 
 Rub the vegetable oil all over the chicken then season with the salt and baharat. Place in a roasting tin and cook for approximately 1 hour and 20 minutes. To check that your chicken is cooked, pierce the thigh with a knife - the juices should be clear. Remove from the oven and allow to rest for about 20 minutes before carving. Lower the oven temperature to 180C (350F).
@@ -3767,6 +3787,7 @@ Strain the freekeh, then place in a bowl and let it cool to room temperature. Ad
       "60 ml (1/4 cup) Taratoor (page 42)",
       "30 ml (1 fl oz) Lemon dressing (page 46)"
     ],
+    alts: [["Taratoor (page 42)", "Taratoor, in Rumi extract (Readings)", "https://www.readings.com.au/news/a-recipe-from-rumi"]],
     method: `Drain the chickpeas then place in a saucepan with plenty of cold water. Bring to the boil over a high heat, then reduce the heat to low and simmer for 1 hour, or until tender. Remove from the heat, stir in the salt, then leave to cool in the liquid.
 
 While the chickpeas are cooking, preheat your oven to 220C (425F).
@@ -3796,6 +3817,7 @@ Serve on a serving platter or in a salad bowl. Sprinkle with a little extra suma
       "Pinch of salt flakes",
       "Lemon wedges, to serve"
     ],
+    alts: [["Baharat (page 24)", "Baharat, in Rumi extract (Readings)", "https://www.readings.com.au/news/a-recipe-from-rumi"]],
     method: `Marinate the chicken livers with the baharat and salt. Set aside.
 
 Heat the oil in a heavy-based frying pan over a high heat. When the oil begins to smoke, carefully add the chicken livers to the pan, trying not to overcrowd it. Maintain a high heat and cook for 1 minute, then turn and cook for another minute.
@@ -5189,6 +5211,7 @@ Fillet the fish by using a fork to remove the top fillets from the three fillets
       "¼ tsp cream of tartar",
       "Burnt lemon (optional), to serve"
     ],
+    alts: [["Labneh (see above)", "Labneh (Great British Chefs)", "https://www.greatbritishchefs.com/recipes/labneh-balls-recipe"]],
     method: `1. For the labneh, put the yoghurt and salt into a bowl and mix well. Line a medium sieve with a piece of cheesecloth, or a clean tea towel, with plenty of cloth hanging over the sides. Add the yoghurt, using the sieve to completely encase it, then set the sieve over a bowl and place a weight on top (a couple of tins will do). Refrigerate overnight. When the labneh is ready, discard the liquid collected and store the labneh in a sealed container in the fridge for up to 3 days. You'll make about 250g of labneh. Measure out 200g for the possets and use the rest for breakfast or to spread on toast.
 
 2. For the posset, combine the lemon zest, juice and sugar in a medium saucepan and bring to the boil on a medium-high heat, stirring occasionally to dissolve the sugar. In a separate saucepan, warm the double cream on a medium heat until just starting to gently bubble. Off the heat, pour all the cream into the lemon mixture and whisk to combine, then whisk in the labneh until smooth. Strain through a fine-mesh sieve. Divide between eight tall glasses. Refrigerate for at least 4 hours, or overnight.
@@ -5906,7 +5929,7 @@ Fillet the fish by using a fork to remove the top fillets from the three fillets
 
 4. Separate the eggs. Whisk the oil into the flour, followed by the chamomile milk. Then add the egg yolks, salt, honey and vanilla.
 
-5. Whisk the egg whites and sugar to a French meringue with medium peaks according to the instructions on page 118. Add 2–3 tablespoons of meringue into the yolk/flour mixture and whisk until combined. Then fold the rest of the meringue into the mixture in thirds, trying not to deflate the mixture too much.
+5. Whisk the egg whites and sugar to a French meringue with medium peaks. Add 2–3 tablespoons of meringue into the yolk/flour mixture and whisk until combined. Then fold the rest of the meringue into the mixture in thirds, trying not to deflate the mixture too much.
 
 6. Pour the batter into the cake tin, tapping the tin a few times on the counter to burst any large bubbles and to level the batter, and bake for 50–55 minutes — it will be risen and springy. Turn the cake upside down as soon as it comes out of the oven to cool. You may need to balance it on some tins to give it some height!
 
@@ -6147,7 +6170,7 @@ To mix in the food processor, blitz the walnuts with the caster sugar until fine
 
 3. Soak the raisins by covering in boiling water for 10 minutes, then drain before using. Chop the chocolate into 1cm pieces.
 
-4. In the bowl of a stand mixer, add the milk, honey and egg on top of the warm tangzhong, followed by the dry ingredients, vanilla seeds and zest. Mix according to the instructions on page 123.
+4. In the bowl of a stand mixer, add the milk, honey and egg on top of the warm tangzhong, followed by the dry ingredients, vanilla seeds and zest. Mix to combine.
 
 5. Once full gluten development is reached (this is when you can pull a thin, almost translucent layer with the dough), add the raisins and chocolate and mix for 1–2 minutes until well combined.
 
@@ -6464,7 +6487,7 @@ To mix in the food processor, blitz the walnuts with the caster sugar until fine
 
 4. Leave to cool for 10 minutes in the tins, then turn out and cool completely on a cooling rack. Wrap and transfer to either the fridge overnight or the freezer. It is essential the sponges are very cold or they won't cut well.
 
-5. Make the chocolate buttercream according to the marble cake with chocolate frosting instructions on page 144.
+5. Make the chocolate buttercream.
 
 6. To assemble, slice each cake into three layers. Remember, they must be chilled! Semi-frozen, even. A large serrated knife is your friend here.
 
@@ -6520,6 +6543,7 @@ To mix in the food processor, blitz the walnuts with the caster sugar until fine
       "250g butter, softened",
       "4g flaky sea salt (about 1⅛ tsp — start with less if nervous)"
     ],
+    alts: [["Pastry cream (page 338)", "Pastry cream (Sally's Baking Addiction)", "https://sallysbakingaddiction.com/pastry-cream-recipe/"], ["Genoise (page 131)", "Tartine's génoise (from the Tartine book; ingredients only online)", "https://www.eatyourbooks.com/library/recipes/261620/genoise"], ["Genoise (page 131)", "Genoise (King Arthur)", "https://www.kingarthurbaking.com/recipes/genoise-recipe"]],
     method: `1. For the vanilla custard, make according to the instructions for the pastry cream on page 338. Once cool, whisk on a medium speed for 1–2 minutes to loosen until smooth. In a separate bowl, whip the cream till thick and can hold a peak (but not stiff!), then fold the mixtures together in two to three additions.
 
 2. For the pistachio mousseline cream, heat the milk and half the sugar on the stovetop until simmering. Whisk the egg with the pistachio paste, cornflour and the rest of the sugar. Once the milk mixture is bubbling, pour a little over the paste mix to temper then add in the rest and return the whole mixture to the stovetop. Cook — whisking all the time — until the mixture is very thick. Pour into a clean container, cover and chill completely.
@@ -6572,6 +6596,7 @@ To mix in the food processor, blitz the walnuts with the caster sugar until fine
       "Plus:",
       "Melted apricot jam or a little simple syrup, to glaze (optional)"
     ],
+    alts: [["Tart pastry (page 119)", "Brisee Butter Crust (Natalie Paull)", 214], ["Frangipane (page 339)", "Frangipane (King Arthur)", "https://www.kingarthurbaking.com/recipes/frangipane-almond-cream-recipe"]],
     method: `1. To make the fancy rhubarb strips, preheat the oven to 180°C/160°C fan.
 
 2. Add the rhubarb and sugar into a long baking dish. You want to keep the rhubarb in long pieces so you can cut long, elegant strips later. Pour over just enough water to submerge the rhubarb. Cover with foil to avoid colouring in the oven.
@@ -6586,7 +6611,7 @@ To mix in the food processor, blitz the walnuts with the caster sugar until fine
 
 7. Preheat the oven to 190°C/170°C fan.
 
-8. To line the tart, roll out the soft tart pastry in between two sheets of baking paper until it's around 3mm thick. Line and blind bake according to the instructions on page 121 until dry and light golden, about 25 minutes. Leave to cool.
+8. To line the tart, roll out the soft tart pastry in between two sheets of baking paper until it's around 3mm thick. Line and blind bake until dry and light golden, about 25 minutes. Leave to cool.
 
 9. Reduce the oven temperature to 180°C/160°C fan. Once cool, spread half the frangipane in the tart case, then spoon over the rhubarb compote, followed by the rest of the frangipane. Smooth the top. Bake for 40–50 minutes until golden. Leave to cool.
 
@@ -6755,7 +6780,7 @@ Italian meringue:
       "5g fine salt (about 1 tsp)",
       "40g caster sugar",
       "70g butter, softened",
-      "Egg wash (see page 343)"
+      "Egg wash"
     ],
     method: `1. To make the tangzhong, off the heat whisk the milk, flour and water together.
 
@@ -6968,13 +6993,13 @@ Italian meringue:
 
 5. On a lightly floured work surface, roll out half the dough to an even 4 mm (⅛ in) thickness. Keep moving the dough and flouring underneath as you roll. If the dough cracks, it doesn't matter – just collect it up and re-knead it lightly. If the cookies or dough stick to the work surface, shimmy an offset spatula underneath to loosen them.
 
-6. It's a good tip to use square wooden dowel runners to help maintain an even thickness in the dough (see Top tips, page 32). Place the dowel alongside the dough after the first few rolls and keep rolling until the pin hits the top of the dowel. Use a 7 cm (2¾ in) round cutter to stamp out the cookies. Immediately lift them onto the lined baking tray. Collect up the scraps and roll again. Repeat the process with the remaining portion of dough.
+6. It's a good tip to use square wooden dowel runners to help maintain an even thickness in the dough. Place the dowel alongside the dough after the first few rolls and keep rolling until the pin hits the top of the dowel. Use a 7 cm (2¾ in) round cutter to stamp out the cookies. Immediately lift them onto the lined baking tray. Collect up the scraps and roll again. Repeat the process with the remaining portion of dough.
 
 7. The high ratio of butter keeps the dough tender enough to endure multiple (up to three or four) re-rolls. The re-rolled cookies may bake with a little doming, but all will be well when filled.
 
 8. Before baking, prick three rows of marks in the centre of each cookie with a fork, so they look like deep-set buttons. Bake for 20–30 minutes until set (when you can easily lift one up) – they should be fully cooked and dry looking, but not brown. Remove from the oven and place the trays on a wire rack to cool for 20–30 minutes before filling. If you have browned the cookies, they are still fill-able and edible. They aren't the best cookie to turn into a cheesecake crumb so just call them Toasted Tangelo Custard Creams. Chin up, baker!
 
-9. The cookies aren't super sweet but the frosting will bring the saccharine! While the cookies bake, juice the tangelos (don't strain) to give you around 120 g/ml (4½ oz) of juice. Reduce this in the microwave (preferred method) or on the stovetop to give 30 g/ml (1 oz). See Reduce the juice (page 21).
+9. The cookies aren't super sweet but the frosting will bring the saccharine! While the cookies bake, juice the tangelos (don't strain) to give you around 120 g/ml (4½ oz) of juice. Reduce this in the microwave (preferred method) or on the stovetop to give 30 g/ml (1 oz).
 
 10. Place the reduced juice into the bowl of a stand mixer and add the remaining frosting filling ingredients. Beat with the paddle attachment on speed 4 (below medium) for 8 minutes, until the frosting is fluffy, ultra-creamy and pale pastel orange. It should hold its shape and not be melty or slack. If the frosting does slump, take the bowl and paddle off the mixer and chill for 30 minutes. Return to the mixer and keep beating until cool and fluffy.
 
@@ -7021,7 +7046,7 @@ Italian meringue:
 
 6. No need to chill again – these can go straight in the oven to bake for about 40–50 minutes until firmly set (when you can easily lift one up). They should look dry, not gummy, and the colour will be a honey gold hue. Remove from the oven, make the sweet salty sprinkle by mixing the sugar and salt in a small bowl and dust over the cookie tops while they are hot. Place the trays on a wire rack to cool completely for 10–15 minutes before filling, or cool in the oven overnight. (If the oven temperature is any higher or you dust the raw dough with the sprinkle pre-bake, the cookies will start to contract and dome, making them a bit funny looking, and tricky to fill without overloading the curved space with excess frosting. If they are still warm, flatten with a heavy tray on top. The edges may crack a little.)
 
-7. Make the lime frosting filling while the cookies are baking and cooling. Zest the second lime and set aside. Reduce the lime juice in the microwave (preferred method) or on the stovetop to give 30 g/ml (1 oz). See Reduce the juice (page 21).
+7. Make the lime frosting filling while the cookies are baking and cooling. Zest the second lime and set aside. Reduce the lime juice in the microwave (preferred method) or on the stovetop to give 30 g/ml (1 oz).
 
 8. Place the reduced lime juice into the bowl of a stand mixer and add the zest and remaining ingredients on top. Beat with the paddle attachment on speed 4 (below medium) for 10 minutes until the frosting is fluffy, pale and ultra-creamy. Scrape the bowl sides down twice. The frosting should hold its shape and not be melty or slack. (If the frosting does slump, take the bowl and paddle off the mixer and chill for 30 minutes. Return to the mixer and keep beating until cool and fluffy.)
 
@@ -7227,6 +7252,7 @@ Italian meringue:
       "3 g (1/10 oz/¼ teaspoon) vanilla paste",
       "teeny pinch of sea salt flakes"
     ],
+    xrefs: [["Brisee butter crust (page 71)", 214], ["Super flaky buckwheat crust (page 76)", 216]],
     method: `1. Heat your oven to 130°C (265°F) and scatter the pecans onto a shallow baking tray. Bake for 25–30 minutes until they're just starting to darken on the outside and are the palest brown inside – cut or snap one open to assess. Set 20 g (¾ oz) aside for the end decoration and use the rest for the filling. Keep the oven on 130°C (265°F) and set a rack on a low shelf and remove the upper racks.
 
 2. Set up a double boiler: heat 5 cm (2 in) deep water in a 20 cm (8 in) saucepan to a low simmer and choose a heatproof bowl large enough that the base won't touch the water when resting on top of the saucepan.
@@ -7259,9 +7285,10 @@ Italian meringue:
       "30 g (1 oz) egg white (from approx. 1 egg), lightly whisked",
       "½ to 1 whole nutmeg, depending on your nutmeg love level"
     ],
+    xrefs: [["Vanilla malt crème anglaise (page 262)", 229], ["Brisee butter crust (page 71)", 214]],
     method: `1. Cook and strain the crème anglaise as per the recipe. This can be done just before baking the tart or the day before and slowly re-warmed. If the filling is cool, the tart will take longer to bake. Remove the vanilla pod. (Pre-cooking the filling makes a creamier baked custard.)
 
-2. Preheat your oven to 120°C (250°F) and adjust the oven racks – set one in the lower part of the oven, then remove all the ones above so there's space to manoeuvre a jug in easily to pour the filling in later. (See Don't leak: how to win at liquid-filling tart life, page 94.)
+2. Preheat your oven to 120°C (250°F) and adjust the oven racks – set one in the lower part of the oven, then remove all the ones above so there's space to manoeuvre a jug in easily to pour the filling in later.
 
 3. Place the blind-baked crust, still in the tin, on a shallow baking tray. If there are any large cracks or dipped sides, massage a little leftover dough to a soft paste consistency and gently patch any large fissures – taking care not to press hard and break the crust. Then meticulously brush the inside of the tart with enough whisked egg white to lightly coat. I have given you a little extra mix in case you need it (slightly larger tin, super tall sides with no blind-baking shrinkage – you genius!). Save any excess for a personal serve of crème anglaise.
 
@@ -7327,6 +7354,7 @@ Italian meringue:
       "300 g/ml (10½ oz) cream (35% milkfat)",
       "1 g (1/32 oz/¼ teaspoon) sea salt flakes"
     ],
+    xrefs: [["Brisee butter crust (page 71)", 214]],
     method: `1. Fill a 25 cm (10 in) wide saucepan with 5 cm (2 in) of water, place on the stovetop and bring to a low simmer. Choose a stainless-steel bowl to sit on top that is slightly wider than the pan so the bottom of the bowl won't touch the water.
 
 2. Into that bowl (before placing it over the saucepan), place the 300 g of egg and the yolk. Place the egg white in a separate small bowl and lightly whisk to break it up – you'll use this to seal the tart shell later.
@@ -7339,7 +7367,7 @@ Italian meringue:
 
 6. Remove the bowl from the heat and pour the filling through a fine sieve into a measuring jug. Discard the zest. If you have a little froth on the top you can spoon this off, but it's not vital. Set the filling aside at room temperature while you prepare the crust.
 
-7. Preheat your oven to 120°C (250°F) and adjust the oven racks – set one in the lower part of the oven and remove all the ones above it, allowing space to manoeuvre a jug in easily to pour the filling in later. (See Don't leak: how to win at liquid-filling tart life, page 94.)
+7. Preheat your oven to 120°C (250°F) and adjust the oven racks – set one in the lower part of the oven and remove all the ones above it, allowing space to manoeuvre a jug in easily to pour the filling in later.
 
 8. Place the blind-baked crust, still in the tin, on a shallow baking tray. If there are any large cracks or dipped sides, massage a little leftover dough to a soft paste consistency and gently patch any large fissures – taking care not to press hard and break the crust. Then meticulously brush the inside of the tart with the whisked egg white.
 
@@ -7351,7 +7379,7 @@ Italian meringue:
 
 12. Tart-eating temperature: Cool to room temperature for 1 hour, then chill for 30 minutes (unchilled is a little too tremulous). Or chill further for creamier, stable slices.
 
-13. Dust with icing sugar and brûlée (see Burn it, page 93) or leave it pure sunshiny yellow. Overcooked? Slightly browned overcooked lemon tarts can be salvaged! Get the tart into the fridge as soon and as carefully as possible. When it is chilled to just cold, spread the top with billowy whipped cream and a fresh grating of lemon zest. Hello, lemon cream pie! Or follow the brûlée steps (see Burn it, page 93). The filling will be a little cottage cheesy curd-like at the side, but the centre should still be silky smooth and lemon delicious.`
+13. Dust with icing sugar and brûlée or leave it pure sunshiny yellow. Overcooked? Slightly browned overcooked lemon tarts can be salvaged! Get the tart into the fridge as soon and as carefully as possible. When it is chilled to just cold, spread the top with billowy whipped cream and a fresh grating of lemon zest. Hello, lemon cream pie! Or follow the brûlée steps. The filling will be a little cottage cheesy curd-like at the side, but the centre should still be silky smooth and lemon delicious.`
   },
   {
     id: 221,
@@ -7381,6 +7409,7 @@ Italian meringue:
       "20 g (¾ oz) freeze-dried raspberries",
       "extra cocoa for dust"
     ],
+    xrefs: [["Dark chocolate Adaptrix (page 251)", 228]],
     method: `1. Preheat the oven to 160°C (320°F). Lightly spray the sides of two 20 cm (8 in) round × 5 cm (2 in) deep cake tins with cooking oil. Line the sides with baking paper strips, then line the base with a circle of baking paper.
 
 2. Bring the water to the boil on the stove. Weigh the Dutch cocoa and chocolate together in a medium bowl, then weigh in 130 g/ml (4½ oz) boiling water. Let it sit for 30 seconds, then whisk until smooth. Add the vanilla paste. Chill the mix, stirring occasionally while you build the batter. (Boiling water awakens cocoa to be its most chocolatey self. Weigh the water after it boils for liquid precision – evaporation causes water weight loss.)
@@ -7395,7 +7424,7 @@ Italian meringue:
 
 7. The cakes are VERY fragile. Cool the cakes in their tins on a wire rack for 8 minutes. Place a second wire rack or baking tray over the cakes and carefully flip them upside down. Remove the tins and paper carefully, then gently re-invert onto the wire rack so they are top side up again. Leave to cool for a few hours (up to overnight, ideally) before assembling. Chill them if you need extra layering security. While the cakes cool, make the buttercream.
 
-8. To assemble, follow Lovely layer cake-ing (see page 144). Push fresh raspberries into the buttercream layer. Pile the buttercream on for the top coat, keeping the top thick. Push a deep swirl into the top. Run your offset spatula around the sides to expose a little of the cake. Dust extra cocoa powder across the top and strew a relaxed coronet of freeze-dried raspberries around the swirl edge – some left whole and some crushed into a ruby crumb. Post-strew, press the raspberries in lightly for a secure attachment to the buttercream. Serve at room temperature so the cake and buttercream textures are at their best! #### Layering structure: Top: Dutch cocoa dusting + fresh or freeze-dried raspberry crown Layer 4 (top): Cake layer + chocolate buttercream Layer 3: Cake layer + chocolate buttercream + fresh raspberries Layer 2: Cake layer + chocolate buttercream + fresh raspberries Layer 1 (base): Cake layer + chocolate buttercream + fresh raspberries`
+8. To assemble, layer the cakes with the buttercream. Push fresh raspberries into the buttercream layer. Pile the buttercream on for the top coat, keeping the top thick. Push a deep swirl into the top. Run your offset spatula around the sides to expose a little of the cake. Dust extra cocoa powder across the top and strew a relaxed coronet of freeze-dried raspberries around the swirl edge – some left whole and some crushed into a ruby crumb. Post-strew, press the raspberries in lightly for a secure attachment to the buttercream. Serve at room temperature so the cake and buttercream textures are at their best! #### Layering structure: Top: Dutch cocoa dusting + fresh or freeze-dried raspberry crown Layer 4 (top): Cake layer + chocolate buttercream Layer 3: Cake layer + chocolate buttercream + fresh raspberries Layer 2: Cake layer + chocolate buttercream + fresh raspberries Layer 1 (base): Cake layer + chocolate buttercream + fresh raspberries`
   },
   {
     id: 222,
@@ -7536,7 +7565,7 @@ Italian meringue:
 
 8. While the cake bakes, start the citrus crisps so you can get them in the oven when the chiffon comes out.
 
-9. Make the frosting. Strain and weigh the lemon juice, then reduce (see Reduce the juice, page 21) to a quarter of its original volume and stir into the softened Fluffy yoghurt frosting before topping the cake.
+9. Make the frosting. Strain and weigh the lemon juice, then reduce to a quarter of its original volume and stir into the softened Fluffy yoghurt frosting before topping the cake.
 
 10. To release the cake, run a thin knife or metal offset spatula around the edge of the tin. This may take a little practice. Start where one of the legs is soldered on and shimmy the knife down alongside the rivet (if it's easier, lay the tin on its side to do this). Make sure the knife is super close to the tin and then, with a slight angle, drag the knife around the side of the tin to the next leg point. Repeat this action at each leg point. Do not run a knife around the centre tube – it will naturally release when cut from the base. Turn the chiffon cake out onto a serving plate and cut it from the base plate.
 
@@ -7588,11 +7617,11 @@ Italian meringue:
 
 5. Divide the batter equally between the two prepared cake tins – about 700 g (1 lb 9 oz) in each – and lightly smooth the tops with an offset spatula. Transfer to the oven and bake for 45–50 minutes until the cakes have risen proudly. A skewer inserted into the centre should come out clean (internal temperature is 95°C/203°F).
 
-6. While the cakes bake, start the ganache so it has plenty of time to thicken. Weigh the chocolate, vanilla and salt into a large bowl and set aside. Read Caramel control (page 268): boil the sugar and water over a high heat until pale golden. Drop the heat and cook until dark brown and pluming with wisps of caramel smoke (190°C/375°F). Remove the saucepan from the heat and add the cream carefully, protecting yourself from spatters. Return the mixture to the heat to melt any hardened caramel. Pour the hot caramel cream over the chocolate and whisk slowly to melt. Cool for 5 minutes, whisking occasionally, then add the butter cubes one by one until dissolved. Set aside at room temperature to thicken slowly – 2 hours (or accelerate in the fridge), stirring every so often until it reaches a softly spreadable consistency – around 18°C (65°F). (If re-warming the ganache, it can appear oily on top. No stress, just completely melt to hot then re-cool, whisking often.)
+6. While the cakes bake, start the ganache so it has plenty of time to thicken. Weigh the chocolate, vanilla and salt into a large bowl and set aside. Boil the sugar and water over a high heat until pale golden. Drop the heat and cook until dark brown and pluming with wisps of caramel smoke (190°C/375°F). Remove the saucepan from the heat and add the cream carefully, protecting yourself from spatters. Return the mixture to the heat to melt any hardened caramel. Pour the hot caramel cream over the chocolate and whisk slowly to melt. Cool for 5 minutes, whisking occasionally, then add the butter cubes one by one until dissolved. Set aside at room temperature to thicken slowly – 2 hours (or accelerate in the fridge), stirring every so often until it reaches a softly spreadable consistency – around 18°C (65°F). (If re-warming the ganache, it can appear oily on top. No stress, just completely melt to hot then re-cool, whisking often.)
 
 7. Cool the cakes in their tins on wire racks for 8 minutes, then place a second wire rack or baking tray over the cakes and carefully flip them upside down. Remove the tins and paper carefully, then gently re-invert onto the wire rack so they are top-side up again. Leave to cool for a few hours (up to overnight, ideally) before assembling. Chill them if you need extra layering security. While the cakes cool, make the mascarpone whip by gently mixing the cream and mascarpone together until it holds its form – medium peak. Give it a vigorous whip if it is runny.
 
-8. Follow Lovely layer cake-ing (page 144). On the base cake layer, smooth one-third of the mascarpone and drizzle on around 80 g (2¾ oz) of the ganache. Repeat this for the next layers, then place the top layer on. Smooth enough ganache (you will have spare) thickly over the sides and top, and use the tip of your offset spatula to kick up a little texture on the sides, leaving the top smooth. ---`
+8. Assemble the layers. On the base cake layer, smooth one-third of the mascarpone and drizzle on around 80 g (2¾ oz) of the ganache. Repeat this for the next layers, then place the top layer on. Smooth enough ganache (you will have spare) thickly over the sides and top, and use the tip of your offset spatula to kick up a little texture on the sides, leaving the top smooth. ---`
   },
   {
     id: 226,
@@ -7617,6 +7646,7 @@ Italian meringue:
       "100 g (3½ oz) kefir",
       "5 g (⅛ oz/½ teaspoon) vanilla paste"
     ],
+    xrefs: [["Sumac blackberries (page 279)", 230], ["Sumac blackberries first", 230]],
     method: `1. Make the Sumac blackberries first, for a sumptuous soak.
 
 2. In a wide mixing bowl, swizzle the flour, salt and bicarb soda together. Add the butter and smoosh between your fingers into thumbnail-sized flakes. The surrounding flour will just start to turn a pale yellow. Chill while you prepare the egg yolks.
@@ -7682,6 +7712,7 @@ Italian meringue:
       "240 g (8½ oz) unsalted butter, squidgy (at approx. 20°C/70°F)",
       "40 g (1½ oz) crème fraîche (at approx. 20°C/70°F)"
     ],
+    xrefs: [["Cold-start thick custard (page 247)", 227]],
     method: `1. When the custard is cooked, cool to approximately 20–30°C (70–85°F) – it will take about 30 minutes at ambient temperature – stirring regularly to prevent a skin forming. The custard can be cooked the day before and gently warmed back to target temperature in the microwave or over a double boiler.
 
 2. When the custard is cooled, place it in a stand mixer bowl with 160 g (5½ oz) of the butter and the crème fraîche. Attach the whisk and whip on speed 5 (medium) for 3–4 minutes. Stop and scrape down the sides a few times.
@@ -7690,7 +7721,7 @@ Italian meringue:
 
 4. While the mix whips, cook the remaining 80 g (2¾ oz) butter over a medium-high heat until it's a light toasted brown and bubbling hot. Immediately slow the mixer to low speed and stream the butter slowly into the custard mix while the mixer is still whipping. Stop and scrape the sides, then increase to speed 8 (under high) and whip for another 5–6 minutes to smooth fluffiness.
 
-5. See Buttercream top tips (page 252) for extra info.`
+5.`
   },
   {
     id: 229,
@@ -8431,6 +8462,7 @@ Italian meringue:
       "vegetable oil, for deep-frying",
       "Vegetable pickle (see page 343), or Classic dipping sauce (see page 323) to serve"
     ],
+    xrefs: [["Classic dipping sauce (see page 323)", 257]],
     method: `1. Sift the flour and rice flour into a bowl. Add the baking powder, salt and sugar, then make a well in the centre. Add the egg yolk, vinegar, coconut milk and 125 ml (4 fl oz/½ cup) water to the well then mix to form a batter. Cover with a damp cloth and leave to rest for 15 minutes.
 
 2. Clean the squid by holding the body with one hand and the head with the other. Gently pull, taking care not to burst the ink sac; the head and tentacles will come away. Remove the clear cartilage, rinse the squid inside and out, then pat dry. Using a sharp knife, cut the head from the tentacles and discard the head.
@@ -8476,6 +8508,7 @@ Italian meringue:
       "1 tablespoon sugar",
       "60 ml (2 fl oz/¼ cup) mam tom (fermented shrimp paste) or fish sauce"
     ],
+    xrefs: [["Classic dipping sauce (see page 323)", 257]],
     method: `1. To make the marinade, pound the galangal, chilli, turmeric and sugar to a paste in a mortar. Add the mam tom and 2½ tablespoons water and stir until the sugar dissolves. Smear the marinade over the fish and marinate for about 2 hours.
 
 2. Heat a chargrill or barbecue to medium. Have a hot wok or frying pan ready for the second fish cooking stage.
@@ -8513,6 +8546,7 @@ Italian meringue:
       "1 tablespoon vegetable oil",
       "Lime and chilli dipping salt (see page 328), to serve"
     ],
+    alts: [["Lime and chilli dipping salt (page 328)", "Similar: Chilli and Lemongrass Dipping Salt", 256]],
     method: `1. To bone the chicken, remove the wing tips using a sharp knife. Then run your knife in a straight line down either side of the backbone. Take the backbone in one hand and hold the breast with the other. Pull the backbone towards you. If you have cut all the way through the skin and tendons, the bones should come away easily. Discard the wing tips and the backbone and lay the chicken on a plastic tray while preparing the marinade.
 
 2. Roughly chop the lime leaves, garlic, chilli, galangal, lemongrass and shallots. Place in a mortar or food processor. Add the five-spice, sugar, pepper, fish sauce and oil and work into a paste.
@@ -8547,6 +8581,8 @@ Italian meringue:
       "1 handful Thai basil",
       "Boiled rice (see page 18), to serve"
     ],
+    xrefs: [["chilli sauce (see page 322)", 255]],
+    alts: [["Annatto oil (page 320)", "Annatto oil (Ota's Kitchen)", "https://otaokitchen.com.au/recipes-print/street-food-of-asia-vietnamese-r250.html"]],
     method: `1. Heat 2 tablespoons of vegetable oil in a large saucepan over medium heat. Add the shallot and fry until fragrant. Add the ginger and annatto oil and stir for 1 minute.
 
 2. Place the chicken pieces in the saucepan and continue cooking for 8–10 minutes, or until the chicken is evenly coloured, turning the pieces so they brown evenly.
@@ -8617,6 +8653,7 @@ Italian meringue:
       "1 small handful coriander (cilantro) sprigs",
       "Lime and chilli dipping salt (see page 328), to serve"
     ],
+    alts: [["Lime and chilli dipping salt (page 328)", "Similar: Chilli and Lemongrass Dipping Salt", 256]],
     method: `1. Cut the chicken into about six cubes per thigh. Marinate the pieces for 30 minutes in the fish sauce, pepper and sugar.
 
 2. Fry the lemongrass, chilli and garlic in a lightly oiled hot wok, keeping the wok moving so they don't burn or stick. Once fragrant, add the chicken pieces and keep tossing the wok over medium–high heat to cook them evenly.
@@ -9111,6 +9148,7 @@ Italian meringue:
       "Lime wedges",
       "Tamarind chutney (page 377) and/or coriander-mint chutney (page 378)"
     ],
+    alts: [["Garam masala (page 356)", "Garam masala (Veg Recipes of India)", "https://www.vegrecipesofindia.com/garam-masala-recipe/"], ["Ginger and garlic pastes (page 353)", "Dishoom's ginger and garlic pastes", "https://www.psychologies.co.uk/?p=2372"], ["Coriander-mint chutney (page 378)", "Dishoom's coriander-mint chutney", "https://www.dishoom.com/journal/recipes/coriander-and-mint-chutney-recipe/"], ["Tamarind chutney (page 377)", "Tamarind chutney (Veg Recipes of India)", "https://www.vegrecipesofindia.com/tamarind-date-chutney-recipe-sweet-chutney-for-chaat/"]],
     method: `1. Mix the flours, spices and salt together in a bowl.
 2. Add the ginger and garlic pastes, chopped curry leaves and lime juice and mix to a smooth, thick paste.
 3. Pat the prawns as dry as you can using kitchen paper. Spread the spice paste over them and massage well to ensure they are evenly coated. Cover and leave to marinate in the fridge for 6-24 hours.
@@ -9151,6 +9189,7 @@ Italian meringue:
       "Coriander leaves, roughly torn",
       "Lime wedges"
     ],
+    alts: [["Garam masala (page 356)", "Garam masala (Veg Recipes of India)", "https://www.vegrecipesofindia.com/garam-masala-recipe/"], ["Ginger and garlic pastes (page 353)", "Dishoom's ginger and garlic pastes", "https://www.psychologies.co.uk/?p=2372"]],
     method: `1. Warm the oil in a medium saucepan over a medium heat. When hot, add the ginger and garlic pastes and sauté for 3-4 minutes, stirring almost constantly, until the garlic loses its raw smell.
 2. Add the cardamom pod, bay leaf and cinnamon stick and cook for 1 minute. Add the ground cumin, chilli powder, tomato purée and salt, and cook for 3 minutes, or until you can see the oil start to separate around the edges.
 3. Add the onion-tomato masala and bring to a simmer, stirring, then add the kidney beans, along with their liquid. Simmer for about 15 minutes, until the liquor has reduced and thickened.
@@ -9187,6 +9226,7 @@ Italian meringue:
       "Chapatis (page 368)",
       "Kachumber (page 121)"
     ],
+    alts: [["Garam masala (page 356)", "Garam masala (Veg Recipes of India)", "https://www.vegrecipesofindia.com/garam-masala-recipe/"], ["Ginger and garlic pastes (page 353)", "Dishoom's ginger and garlic pastes", "https://www.psychologies.co.uk/?p=2372"], ["Kachumber (page 121)", "Dishoom's kachumber", "https://www.dishoom.com/journal/recipes/kachumber-tomato-cucumber-red-onion-salad-recipe/"]],
     method: `1. Warm a large saucepan or flameproof casserole dish over a medium-high heat and add the oil. Toss in the cinnamon stick and bay leaves and sauté for 1 minute; they should sizzle.
 2. Add the red onions and cook until well caramelised, but still soft. This will take around 25 minutes, and needs to be done over a reasonably high heat, stirring very regularly, rather than "low and slow".
 3. Add the lamb pieces and stir well. Turn the heat down a little and let them cook for 5 minutes, so the meat starts to release some moisture.
@@ -9222,6 +9262,7 @@ Italian meringue:
       "Guacamole falso (see page 212)",
       "lime wedges"
     ],
+    alts: [["Tortillas de maíz (page 228)", "Corn tortillas, from Rosa Cienfuegos (Good Food)", "https://www.goodfood.com.au/goodfood/three-partyperfect-mexican-recipes-for-feeding-a-small-crowd-20201022-h1rlj9.html"]],
     method: `1. Melt the butter in a frying pan over medium heat, add the onion and garlic and cook, stirring, for 3-4 minutes, until the onion is soft. Add the poblano chilli strips and stir for 5 minutes until soft, then add the prawns, salt and pepper.
 2. Cook, stirring, until half the liquid in the pan has evaporated. Add the tomato, reduce the heat to low and add the chipotle in adobo sauce, mayonnaise and sour cream. Stir until all the ingredients are combined and heated through, then remove from the heat.
 3. Divide the cheese and the prawn mixture among the tortillas and fold in half like a quesadilla.
@@ -9282,6 +9323,7 @@ Italian meringue:
       "8 Tortillas de maíz (see page 228)",
       "Guacamole falso (see page 212)"
     ],
+    alts: [["Tortillas de maíz (page 228)", "Corn tortillas, from Rosa Cienfuegos (Good Food)", "https://www.goodfood.com.au/goodfood/three-partyperfect-mexican-recipes-for-feeding-a-small-crowd-20201022-h1rlj9.html"]],
     method: `1. To make chorizo, place the guajillo chillies and bay leaves in a small saucepan, cover with cold water and bring to the boil over high heat. Simmer for 5 minutes or until the chilli is soft. Strain, reserving the cooking water, and allow the chillies to cool. Discard the bay leaves.
 2. Place the chillies, salt, cumin, oregano, cloves, garlic, coriander, pepper, cinnamon, vinegar, tequila and 2½ tablespoons of the chilli cooking water in a blender and blend until smooth.
 3. Place the pork and lard in a non-reactive bowl and add the chilli mixture, mixing it through the meat with your hands until well combined. Cover and leave to marinate overnight in the fridge.
@@ -9346,6 +9388,7 @@ Italian meringue:
       "Arroz Mexicano (see page 237)",
       "Tortillas de maíz (see page 228)"
     ],
+    alts: [["Tortillas de maíz (page 228)", "Corn tortillas, from Rosa Cienfuegos (Good Food)", "https://www.goodfood.com.au/goodfood/three-partyperfect-mexican-recipes-for-feeding-a-small-crowd-20201022-h1rlj9.html"]],
     method: `1. Place the pork, one onion half, the bay leaves and 1 tablespoon of the salt in a saucepan. Cover with about 2 litres (2 qts) of water, then bring to the boil over medium heat. Reduce the heat to medium-low and simmer for about 45 minutes, until the pork is tender. Strain the pork and reserve the stock. Discard the onion.
 2. Place a comal or heavy-based frying pan over medium-high heat and add the tomato, remaining onion half, garlic clove and 1 tablespoon of the oil. Cook for about 7 minutes, until the tomato is slightly reduced, then transfer the mixture to a blender, along with the remaining salt, the peanuts, chillies, breadcrumbs and paprika. Blitz for 1-2 minutes, until you have a mostly smooth sauce, adding a little of the reserved pork stock, if necessary, to get the mixture moving.
 3. Heat the remaining oil in a saucepan over medium heat, add the mole sauce and stir well, then add enough of the reserved pork stock (up to 1 litre / 34 fl oz) to make a thick sauce. Add the pork and cook, stirring occasionally, for 15 minutes for the flavours to develop.
@@ -9384,6 +9427,7 @@ Italian meringue:
       "lime wedges",
       "Salsa de habanero con zanahoria (see page 220)"
     ],
+    alts: [["Tortillas de maíz (page 228)", "Corn tortillas, from Rosa Cienfuegos (Good Food)", "https://www.goodfood.com.au/goodfood/three-partyperfect-mexican-recipes-for-feeding-a-small-crowd-20201022-h1rlj9.html"]],
     method: `1. To make the pickled red onion, bring 300ml (10 fl oz) of water to the boil in a small saucepan, add the onion and boil for 3 minutes. Drain and transfer the onion to a small bowl. Add the vinegar, oregano and salt. Stir well, then cover and place in the fridge for 3-4 hours to pickle.
 2. Heat the chillies, bay leaves and 500ml (2 cups) of water in a saucepan over medium heat, bring to the boil, then reduce the heat to a simmer and cook for 5 minutes. Remove the chillies using a slotted spoon and set aside to cool. Transfer the chillies to a blender with the garlic, salt, oregano, thyme, cumin, pepper, cloves, vinegar and 200ml (7 fl oz) of the chilli cooking water and blitz to a thick sauce.
 3. Place the lamb in a large non-reactive bowl and add the sauce. Toss to combine, then set aside in the fridge to marinate overnight.
@@ -9447,6 +9491,7 @@ Italian meringue:
       "400g (14 oz) passata (sieved tomatoes)",
       "salt and pepper"
     ],
+    xrefs: [["as described on page 18",47]],
     method: `1. Make the dough as described on page 18, adding the oil along with the eggs. Silvana says the absolute minimum her dough should rest is 30 minutes - it's okay to leave it for longer.
 2. For the tomato sauce, mix the garlic and parsley together. Heat the oil in a small saucepan and fry the mixture with a generous pinch of salt until the garlic is tender but not golden. Add the passata with a tablespoon of water and continue cooking for another 15 minutes or so, until the sauce has darkened and reduced. Adjust the seasoning with a little pepper and more salt if necessary. Set aside.
 3. Boil the potatoes until tender, then remove their skins while they are still warm. Use a potato ricer to mash them. Stir through the cheese and half the tomato sauce (about 250ml / 8 fl oz / 1 cup), turning the mash pink. Taste it; you should add enough tomato sauce to give it a savoury flavour. Add some more if necessary; any excess sauce can be added to the meat sauce. Season with some freshly grated nutmeg.
@@ -9481,6 +9526,7 @@ Italian meringue:
       "½ tablespoon finely chopped rosemary",
       "salt"
     ],
+    xrefs: [["as described on page 18",47]],
     method: `1. If you have an earthenware pot, add the butter, oil, onion and livers and place the pot over a very gentle heat. Once it is bubbling, add the wine and herbs. Season with salt and let it cook for 20 minutes.
 2. If you are using an ordinary sauté pan, then heat it over a gentle heat, melt the butter in the oil and add the onion. Let the onion turn pale gold without burning, then add the chicken livers. Turn up the heat a little and stir them about with a wooden spoon, giving them a bit of colour. Next pour in the wine and stir through the herbs. Cook for 20 minutes and check for seasoning. If you have added hearts, your stew is going to need to cook for another 15 minutes or so. Add a little of the broth to stop the meat from drying out.
 3. Make the pasta as described on page 18. Roll up your sfoglia like a carpet then cut across the pasta as thinly as possible to create very fine ribbons. Shake out the ribbons and keep them spread out while you cut the rest.
@@ -9519,6 +9565,7 @@ Italian meringue:
       "3 teaspoons fresh marjoram leaves",
       "salt and pepper"
     ],
+    xrefs: [["as described on page 18",47]],
     method: `1. Make the pasta dough as described on page 18. Leave it to rest while you make the filling.
 2. Blanch the greens in a large pan of boiling salted water for a few minutes. Drain and squeeze the mixture dry as soon as it is cool enough to handle. You should end up with around 270g (10 oz) of cooked leaves. Chop them up until it is nice and mushy. Mix with the remaining filling ingredients.
 3. To make the pansotti, roll out the dough to about 1mm thickness (i.e. quite thin). Cut a grid of 5-6cm (2 in) squares. Add a teaspoon of filling to each square and fold the square over to form a triangle. Press the edges firmly together, then bring the two small-angled corners together and press the points. They should point away from the other corner, and the pansotti should look bulbous; *pansotti* means belly in Ligurian.
@@ -9551,6 +9598,7 @@ Italian meringue:
       "To serve:",
       "grated Parmigiano Reggiano"
     ],
+    xrefs: [["as described on page 18",47]],
     method: `1. Make the two types of pasta dough (straw and hay) as described on page 18. For the spinach dough, do as Rosa says and blend the spinach and eggs together before adding the mixture to the flour, then continue making the dough as normal. Roll out both pastas into large discs, about 2mm thick. While the sfoglias rest, make the pea dressing.
 2. Heat the olive oil in a sauté pan and add the pancetta. Fry it to release some of its fat, then add the sliced onion. Continue to sauté until the onion is soft, which will take around 7 minutes. Stir in the peas and passata and season with some salt. Add a cup of water and then let the sauce reduce until it is thick; so that when you push your spoon through it, you can see the base of the pan briefly.
 3. Roll up the yellow sfoglia as you would a carpet and cut across the pasta to create folded over ribbons about 7mm (¾ in) wide. Shake them out, then repeat with the spinach sfoglia. Rosa rolls up the sfoglias together, as shown in the photo, but it's much easier to do them separately. Mix up the ribbons by tossing them together with your fingers.
@@ -9648,6 +9696,7 @@ Italian meringue:
       "50g (1¾ oz) linseeds (flaxseeds)",
       "pinch of sea salt"
     ],
+    xrefs: [["mead (see page 197)", 292]],
     method: `1. **For the pears:** Place the mead, honey, cinnamon quill, lemon peel and 200ml water in a saucepan over medium heat. Bring to a gentle simmer, add the pears, cover and poach gently for 20-25 minutes until tender. Remove from heat and allow the pears to cool in the syrup.
 2. **For the linseed brittle:** Line a baking tray with baking paper. Melt the sugar in a small heavy saucepan over medium heat until it turns a deep amber caramel. Stir in the linseeds and salt, then quickly pour onto the prepared tray and spread thin. Allow to cool completely and harden, then break into shards.
 3. **For the kama cream:** Whip the cream with the icing sugar and vanilla until soft peaks form. Whisk the curd cheese in a separate bowl until smooth, then fold into the cream along with the kama flour until well combined and light.
@@ -10225,6 +10274,7 @@ Italian meringue:
       "1 tablespoon vinegar",
       "250ml (1 cup) water"
     ],
+    xrefs: [["Black curry powder (see page 52)", 307]],
     method: `1. Place the diced goat in a bowl with the black curry powder, turmeric and salt. Rub the spices thoroughly into the meat and leave to marinate for at least 30 minutes.
 2. Heat the ghee in a heavy flameproof casserole or deep saucepan over medium-high heat. Add the onion, garlic, ginger, lemongrass, curry leaves, pandan and chillies. Fry for 8-10 minutes until the aromatics are golden brown and fragrant.
 3. Add the marinated goat meat to the pan and sear over high heat for 6-8 minutes, stirring frequently, until well browned on all sides.
@@ -10506,6 +10556,7 @@ BLACK CURRY POWDER
       "2 tablespoons Arbequina olives or green manzanilla olives",
       "280g (1 cup) Salsa romesco (see page 261)"
     ],
+    xrefs: [["Salsa romesco (see page 261)", 319]],
     method: `1. To prepare the bacalao, submerge the fish in cold water for 4-8 hours (depending on the thickness of the fish), changing the water every 2 hours. Tear the flesh away from any skin, bones and fins and taste for texture and saltiness. It should be soft with a hint of salt. If the bacalao is still too salty or dry, return it to fresh, clean water and change the water regularly until you've reached the desired texture and flavour.
 2. Roughly tear any large frisée leaves, then remove any excess water with a clean tea towel and place the leaves on a large serving platter.
 3. Place the shredded bacalao, drained tuna chunks, anchovy fillets and olives on top of the frisée.
@@ -10966,6 +11017,7 @@ SALSA ROMESCO
       "500ml (2 cups) beef stock",
       "2 tablespoons Picada (see page 258)"
     ],
+    xrefs: [["Picada (see page 258)", 323]],
     method: `1. Rehydrate the dried mushrooms in a small bowl of boiling water for 15 minutes. Drain, strain and reserve the mushroom soaking liquid, and roughly chop the mushrooms.
 2. Season the flour with salt and black pepper. Lightly dredge the beef slices in the flour, shaking off any excess.
 3. Heat half the olive oil in a large frying pan over medium-high heat and sear the beef slices for 1 minute on each side until browned. Transfer to a plate.
@@ -12187,7 +12239,2702 @@ Preparation and Serving Tips:
 Buckwheat in all forms – groats, flakes and flour – is available in health food stores or online.
 
 The cake is best sliced and served when cold.`
-  }];
+  },
+  {
+    id: 349,
+    title: "A Very Tall Quiche with Zucchini and Greens",
+    author: "Alison Roman",
+    book: "Sweet Enough",
+    serves: "Makes one deep 23 cm (9 in) quiche",
+    time: "1 hr 45 mins",
+    category: "Vegetarian",
+    ingredients: [
+      "plain (all-purpose) flour, for dusting",
+      "1 disc Wholemeal Pie Crust (page 281) or The Only Pie Crust (page 280)",
+      "900 g (2 lb) zucchini (courgettes) or other summer squash",
+      "1 medium yellow or white onion (about 6 ozs/170 g)",
+      "kosher salt and freshly ground black pepper",
+      "115 g (4 oz) feta, crumbled, or grated parmesan (about 1 cup)",
+      "6 large eggs",
+      "290 g (1¼ cups) thick (double/heavy) cream",
+      "60 g (2 oz) dark leafy greens, such as kale or silverbeet (Swiss chard), torn into bite-sized pieces (1½ cups)",
+      "zucchini (courgette) flowers (optional)",
+      "olive oil, for drizzling"
+    ],
+    xrefs: [["Wholemeal Pie Crust (page 281)", 357]],
+    alts: [["The Only Pie Crust (page 280)", "Pie Dough (Nicola Lamb)", 207]],
+    method: `1. Preheat the oven to 190°C (375°F). Set out a 23 cm (9 in) springform tin; if using a regular cake tin, line it with baking paper.
+
+2. On a lightly floured work surface, roll out the dough to a round about 35 cm (14 in) in diameter.
+
+3. Transfer the dough to your tin, pressing it into the bottom, and about 5 cm (2 in) up the side. Using a knife or scissors, trim any overhang.
+
+4. Place a sheet of baking paper inside the dough and fill it with pie weights or dried beans. Bake until the edges are set and the top is starting to brown, 20–25 minutes. Remove from the oven and remove the pie weights and baking paper. Return the crust to the oven to continue to brown on the bottom, another 10 minutes or so.
+
+5. Meanwhile, thinly slice a few coins of the zucchini to scatter over the quiche at the end (just a few pieces, purely for decoration); set aside. Coarsely grate the remaining zucchini using a box grater (or food processor attachment), along with the onion. Transfer both to a large bowl, season well with salt and toss. Leave to sit for 10–20 minutes, letting the water release as the zucchini softens.
+
+6. Once the crust is baked, remove it from the oven and set it aside while you finish preparing the filling. Using your hands, or with the help of a clean tea towel or muslin (cheesecloth), squeeze all the water from the zucchini mixture – there will be a lot! The zucchini and onion should be rather dry by the time you're done with them.
+
+7. In another large bowl, whisk the feta, eggs and cream together until well blended; some pieces of feta are fine. Add the zucchini mixture and the greens and season well with salt and lots of pepper.
+
+8. Pour the mixture into the blind-baked quiche shell. Scatter the top with the sliced zucchini coins, and some zucchini flowers, if available. Drizzle with olive oil and give it another good crack of pepper and sprinkling of salt.
+
+9. Bake until the custard is set and no longer jiggles, 40–45 minutes. It should look slightly puffed and browned around the edges, but still be pretty blond in the centre.
+
+Notes:
+
+Eat with: An open tin of anchovies, and a salad of peppery greens, lots of dill and a squeeze of lemon.
+
+Do ahead: The quiche can be baked 2 days ahead, and kept loosely wrapped and refrigerated. You can gently warm it in a 180°C (350°F) oven, or simply bring it to room temperature before serving.
+
+Note: In winter, grated raw pumpkin such as butternut, kabocha or acorn squash would also work here. Simply substitute the zucchini with the same amount of pumpkin.`
+  },
+  {
+    id: 350,
+    title: "Tomato Tart",
+    author: "Alison Roman",
+    book: "Sweet Enough",
+    serves: "Makes one 23 cm (9 in) tart",
+    time: "1 hr 30 mins",
+    category: "Vegetarian",
+    ingredients: [
+      "For the crust:",
+      "85 g (3 oz) unsalted butter",
+      "145 g (1 cup) plain (all-purpose) flour",
+      "45 g (¼ cup) medium-grind cornmeal",
+      "50 g (1 cup) lightly packed finely grated parmesan",
+      "1½ teaspoons (6 g) kosher salt",
+      "1 teaspoon (4 g) sugar",
+      "freshly ground black pepper",
+      "For the tart:",
+      "900 g (2 lb) small tomatoes,* thinly sliced",
+      "2–4 garlic cloves, very thinly sliced",
+      "kosher salt and freshly ground black pepper",
+      "red chilli flakes",
+      "2 tablespoons capers (optional), roughly chopped",
+      "2 tablespoons olive oil, plus more for drizzling",
+      "1 tablespoon sherry vinegar, red wine vinegar, or white wine vinegar",
+      "fresh herbs, for serving (optional)",
+      "parmesan, for serving (optional)"
+    ],
+    method: `1. Make the crust: Preheat the oven to 190°C (375°F).
+
+2. In a small pot or skillet, melt the butter over medium–high heat. Whisking occasionally, scrape up the browned bits as they form and continue to cook the butter until it smells like popcorn, 3–5 minutes. Remove from the heat and let cool slightly.
+
+3. In a medium bowl, mix the flour, cornmeal, parmesan, salt and sugar. Add 2 tablespoons water, plenty of black pepper, and pour the butter over. Using your hands, mix until well combined. The dough will be slightly sticky, but that's okay.
+
+4. Press the dough into a 23 cm (9 in) tart tin or regular (not deep) pie dish, at first making sure the sides are evenly packed, then pressing a nice, even layer on the bottom. Prick all over with a fork or the tip of a knife.
+
+5. Bake until golden brown on the edges and, most important, on the bottom, 20–25 minutes. (This is your chance to crisp up the bottom!)
+
+6. Set the crust aside and leave the oven on. (You can bake this shell ahead of time, if you like. Leave to cool, wrap well and store at room temperature for up to 2 days.)
+
+7. Assemble the tart: Arrange the tomato and garlic slices in the blind-baked tart shell in a nice, even layer, seasoning with pinches of salt, pepper and chilli flakes as you go. Top with capers, if using, then drizzle everything with 2 tablespoons olive oil, seasoning again with salt and pepper.
+
+8. Place the tart tin on a baking sheet. Return to the oven and bake until the tomatoes are jammy, and starting to brown and caramelise a little on top, 55–60 minutes.
+
+9. Remove the tart from the oven. Splash with the vinegar, give it another drizzle of olive oil and let cool slightly before slicing. Serve with grated or shaved parmesan and some fresh herbs on top, if you'd like.
+
+Notes:
+
+*The beauty of this tart is that it's a great way to use up all your summer tomatoes – but it's also shockingly great with those out-of-season hothouse vine tomatoes that are sold year round. Whichever kind you use, try to pick the ones that are on the small side (think golf ball or tangerine), and throw in a few Sungolds, cherry or grape tomatoes for good measure and textural contrast.
+
+Eat with: A big, vinegar-y salad, roasted eggplant (aubergine), some seasoned ricotta, maybe a side of anchovies.
+
+Do ahead: This tart is best enjoyed on the day of baking, but is still excellent at room temperature the next day.`
+  },
+  {
+    id: 351,
+    title: "Caramelised Maple Tart",
+    author: "Alison Roman",
+    book: "Sweet Enough",
+    serves: "Makes one 23 cm (9 in) tart",
+    time: "1 hr 15 mins plus cooling",
+    category: "Dessert",
+    ingredients: [
+      "For the crust:",
+      "200 g (1⅓ cups) plain (all-purpose) flour",
+      "80 g (⅔ cup) icing (confectioners') sugar",
+      "1½ teaspoons (6 g) kosher salt",
+      "170 g (6 oz) unsalted butter, melted and cooled slightly",
+      "For the filling:",
+      "155 g (½ cup) maple syrup",
+      "¼ teaspoon ground cinnamon (optional)",
+      "230 g (1 cup) thick (double/heavy) cream",
+      "1 large egg",
+      "1 large egg yolk",
+      "1 tablespoon (8 g) cornflour (cornstarch)",
+      "½ teaspoon (2 g) kosher salt",
+      "For serving:",
+      "whipped cream, maple syrup (optional) and flaky sea salt"
+    ],
+    method: `1. Make the crust: Preheat the oven to 180°C (350°F).
+
+2. In a medium bowl, combine the flour, icing sugar and salt. Using your fingers, incorporate the melted butter until you have a crumbly dough, with a texture like Play-Doh. Resist the urge to knead the dough, as you don't want to develop any gluten here – that's when you'll get a crust that shrinks on you.
+
+3. Press the dough into a 23 cm (9 in) tart tin with a removable base, or a 23 cm (9 in) springform tin. Use the tines of a fork or the tip of a knife to lightly prick the top all over, to allow steam to escape as during baking (this prevents bubbles).
+
+4. Bake the crust until the bottom is lightly golden brown and the top goes from shiny to opaque (a good telltale that it's baked through), 15–18 minutes. The crust will get baked again with the filling, so don't worry too much about the edges being totally golden brown. Remove from the oven and let cool completely. Leave the oven on.
+
+5. Make the filling: In a small pot, bring the maple syrup to a boil over medium heat and continue to cook for 8–10 minutes, until the colour goes from pale golden brown with lots of small, furious bubbles, to dark golden brown with larger, slower bubbles. What we're doing here is evaporating the water in the maple syrup to concentrate the flavours and caramelise the sugars. The smell should never be that of 'caramel', but more of 'the most intense maple syrup you've ever smelled', as if maple syrup were a candy or a scratch-and-sniff sticker (do they still make those?).
+
+6. Once the maple syrup has reached the desired caramelised stage, add the cinnamon, if using. Slowly whisk in the cream, letting it bubble up as you add it in stages so the maple syrup doesn't seize up and harden. Remove from the heat and set aside.
+
+7. In a medium bowl, whisk together the egg, egg yolk, cornflour and salt. Using a ladle or measuring cup, add a generous 120 ml (½ cup) pour of the maple mixture to the egg mixture while whisking to blend. Add another 120 ml (½ cup), continuing to whisk. Add the remaining maple mixture, whisking to blend.
+
+8. Pour the maple mixture into the cooled crust. Return to the oven and bake until the custard has set, is no longer jiggling in the centre, and has a nice shiny top, 35–40 minutes.
+
+9. To serve: Let cool completely. Serve topped with whipped cream, perhaps some more maple syrup and a bit of flaky salt.
+
+Notes:
+
+Eat with: Thanksgiving dinner, a fire, some sort of cable-knit sweater.
+
+Do ahead: The tart can be made 5 days ahead, wrapped and refrigerated.`
+  },
+  {
+    id: 352,
+    title: "Perfect Tangy Chocolate Tart",
+    author: "Alison Roman",
+    book: "Sweet Enough",
+    serves: "Makes one 23 cm (9 in) tart",
+    time: "1 hr plus chilling",
+    category: "Dessert",
+    ingredients: [
+      "For the crust:",
+      "110 g (¾ cup) plain (all-purpose) flour",
+      "30 g (¼ cup) unsweetened (Dutch) cocoa powder",
+      "40 g (⅓ cup) icing (confectioners') sugar",
+      "½ teaspoon (2 g) kosher salt",
+      "115 g (4 oz) unsalted butter, melted",
+      "For the filling:",
+      "225 g (8 oz) bittersweet chocolate (68–80% cacao)",
+      "115 g (4 oz) milk chocolate (or a more bittersweet chocolate)",
+      "pinch of kosher salt",
+      "160 g (⅔ cup) thick (double/heavy) cream",
+      "110 g (⅓ cup) honey",
+      "220 g (1 cup) sour cream",
+      "flaky sea salt, for sprinkling"
+    ],
+    method: `1. Make the crust: Preheat the oven to 180°C (350°F). In a medium bowl, combine the flour, cocoa powder, icing sugar and kosher salt. Drizzle in the melted butter and mix until well combined; it'll have a texture sort of like Play-Doh. Press this into the bottom and up the side of a 23 cm (9 in) tart tin with a removable base – or you can use a 23 cm (9 in) pie dish or springform tin. Use a measuring cup or your hands to flatten the crust and make sure it's all packed and even.
+
+2. Bake until the crust is completely cooked through and gone from dark brown and shiny to a lighter dark brown and matte, 15–20 minutes. It can be difficult to tell when this is done, because it's already brown. Test by pressing the centre: it should be firm and opaque, not squishy or greasy-looking. Remove from the oven and let cool completely.
+
+3. Make the filling: In a heatproof medium bowl, combine the dark and milk chocolates and kosher salt. Set aside.
+
+4. In a small saucepan, heat the thick cream and honey over medium heat. Once it starts to simmer, remove from the heat (do not let it boil) and pour it over the chocolate. Let it sit for a minute or two to melt the chocolate, then, using a spatula, mix until well blended and no pieces of chocolate remain. (You can whisk, but be cautious of air bubbles.)
+
+5. Stir in the sour cream and mix until it looks thick, glossy and emulsified. Immediately pour the filling into the cooled crust and smooth the top. Sprinkle with flaky salt and refrigerate for at least 1 hour before slicing.
+
+Notes:
+
+Eat with: A bowl of tangerines for peeling and nibbling in-between bites. A good amaro. A bowl of vanilla ice cream.
+
+Do ahead: The crust can be made 3 days ahead, wrapped tightly, and stored at room temperature. The tart itself can be made 3 days ahead, wrapped tightly and refrigerated.`
+  },
+  {
+    id: 353,
+    title: "A Bowl of Salted Chocolate Pudding",
+    author: "Alison Roman",
+    book: "Sweet Enough",
+    serves: "4–6",
+    time: "30 mins plus chilling",
+    category: "Dessert",
+    ingredients: [
+      "140 g (5 oz) bittersweet chocolate (65%–70% cacao), finely chopped",
+      "360 g (1½ cups) thick (double/heavy) cream",
+      "360 g (1½ cups) full-cream milk",
+      "30 g (¼ cup) unsweetened (Dutch) cocoa powder",
+      "165 g (¾ cup) sugar",
+      "3 large egg yolks",
+      "30 g (¼ cup) cornflour (cornstarch)",
+      "1 teaspoon (4 g) kosher salt",
+      "1 teaspoon (5 g) vanilla extract",
+      "50/50 (Tangy Whipped Cream, page 279)",
+      "flaky sea salt, for serving",
+      "cookies, such as chocolate wafers or gingersnaps, for crumbling or dipping"
+    ],
+    alts: [["Vanilla Pastry Cream (page 158)", "Alison Roman's vanilla pastry cream, in her simple fruit tart", "https://houseandhome.com/recipe/simple-fruit-tart"]],
+    method: `1. Place the chocolate in a large heatproof bowl.
+
+2. In a medium pot, heat the cream, milk, cocoa powder and 6 tablespoons of the sugar over medium–high heat, whisking constantly until the mixture comes to a bare simmer, 8–10 minutes. Remove from the heat.
+
+3. In a separate large bowl, whisk the remaining sugar with the egg yolks, cornflour, salt and vanilla, until the mixture is lump-free and pale in colour. Whisking constantly, ladle in some of the hot cream mixture and whisk until completely blended. Add a little more at a time, until half the cream mixture is combined with the egg yolk mixture, then transfer to the pot with the remaining cream mixture.
+
+4. Return the pot to medium heat and, whisking constantly, cook until the mixture has transformed from thin and watery to thick and custardy, with the occasional bubble popping up, 3–5 minutes.
+
+5. Immediately pour the hot mixture over the chocolate and let sit for a minute or two, giving the bowl a shake to help the chocolate settle as it melts. Whisk the mixture until you have an ultrasmooth, silky pudding.
+
+6. Transfer to a large bowl or flat baking dish; a 20 × 20 cm (8 in) dish works well. Cover with plastic wrap, placing it directly on the surface of the pudding. Refrigerate until the pudding is completely set – at least 3 hours, and up to 48 hours.
+
+Notes:
+
+Eat with: At the end of your next gathering, when the lights are low and the music is loud and you think you've run out of wine but find that one extra bottle in the back of the fridge – that's the moment to bring out this bowl of chocolate pudding.
+
+Do ahead: Chocolate pudding is proudly sturdy and can stay in your fridge, covered tightly, for up to 5 days.`
+  },
+  {
+    id: 354,
+    title: "Extra Coconut Cake",
+    author: "Alison Roman",
+    book: "Sweet Enough",
+    serves: "Makes one tall 23 cm (9 in) cake, or a taller 20 cm (8 in) cake",
+    time: "1 hr 45 mins plus cooling",
+    category: "Cakes",
+    ingredients: [
+      "cooking spray, for greasing",
+      "360 g (2½ cups) plain (all-purpose) flour",
+      "225 g (2½ cups) unsweetened finely shredded coconut",
+      "1 tablespoon (12 g) baking powder",
+      "1¾ teaspoons (7 g) kosher salt",
+      "360 g (1½ cups) buttermilk",
+      "70 g (⅓ cup) melted coconut, grapeseed or canola oil",
+      "1 teaspoon (5 g) vanilla extract",
+      "285 g (10 oz) unsalted butter, at room temperature, cut into 2.5 cm (1 in) pieces",
+      "440 g (2 cups) sugar",
+      "4 large eggs",
+      "Salty Vanilla Frosting (page 293)",
+      "110 g (1 cup) unsweetened coconut chips or flakes, or more shredded coconut"
+    ],
+    xrefs: [["Salty Vanilla Frosting (page 293)", 355]],
+    method: `1. Preheat the oven to 165°C (325°F). Spray three 20 cm (8 in) – or two 23 cm (9 in) – cake tins with cooking spray. Line with rounds of baking paper.
+
+2. In a medium bowl, whisk together the flour, coconut, baking powder and salt.
+
+3. In another medium bowl, whisk together the buttermilk, coconut oil and vanilla.
+
+4. In a stand mixer fitted with a paddle (or using a large bowl and an electric hand-held mixer), beat the butter and sugar together until extremely pale and fluffy, 4–5 minutes. Scrape down the side of the bowl and add the eggs, one at a time, beating well after each. Continue beating until the mixture is smooth, fluffy and well incorporated, 2–3 minutes.
+
+5. With the mixer on low speed, add about half the flour mixture, followed by the buttermilk mixture, followed by the remaining flour mixture. (You don't want to add too much liquid to the egg mixture, or it'll have a hard time incorporating, and you don't want to overmix the flour, which will give you a tough cake.)
+
+6. Divide the batter evenly among the cake tins and smooth the top. Bake until the cakes spring back lightly when touched at the top, look pale and blond on top and a nice golden brown on the edges: 30–35 minutes for the 23 cm (9 in) cakes, and closer to 25–30 minutes for the 20 cm (8 in) cakes.
+
+7. Let the cakes cool completely for at least 1 hour at room temperature (either transfer them to a wire rack, or let them cool in their tins). Do not rush the process by sticking them in the fridge.
+
+8. If working with 23 cm (9 in) cakes, use a long serrated knife to slice each one in half horizontally. It doesn't have to be perfect; nobody will notice if they're a little lopsided, I promise. If working with 20 cm (8 in) cakes, you won't have to slice anything, just proceed to the next step.
+
+9. Set one cake layer – either one half of a 23 cm (9 in) cake, or a whole 20 cm (8 in) cake – on a plate lined with baking paper. (Tip: if your cake is more 'domed' than you'd like, invert it so the flat side is facing up, not down, creating a flat top.) For a four-layer 23 cm (9 in) cake, spoon ⅓ cup of the frosting onto the layer; for a three-layer 20 cm (8 in) cake, spoon ½ cup of frosting onto the layer. Spread the frosting into an even layer using an offset spatula, spoon or butter knife. Top with another layer of cake and repeat with more frosting. Repeat until you've used all the cake layers.
+
+10. Once you get to the top, spread a thin layer of frosting all over the cake, making sure to get into the sides and crevices created during the slicing/layering. (This is known as a 'crumb coat' – think of it as a primer.) Pop the cake into the fridge for 30–60 minutes to set, but leave the remaining frosting at room temperature.
+
+11. Meanwhile, in a skillet, gently toast the coconut chips over medium heat, tossing constantly, just until they are lightly toasted and golden brown at the edges, 2–3 minutes. (If you like your coconut more brown/toasted, then do it! I prefer just a kiss of toasting, but that's personal preference.) Cool completely.
+
+12. To finish the cake, spread the remaining frosting all over the sides and top of the cake. Do the best you can, but also know you're about to cover it all up with coconut, so don't be too hard on yourself if it doesn't look incredible. Pat the coconut onto the sides of the cake until evenly covered, using the rest to sprinkle on top.
+
+Notes:
+
+Eat with: This cake would be good after an equally 'extra' meal – something like a giant ham or an abundantly large lasagne dinner. Make sure you have some amaro handy. You'll want it.
+
+Do ahead: The cakes themselves can be baked 2 days ahead, wrapped tightly in plastic and stored at room temperature (or 3 days refrigerated). Frosted, the cake will last upwards of 5 days. I keep mine at room temperature, but a cold coconut cake is a thing of beauty.`
+  },
+  {
+    id: 355,
+    title: "Salty Vanilla Frosting",
+    author: "Alison Roman",
+    book: "Sweet Enough",
+    serves: "Makes about 865 g (4 cups)",
+    time: "20 mins",
+    category: "Basics",
+    ingredients: [
+      "225 g (8 oz) unsalted butter, at room temperature",
+      "450 g (1 lb) cream cheese, at room temperature",
+      "300 g (2½ cups) icing (confectioners') sugar",
+      "½ teaspoon (2 g) kosher salt, plus more to taste",
+      "1 vanilla bean, halved lengthways, or 1 teaspoon vanilla extract"
+    ],
+    method: `1. In a stand mixer fitted with a paddle (or using a large bowl and an electric hand-held mixer), beat the butter on medium–high speed until light, fluffy and very spreadable, 5–7 minutes.
+
+2. Add the cream cheese, a little knob at a time, and continue to beat until well blended, another 2–3 minutes.
+
+3. Add the icing sugar and beat until combined. Add the salt and scrape in the vanilla seeds (or add the extract) and continue to beat, scraping down the side of the bowl occasionally, until extremely smooth, fluffy and spreadable, 3–4 minutes.
+
+4. Give it a taste and season with more salt, if needed.
+
+Notes:
+
+Use for: Either of the sheet cakes on pages 108, 112. Banana Split Ice Cream Cake (page 194). Brown Butter Pumpkin Cake (page 122). Cold Carrot Cake (page 101). In lieu of whipped cream in the Mint and Chip Ice Cream Cake (page 204).
+
+Do ahead: The frosting is really best used right after it's made for optimal spreadability, but it can be made 1 week ahead and kept refrigerated. Bring to room temperature and give it another spin in the mixer to properly soften before using.`
+  },
+  {
+    id: 356,
+    title: "Tangy Chocolate Frosting",
+    author: "Alison Roman",
+    book: "Sweet Enough",
+    serves: "Makes about 865 g (4 cups)",
+    time: "20 mins",
+    category: "Basics",
+    ingredients: [
+      "225 g (8 oz) unsalted butter, at room temperature",
+      "180 g (1½ cups) icing (confectioners') sugar",
+      "good pinch of kosher salt",
+      "340 g (12 oz) bittersweet chocolate, chopped",
+      "220 g (1 cup) full-fat sour cream, at room temperature"
+    ],
+    method: `1. In a stand mixer fitted with a paddle (or using a bowl and an electric hand-held mixer), beat together the butter, icing sugar and salt on medium–high speed until light, fluffy and very spreadable.
+
+2. Microwave the chocolate in 20 or 30 second bursts until melted. (Or do this in a metal bowl over a small pot of simmering water.) Let cool for a few minutes.
+
+3. Using a spatula, stir the sour cream into the melted chocolate. It will thicken up considerably and become almost paste-like; this is okay.
+
+4. Add the chocolate mixture to the butter mixture and beat, scraping down the side of the bowl occasionally, until all is incorporated and the mixture looks smooth, fluffy and spreadable, 3–4 minutes. Give it a taste and season with more salt, if needed.
+
+Notes:
+
+Use for: Cakes, any time you want or need chocolate frosting.
+
+Do ahead: The frosting is really best used right after it's made for optimal spreadability, but it can be made 1 week ahead and kept refrigerated. Bring to room temperature and give it another spin in the mixer to properly soften before using.`
+  },
+  {
+    id: 357,
+    title: "Wholemeal Pie Crust",
+    author: "Alison Roman",
+    book: "Sweet Enough",
+    serves: "Makes 2 discs",
+    time: "20 mins plus chilling",
+    category: "Basics",
+    ingredients: [
+      "255 g (1¾ cups) plain (all-purpose) flour",
+      "100 g (¾ cup) wholemeal (whole-wheat), spelt or rye flour",
+      "2 teaspoons (8 g) sugar",
+      "1½ teaspoons (6 g) kosher salt",
+      "285 g (10 oz) unsalted butter, cut into 2.5 cm (1 in) pieces, chilled",
+      "1 tablespoon (15 g) apple cider vinegar or distilled white vinegar",
+      "80 g (⅓ cup) ice-cold water, plus more only if you absolutely must"
+    ],
+    method: `1. In a large bowl, whisk together the flours, sugar and salt. Add the butter and toss to coat it in the flour mixture. Using your hands, smash the butter between your palms and fingertips, mixing it into the flour, creating long, thin, flaky, floury, buttery bits. Once most of the butter is incorporated and there are no large chunks remaining, dump the flour mixture onto a work surface.
+
+2. In a measuring cup, combine the vinegar and icy water and drizzle it over the flour mixture. Run your fingers through the mixture like you're running your fingers through your hair, just to evenly distribute the water through the flour until the dough starts coming together.
+
+3. Knead the dough a few more times, just to gather up any dry bits from the bottom and place them on the top to be incorporated. You will be tempted to add a tablespoon or two more water now – resist if you can, add only if you must.
+
+4. Once you have a shaggy mass of dough (it will not be smooth and it certainly will not be shiny), knead it once or twice more and divide it in half. Pat each piece into a flat disc about 2.5 cm (1 in) thick.
+
+5. Wrap each disc individually in plastic wrap. Refrigerate at least 2 hours.
+
+Notes:
+
+Use for: Sweet and savoury galettes, quiches, pot pies, tomato tarts.
+
+Do ahead: The pie dough can be made and refrigerated for up to 1 week, or frozen for up to 2 months.`
+  },
+  {
+    id: 358,
+    title: "Birthday Cookies",
+    author: "Alison Roman",
+    book: "Sweet Enough",
+    serves: "Makes 32 cookies",
+    time: "45 mins",
+    category: "Baking",
+    ingredients: [
+      "6 large egg yolks",
+      "150 g (¾ cup) sugar",
+      "1 teaspoon (5 g) vanilla extract",
+      "170 g (6 oz) unsalted butter, cut into 1 cm (½ in) pieces, at room temperature",
+      "220 g (1½ cups) plain (all-purpose) flour",
+      "75 g (⅓ cup) sprinkles, plus extra for topping",
+      "1 tablespoon (12 g) baking powder",
+      "1 teaspoon (4 g) kosher salt",
+      "flaky sea salt, for sprinkling"
+    ],
+    method: `1. Preheat the oven to 180°C (350°F). Line a 20 cm (8 in) or 23 cm (9 in) cake tin with a round of baking paper (or, if baking two, line two cake tins).
+
+2. In a stand mixer fitted with a paddle (or using a medium bowl and an electric hand-held mixer), beat the egg yolks, sugar and vanilla together on medium speed until extremely pale and fluffy, looking almost like hollandaise or aioli, 4–5 minutes.
+
+3. With the mixer running, add the butter a few pieces at a time, waiting until the little pieces fully incorporate into the mixture before adding more. Continue adding until all the butter is incorporated and your mixture is pale and smooth, another 4–5 minutes.
+
+4. In a medium bowl, whisk together the flour, the 75 g (⅓ cup) sprinkles, the baking powder and kosher salt. With the mixer on low speed, add the flour mixture to the buttery yolks, beating just to blend.
+
+5. Divide the dough in half, then freeze or refrigerate whatever you aren't planning on baking. Pat one disc of dough into the cake tin. Sprinkle with another 2 tablespoons of sprinkles and a bit of flaky salt.
+
+6. Bake until shiny, golden brown and slightly puffed on top, 20–25 minutes; it will look like a very flat birthday cake. (If you like yours on the softer, chewier side, bake closer to 20 minutes.)
+
+7. Remove from the oven and let cool slightly. Transfer to a cutting board and slice into little wedges. (I try to avoid cutting it in the cake tin, lest I scratch it.) Repeat with the other disc of dough, now or later.
+
+Notes:
+
+Do ahead: The dough can be made 5 days ahead, wrapped tightly and refrigerated (or frozen for up to 1 month). The cookies can be baked 3 days ahead and stored airtight at room temperature.`
+  },
+  {
+    id: 359,
+    title: "Perfect Salted Shortbread",
+    author: "Alison Roman",
+    book: "Sweet Enough",
+    serves: "Makes 30–40 shortbreads",
+    time: "30 mins plus chilling",
+    category: "Baking",
+    ingredients: [
+      "285 g (10 oz) cold salted butter,* cut into 2.5 cm (1 in) pieces",
+      "110 g (½ cup) granulated sugar, plus more for rolling",
+      "70 g (⅓ cup) light brown sugar",
+      "1 teaspoon (5 g) vanilla extract",
+      "325 g (2¼ cups) plain (all-purpose) flour",
+      "1 large egg",
+      "flaky sea salt, for sprinkling"
+    ],
+    method: `1. In a stand mixer fitted with a paddle (or using a medium bowl and an electric hand-held mixer, or a food processor), beat the butter, granulated sugar, brown sugar and vanilla on medium–high speed until the mixture is super light and fluffy, 3–5 minutes. Using a spatula, scrape down the side of the bowl and, with the mixer on low speed, slowly add the flour and beat just to blend.
+
+2. Divide the dough into four even pieces, placing each on a large piece of plastic wrap or baking paper. Fold the plastic or paper over so that it covers the dough, to stop your hands getting sticky. Using your hands, just like you're playing with clay, form each piece of dough into a log shape, about 3 cm (1¼ in) in diameter. (I like these shortbreads thicker and smaller in diameter, like little fat, buttery coins.) Rolling the dough on the counter will help you smooth it out, but don't worry about getting it totally perfect. Refrigerate until totally firm, about 2 hours.
+
+3. Preheat the oven to 180°C (350°F). Line a baking sheet or two with baking paper. Beat the egg with 1 teaspoon water for your egg wash.
+
+4. Brush the outside of the logs with the egg wash and roll them in more granulated sugar (for those really delicious crispy edges).
+
+5. Slice each log into 1 cm (½ in) thick rounds, and place on the baking sheet(s) about 2.5 cm (1 in) apart. Sprinkle with flaky salt.
+
+6. Bake until the edges are just beginning to brown and the shortbreads look sparkly and gorgeously golden, 12–15 minutes. Let cool completely before eating them all. (Trust me, a warm shortbread is great, but a room-temperature shortbread is better.)
+
+Notes:
+
+*If using unsalted butter, add 1¼ teaspoons (5 g) kosher salt when beating the butter and sugar.
+
+Eat with: Anything and anyone. Every party, every baby shower, every picnic, every class reunion, every parent-teacher conference, every car boot sale.
+
+Do ahead: The dough can be made 5 days ahead, wrapped tightly and refrigerated (or frozen for up to 1 month). The shortbreads can be baked 3 days ahead and stored airtight at room temperature.`
+  },
+  {
+    id: 360,
+    title: "Cinnamon Sandies",
+    author: "Alison Roman",
+    book: "Sweet Enough",
+    serves: "Makes 24 cookies",
+    time: "40 mins plus chilling",
+    category: "Baking",
+    ingredients: [
+      "130 g (1¼ cups) walnuts or pecans",
+      "255 g (1¾ cups) plain (all-purpose) flour",
+      "1¼ teaspoons (5 g) kosher salt",
+      "2 teaspoons (4 g) ground cinnamon",
+      "225 g (8 oz) unsalted butter, cut into 2.5 cm (1 in) pieces, at room temperature",
+      "40 g (⅓ cup) icing (confectioners') sugar",
+      "50 g (¼ cup) light brown sugar",
+      "1 teaspoon (5 g) vanilla extract",
+      "165 g (¾ cup) granulated sugar",
+      "1 large egg",
+      "flaky sea salt"
+    ],
+    method: `1. In a food processor, pulse together the walnuts, flour, kosher salt and 1 teaspoon cinnamon until the nuts are ground, but not a total powder. Transfer to a medium bowl. (Alternatively, very, very finely chop the nuts and add to a bowl with the flour, salt and 1 teaspoon cinnamon.)
+
+2. Add the butter, icing sugar, brown sugar, vanilla and 55 g (¼ cup) of the granulated sugar to the food processor and process until smooth. (Alternatively, beat the ingredients in a stand mixer on medium–high speed until smooth and fluffy, 3–5 minutes.)
+
+3. Add the nutty flour mixture to the food processor (or mixer) and pulse (or mix) just to combine. You should have a slightly crumbly dough that will soften as soon as you start to mould it with your hands.
+
+4. Turn the dough out onto your bench and knead it a few times until it comes together, like Play-Doh. Form it into a log 5 cm (2 in) in diameter.
+
+5. Wrap the dough in plastic wrap or baking paper, rolling it to encourage a round, cylindrical shape. Refrigerate for at least 2 hours.
+
+6. Preheat the oven to 180°C (350°F). Line two baking sheets with baking paper. Beat the egg with about a teaspoon of water to make an egg wash.
+
+7. In a large shallow dish, mix together the remaining 110 g (½ cup) granulated sugar and 1 teaspoon cinnamon. Brush the log with the egg wash and roll it in the cinnamon sugar. Slice into cookies about 3 mm (⅛ in) thick and place on the lined baking sheets.
+
+8. Sprinkle each cookie with flaky salt and bake until the edges are lightly browned and your kitchen smells like it's inside a box of Cinnamon Toast Crunch, 10–12 minutes. Remove from the oven and let cool completely.
+
+Notes:
+
+Eat with: Eggnog? Feels right.
+
+Do ahead: The cookies can be baked 4 days ahead and stored airtight at room temperature.
+
+Note: You could skip the egg wash and sugaring. Just slice and bake the naked discs, and dip each baked cookie into a bowl of icing sugar, à la Mexican wedding cookies. Also very good!`
+  },
+  {
+    id: 361,
+    title: "Salted Pistachio Shortbread",
+    author: "Alison Roman",
+    book: "Sweet Enough",
+    serves: "Makes 24 shortbreads",
+    time: "40 mins",
+    category: "Baking",
+    ingredients: [
+      "cooking spray or softened butter, for greasing",
+      "95 g (¾ cup) pistachios, almonds, hazelnuts or walnuts",
+      "60 g (½ cup) icing (confectioners') sugar, plus more for dusting",
+      "115 g (4 oz) cold unsalted butter, cut into 2.5 cm (1 in) pieces",
+      "½ teaspoon (2 g) kosher salt",
+      "110 g (¾ cup) plain (all-purpose) flour",
+      "flaky sea salt, for sprinkling"
+    ],
+    method: `1. Preheat the oven to 180°C (350°F). Lightly grease a 23 cm (9 in) springform tin (or tart tin with a removable base) with cooking spray or softened butter. Line the base with a round of baking paper.
+
+2. Using a food processor, chop the pistachios until finely ground. Remove 2 tablespoons and set aside.
+
+3. Add the icing sugar, butter and salt to the food processor and pulse until well combined. Add the flour and process until a slightly sticky dough forms. If your food processor is having trouble and the dough still looks 'sandy', just dump the dough out onto the bench and mix by hand until a gorgeous dough forms – it will come together.
+
+4. Press the dough into the tart tin in an even layer; you can use your hands or the bottom of a cup to press it down. Sprinkle with the reserved 2 tablespoons ground pistachios and some flaky salt.
+
+5. Bake until the shortbread is just golden all around the edge, and the dough is baked through, 15–20 minutes.
+
+6. Remove from the oven, then remove the shortbread from the tin. Dust it with more icing sugar, if you like that visual energy. While the dough is still warm (but not too hot to handle), slice the shortbread into 24 thin wedges; start by cutting the round into quarters, then slice each quarter in half, then each half into thirds to get nice, thin triangles.
+
+7. Let the shortbreads cool completely before transferring to an airtight container. They will be soft and easily broken if moved before cooled.
+
+Notes:
+
+Eat with: A good runny, soft, creamy cheese, a bowl of Castelvetrano olives and a glass of chilled sherry.
+
+Do ahead: The dough can be made 5 days ahead, wrapped tightly and refrigerated. The cookies can be baked 3 days ahead and stored airtight at room temperature.`
+  },
+  {
+    id: 362,
+    title: "Slow-cooked Oxtail",
+    author: "José Pizarro",
+    book: "Andalusia",
+    serves: "4",
+    time: "3 hrs 30 mins",
+    category: "Beef",
+    ingredients: [
+      "2 tablespoons lard or Ibérico pork fat",
+      "2 kg (4 lb 6½ oz) oxtail, cut into large chunks",
+      "sea salt and freshly ground black pepper",
+      "1 onion, chopped",
+      "1 carrot, chopped",
+      "1 celery stalk, chopped",
+      "2 tablespoons tomato purée (paste)",
+      "1 teaspoon sweet smoked pimentón de la Vera",
+      "1 teaspoon hot smoked pimentón de la Vera",
+      "200 ml (7 fl oz/¾ cup) Palo Cortado sherry",
+      "400 g (14 oz) tin chopped tomatoes",
+      "1 litre (34 fl oz/4 cups) chicken stock",
+      "To serve:",
+      "bread, chips and a nice bottle of red or Palo Cortado sherry"
+    ],
+    xrefs: [["Oxtail Croquetas, page 20", 363]],
+    method: `1. In a heavy-based, lidded saucepan or casserole dish (Dutch oven), warm 1 tablespoon of the lard over a medium-high heat, until melted. Meanwhile, season the oxtail to taste with salt and pepper. When the lard is hot, add the meat to the pan, brown on all sides, then remove and set aside.
+
+2. Reduce the heat to medium and melt the rest of the lard in the pan. Fry the onion, carrot and celery, until softened but not browned, around 5–8 minutes. Stir in the tomato purée and both types of pimentón and cook for 1 minute, until fragrant. Add the sherry with the browned oxtail and simmer to reduce it by half, about 5–10 minutes.
+
+3. Pour in the chopped tomatoes and stock, bring to a boil, then turn down to a gentle simmer. Cook, covered, for 2½ hours, then remove the lid and cook for a further 30–40 minutes to reduce the braising liquid.
+
+4. The leftovers are best used for croquetas (see Oxtail Croquetas, page 20), for which you'll need about 250 g (9 oz) meat.`
+  },
+  {
+    id: 363,
+    title: "Oxtail Croquetas",
+    author: "José Pizarro",
+    book: "Andalusia",
+    serves: "Makes 24",
+    time: "1 hr 15 mins plus chilling",
+    category: "Snacks",
+    ingredients: [
+      "250 g (9 oz) Slow-cooked Oxtail (see page 18)",
+      "½ teaspoon hot smoked pimentón de la Vera",
+      "½ teaspoon tomato purée (paste)",
+      "sea salt and freshly ground black pepper",
+      "400 ml (13 fl oz/generous 1½ cups) whole (full-fat) milk",
+      "100 ml (3½ fl oz/scant ½ cup) strong beef stock",
+      "80 g (2¾ oz) butter",
+      "75 g (2½ oz/generous ½ cup) plain (all-purpose) flour",
+      "50 g (1¾ oz/½ cup) hazelnuts or walnuts, finely ground",
+      "2 large free-range eggs, beaten",
+      "125 g (4½ oz/1⅓ cups) dry breadcrumbs",
+      "olive oil or sunflower oil, for deep-frying"
+    ],
+    xrefs: [["Slow-cooked Oxtail (see page 18)", 362]],
+    method: `1. Shred the cooked oxtail in a bowl and mix with the hot smoked pimentón and tomato purée. Check the seasoning, adjusting if necessary and set aside.
+
+2. To make the béchamel, warm the milk and stock together in a saucepan over a medium heat. In a separate saucepan, melt the butter over a medium heat, stir in the flour and cook for 2–3 minutes, until the mixture starts to brown. Stir in the ground nuts, turn the heat down slightly and add the milk and stock little by little, stirring continuously and pouring in more as it thickens, until you have a smooth and silky béchamel sauce.
+
+3. Add the shredded oxtail mixture and stir well to combine. Season generously with salt and pepper.
+
+4. Spread the mixture onto a shallow tray and press a sheet of cling film (plastic wrap) over the top to stop a skin from forming. Chill in the fridge for at least 2 hours, until firm.
+
+5. Lightly grease your hands with olive oil or water and roll the mixture into 30 g (1 oz) balls. If they are a little soft, put them on a tray in the freezer for 30 minutes to firm up.
+
+6. Place the beaten egg and breadcrumbs in two separate bowls. Using one hand, dip a croqueta into the egg, then use the other hand to roll it in the breadcrumbs until evenly coated. Place on a tray, and repeat until you have breaded all the croquetas.
+
+7. Heat 2 cm (¾ in) oil in a deep saucepan to 180°C (350°F) – or until a cube of bread browns in about 20 seconds – and fry the croquetas in batches for around 2 minutes, or until golden. Drain on paper towels, then eat immediately.`
+  },
+  {
+    id: 364,
+    title: "Flamenquín with Mustard Mayo & Chips",
+    author: "José Pizarro",
+    book: "Andalusia",
+    serves: "4",
+    time: "1 hr 30 mins",
+    category: "Pork",
+    ingredients: [
+      "2 × 300 g (10½ oz) pork fillets, butterflied (ask your butcher to do this for you)",
+      "8 slices serrano ham",
+      "150 g (5 oz) Andalusian melting cheese, such as Payoyo sheep's cheese, or any semi-cured Manchego, grated",
+      "sea salt and freshly ground black pepper",
+      "3 tablespoons plain (all-purpose) flour",
+      "2 free-range eggs, beaten",
+      "150 g (5 oz/1½ cups) fine dry breadcrumbs",
+      "olive oil, for frying",
+      "For the mustard mayo:",
+      "2 free-range egg yolks",
+      "1 teaspoon Dijon mustard",
+      "sea salt and freshly ground black pepper",
+      "300 ml (10 fl oz/1¼ cups) light olive oil",
+      "squeeze of lemon juice",
+      "For the chips:",
+      "700 g (1 lb 8½ oz) potatoes, peeled and cut into thin chips",
+      "sea salt",
+      "olive oil or vegetable oil, for deep-frying"
+    ],
+    method: `1. First, make the mustard mayo. In a small bowl, beat the egg yolks with the mustard and plenty of seasoning. Gradually whisk in the oil until you have a smooth, thick mayo. Add a little lemon juice to taste, then chill until needed.
+
+2. To make the chips, place the potatoes in a saucepan of cold, salted water, bring to a boil and simmer very gently for 4–5 minutes, until tender. Drain well, spread out onto a baking tray (pan) and chill in the fridge for 1 hour.
+
+3. Heat the oil in a deep saucepan to 130°C (260°F) and fry the potatoes for 7–8 minutes, until lightly golden; you may need to do this in batches. Drain well and set aside to cool.
+
+4. Place the pork fillets between two sheets of cling film (plastic wrap). Using a rolling pin, gently bash the fillets so each flattens a little, trying not to break the flesh. Cut each flattened fillet in half. Lay two slices of serrano ham over each piece of pork, add a handful of grated cheese and roll up.
+
+5. Place the flour, eggs and breadcrumbs in three separate bowls. Whisk a little seasoning into the flour. Dust each flamenquín in the flour, then dip in beaten egg and finally roll in breadcrumbs until evenly coated.
+
+6. Heat around 2 cm (¾ in) oil in a frying pan (skillet) over a medium heat and fry the flamenquíns for about 4–5 minutes, turning frequently, until golden brown all over and cooked through. Drain on some paper towel and keep warm while you finish cooking the chips.
+
+7. Return the pan of oil to the heat and bring the temperature up to 200°C (400°F). Fry the chips for a second time, until golden brown and crispy, about 2 minutes. Drain the chips on some paper towel. Season both the chips and flamenquíns to taste with sea salt and serve with the mustard mayo.`
+  },
+  {
+    id: 365,
+    title: "José's Mum's Pork Ribs",
+    author: "José Pizarro",
+    book: "Andalusia",
+    serves: "4–6",
+    time: "1 hr 20 mins plus marinating",
+    category: "Pork",
+    ingredients: [
+      "100 ml (3½ fl oz/scant ½ cup) extra-virgin olive oil",
+      "200 ml (7 fl oz/¾ cup) white wine",
+      "2 tablespoons dried oregano",
+      "3 garlic cloves, finely chopped",
+      "juice of 1 lemon",
+      "sea salt and freshly ground black pepper",
+      "1.3 kg (2 lb 14 oz) rack Ibérico pork ribs, or spare ribs, cut individually (you can ask your butcher to do this for you)"
+    ],
+    method: `1. Combine the olive oil, wine, oregano, garlic and lemon juice in a ceramic or glass dish and season to taste with salt and pepper. Add the ribs, cover the dish with cling film (plastic wrap) and marinate in the fridge for at least 8 hours, or preferably overnight.
+
+2. Preheat the oven to 150°C (300°F/Gas 2) and take the meat out of the fridge.
+
+3. Place the ribs in a large roasting tin, leaving space between each one, and pour over half of the marinade. Season with a little salt and roast for 20 minutes.
+
+4. Increase the heat to 200°C (400°F/Gas 6) and cook for another 30 minutes, until caramelised and crisp, turning the ribs over occasionally, you want the ribs to be dark and tender. A few minutes before taking the ribs out of the oven, add the rest of the marinade.
+
+5. Remove from the tin and serve immediately.`
+  },
+  {
+    id: 366,
+    title: "Roast Chicken with Orange, Cumin & Apricot Rice",
+    author: "José Pizarro",
+    book: "Andalusia",
+    serves: "6",
+    time: "2 hrs 15 mins",
+    category: "Poultry",
+    ingredients: [
+      "2 large garlic cloves, peeled",
+      "2 tablespoons extra-virgin olive oil, plus extra for frying",
+      "6 salted anchovies in extra-virgin olive oil",
+      "1 large free-range chicken (1.8 kg/3 lb 15 oz)",
+      "sea salt and freshly ground black pepper",
+      "2 banana shallots (eschalions), finely sliced",
+      "½ tablespoon cumin seeds",
+      "½ tablespoon sweet smoked pimentón de la Vera",
+      "1 tablespoon hot smoked pimentón de la Vera",
+      "500 g (1 lb 2¼ oz) Calasparra rice or another short-grain rice, soaked for 10 minutes in cold water and drained",
+      "zest and juice of ½ orange",
+      "100 g (3½ oz/½ cup) dried apricots, chopped",
+      "1 bay leaf",
+      "1 sprig of rosemary",
+      "1 litre (34 fl oz/4 cups) chicken stock",
+      "small bunch of flat-leaf parsley, roughly chopped"
+    ],
+    method: `1. Preheat the oven to 200°C (400°F/Gas 6).
+
+2. In a small food processor or using a heavy pestle and mortar, blend the garlic cloves with the olive oil and half of the anchovies to a rough paste.
+
+3. Carefully loosen the skin from the breasts of the chicken and rub the garlic and anchovy mixture underneath the skin. Season well with salt. Place the chicken in a deep, lidded casserole dish (Dutch oven) and roast, uncovered, for 35 minutes, until the skin is golden.
+
+4. Meanwhile, add a little oil to a saucepan and fry the shallots with the rest of the anchovies and a pinch of salt over a medium heat for 5 minutes, or until softened. Add the cumin seeds and both types of pimentón and fry for 1–2 minutes, until fragrant. Mix in the rice, orange zest and juice and dried apricots. Add the bay leaf, rosemary and chicken stock, bring to a boil, then remove from the heat and set aside.
+
+5. Remove the casserole dish from the oven, carefully lift out the chicken and place on a chopping (cutting) board. Add the rice and stock mixture to the dish and place the chicken back on top. Reduce the oven to 180°C (350°F/Gas 4) and roast, covered, for 1 hour. At this point, check to see if the rice is cooked. If needed, add a little more stock and cook for a further 10 minutes.
+
+6. Remove the casserole dish from the oven and lift the chicken back onto the chopping board, tipping it over the dish first so that any juices run back into the rice. Leave the chicken to rest for 5–10 minutes, loosely covered with foil. Taste the rice, season and stir through the parsley. Place the lid back on the dish to keep warm as you carve the chicken. Dish up onto warm plates with the rice.`
+  },
+  {
+    id: 367,
+    title: "Fideos con Caballa",
+    author: "José Pizarro",
+    book: "Andalusia",
+    serves: "4",
+    time: "40 mins",
+    category: "Seafood",
+    ingredients: [
+      "sea salt and freshly ground black pepper",
+      "2 bay leaves",
+      "4 mackerel fillets, cleaned and pin-boned, heads and tails reserved",
+      "olive oil, for frying",
+      "1 large onion, finely chopped",
+      "3 ripe tomatoes, peeled and finely chopped",
+      "100 ml (3½ fl oz/scant ½ cup) white wine",
+      "3 garlic cloves, finely chopped",
+      "200 g (7 oz) fideos (short vermicelli pasta)"
+    ],
+    method: `1. Fill a saucepan or shallow casserole dish (Dutch oven) with water and add a pinch of salt and the bay leaves. Add the mackerel heads and tails and bring to a boil. Reduce the heat and simmer for 10 minutes. Strain the stock into a jug and discard the bay leaves, heads and tails.
+
+2. Pour a little olive oil into a frying pan (skillet) over a medium heat and cook the onion and tomatoes in the wine for 10 minutes, or until softened. Add the garlic and fry for a further 1 minute. Ladle in the mackerel stock, bring to a boil and add the fideos. Cook for 4 minutes, or until the pasta is al dente.
+
+3. Season the mackerel fillets with a little salt. Pour a little olive oil into a frying pan over a medium heat and sear the fish, skin-side down, for 2–3 minutes, until golden and almost cooked, then flip over and cook the flesh side for 30 seconds.
+
+4. Divide the fideos between four pasta bowls and top with the crispy-skinned mackerel to serve.`
+  },
+  {
+    id: 368,
+    title: "Albóndigas de Semana Santa",
+    author: "José Pizarro",
+    book: "Andalusia",
+    serves: "4–6",
+    time: "2 hrs 30 mins plus soaking",
+    category: "Seafood",
+    ingredients: [
+      "salt cod skin (see under Meatballs, below)",
+      "150 g (5 oz/¾ cup) dried chickpeas (garbanzo beans), soaked overnight in cold water",
+      "150 g (5 oz/¾ cup) dried white beans, soaked overnight in cold water",
+      "1 garlic bulb, cloves peeled",
+      "1 bay leaf",
+      "1 small leek, cut into pieces",
+      "2 tablespoons extra-virgin olive oil",
+      "1 onion, finely chopped",
+      "1 teaspoon sweet smoked pimentón de la Vera",
+      "sea salt and freshly ground black pepper",
+      "4 eggs",
+      "2 large handfuls of spinach",
+      "For the meatballs:",
+      "250 g (9 oz) salt cod, soaked for 24–48 hours in cold water, drained and skin removed and reserved",
+      "250 g (9 oz) stale bread, crusts removed",
+      "150–200 ml (5–7 fl oz/½–¾ cup) whole (full-fat) milk",
+      "large sprig of flat-leaf parsley, finely chopped",
+      "freshly ground black pepper",
+      "olive oil, for frying"
+    ],
+    method: `1. Put the salt cod skin in a large saucepan with the chickpeas and white beans. Add all but three of the garlic cloves, the bay leaf, leek and 1 litre (34 fl oz/4 cups) of cold water. Bring to a boil, then simmer gently for 1½ hours, adding 750 ml (25 fl oz/3 cups) more water about halfway through, until the beans and chickpeas are tender. Remove and discard the fish skin, bay leaf, garlic and leek.
+
+2. Pour the oil into a frying pan (skillet) over a medium heat and gently cook the onion and pimentón for 10 minutes, until softened.
+
+3. In a small food processor or with a hand blender, whizz the onion and a little of the stock until smooth. Transfer this mixture to the saucepan and season well.
+
+4. Cook the eggs in boiling water for 6–8 minutes. Run under water to cool, then peel and quarter.
+
+5. To make the meatballs, soak the bread in the milk for 2 minutes, until soft. Scoop into a large bowl. Crumble the salt cod over the bread and mix until incorporated. Finely chop the remaining garlic cloves and add to the bowl with the parsley, season to taste with pepper and mix well. Shape into 18–20 ping-pong-sized balls.
+
+6. Heat 4 cm (1½ in) of oil in a frying pan to 180°C (350°F) – or until a cube of bread browns in about 20 seconds – and fry the balls until golden all over, around 2–3 minutes. Once they are all browned, add them to the pan of chickpeas and beans with the spinach and simmer for 5–10 minutes.
+
+7. Spoon the soup into individual bowls and top with the egg quarters and plenty of cracked black pepper before serving.`
+  },
+  {
+    id: 369,
+    title: "Smoked Sardines with Salmorejo",
+    author: "José Pizarro",
+    book: "Andalusia",
+    serves: "6",
+    time: "1 hr",
+    category: "Seafood",
+    ingredients: [
+      "12 small or 6 large sardines, gutted and bones removed",
+      "handful of mild-flavoured wood chips or sawdust",
+      "2 sprigs of rosemary",
+      "2 heads of lavender",
+      "1 tablespoon fruit vinegar (raspberry, muscatel or apple are good)",
+      "For the salmorejo:",
+      "800 g (1 lb 12 oz) really ripe tomatoes, cored and roughly chopped",
+      "200 g (7 oz) stale bread (ciabatta, bread roll, rustic loaf), torn",
+      "2 garlic cloves, crushed",
+      "2 teaspoons sherry vinegar",
+      "75 ml (2½ fl oz/⅓ cup) extra-virgin olive oil",
+      "sea salt and freshly ground black pepper",
+      "For the lemon thyme croutons:",
+      "100 g (3½ oz) stale bread, cubed",
+      "olive oil, for frying",
+      "3–4 sprigs of lemon thyme",
+      "sea salt",
+      "To serve:",
+      "3 free-range eggs",
+      "extra-virgin olive oil, for drizzling"
+    ],
+    method: `1. First, clean the sardines. Wash well, then remove the heads, slit the bellies and take out the insides. Then, with a sharp knife and your fingers, pull out the bones. This will leave you with butterflied fillets. Alternatively, you can ask your fishmonger to do this for you. Lay the fish on a board, skin-side up, and allow the skin to dry out a little while you prepare the rest of the dish.
+
+2. To make the salmorejo, put the tomatoes in a food processor or blender with the bread, garlic, vinegar and olive oil. Season well and blitz, adding a little cold water to loosen. Season again to taste and chill in the fridge.
+
+3. Cook the eggs for serving in boiling water for 6–7 minutes, then cool under cold water.
+
+4. To make the croutons, fry the bread in olive oil with the lemon thyme until golden and crisp. Sprinkle with sea salt and drain on some paper towel.
+
+5. Line a wok with foil and scatter with a few wood chips or some sawdust and the herbs. Press a wire rack over the top of the wood chips/sawdust in the wok, ensuring it fits inside snugly. Place the fish skin-side down on the rack, then cover the top with a lid or more foil, to stop the smoke from escaping. Place over a medium heat and, as soon as plumes of smoke have started to appear, smoke for 10–15 minutes, until cooked through. Sprinkle with the fruit vinegar.
+
+6. Peel and slice the eggs. Pour the soup into wide bowls and top with the croutons, egg slices, smoked sardine fillets and a good drizzle of extra-virgin olive oil.`
+  },
+  {
+    id: 370,
+    title: "Beetroot, Blood Orange, Pomegranate & Goat's Cheese Salad with Membrillo Dressing",
+    author: "José Pizarro",
+    book: "Andalusia",
+    serves: "6–8",
+    time: "50 mins",
+    category: "Salads",
+    ingredients: [
+      "6–8 baby beetroot (beets), unpeeled",
+      "sprig of rosemary, leaves picked",
+      "4 blood oranges or 2 large oranges",
+      "seeds from ½ large pomegranate",
+      "a mix of sharp, peppery and bitter salad leaves, such as frisée, sorrel, radicchio and rocket (arugula)",
+      "50 g (2 oz) goat's cheese, such as Payoyo",
+      "For the dressing:",
+      "5 tablespoons extra-virgin olive oil",
+      "2 tablespoons sherry vinegar",
+      "115 g (4 oz) membrillo (quince paste), chopped",
+      "sea salt and freshly ground black pepper"
+    ],
+    method: `1. Preheat the oven to 190°C (375°F/Gas 5).
+
+2. Wrap the beetroot individually in foil with the rosemary leaves, then roast for 35–40 minutes, until tender. When cool enough to handle, peel and cut into wedges.
+
+3. Meanwhile, segment the oranges. Using a serrated knife, cut the peel away without digging too much into the flesh of the orange. Once peeled, run the knife in and out around the orange segments, leaving the membrane behind. Do this over a bowl to catch any juice, then place the cut segments in another bowl. Squeeze the leftover membrane into the bowl with the juice then discard.
+
+4. Crack the seeds and juice from the pomegranate into the bowl with the orange juice, discarding the membrane.
+
+5. To make the dressing, whisk the olive oil in a small bowl with the sherry vinegar. Add the orange juice and pomegranate, then mix in the chopped membrillo. Add more vinegar to sharpen if it seems too sweet and season to taste.
+
+6. Arrange the beetroot and blood oranges on a serving plate with the salad leaves. Generously spoon the dressing over and finally shave over the cheese.`
+  },
+  {
+    id: 371,
+    title: "Chickpea & Spinach Stew",
+    author: "José Pizarro",
+    book: "Andalusia",
+    serves: "4",
+    time: "55 mins",
+    category: "Vegetarian",
+    ingredients: [
+      "olive oil, for frying",
+      "100 g (3½ oz) stale bread, cut into chunks",
+      "60 g (2 oz/½ cup) blanched almonds",
+      "2 teaspoons cumin seeds",
+      "good pinch of cayenne pepper",
+      "5 black peppercorns",
+      "1 onion, finely sliced",
+      "3 garlic cloves, crushed",
+      "600 g (1 lb 5 oz) ripe tomatoes, chopped",
+      "sea salt and freshly ground black pepper",
+      "700 g (1 lb 8½ oz) jar chickpeas (garbanzo beans)",
+      "2 large handfuls of baby spinach",
+      "4 slices of bread",
+      "100 g (3½ oz) manchego, grated",
+      "To serve:",
+      "extra-virgin olive oil"
+    ],
+    method: `1. Pour a little oil into a frying pan (skillet) over a medium heat and fry the stale bread chunks for 3–4 minutes, until lightly browned. Add the almonds and spices and toast for 1 minute, then tip into a food processor and whizz with a splash of water to form a paste.
+
+2. Heat a little more oil in the pan and gently cook the onion for 10 minutes, until softened. Add the garlic and tomatoes and season well. Bubble for 20 minutes, then add the chickpeas along with their liquid from the jar. Add the bread and almond paste and bring to the boil, then simmer for a few minutes to thicken before adding the spinach and letting it wilt. Check the seasoning and keep warm.
+
+3. Heat the grill to medium-high. Drizzle the bread with oil and toast on one side, then flip over and lightly toast the other side. Top with the cheese and return to the grill to melt.
+
+4. Spoon the stew into individual bowls and serve with the cheese toasts and a drizzle of extra-virgin olive oil.`
+  },
+  {
+    id: 372,
+    title: "Walnut, Sherry & Honey Semifreddo",
+    author: "José Pizarro",
+    book: "Andalusia",
+    serves: "6–8",
+    time: "30 mins plus freezing",
+    category: "Dessert",
+    ingredients: [
+      "olive oil, for greasing",
+      "4 medium free-range eggs, separated",
+      "1½ tablespoons Pedro Ximénez sherry",
+      "100 g (3½ oz/½ cup) caster (superfine) sugar",
+      "325 ml (11 fl oz/1⅓ cups) double (heavy) cream",
+      "85 g (3 oz/¾ cups) walnut halves, plus a handful to serve",
+      "1 tablespoon dark honey, plus extra for drizzling"
+    ],
+    method: `1. Grease a 450 g (1 lb) loaf pan with olive oil and line with enough cling film (plastic wrap) that it hangs over the sides.
+
+2. Place the egg yolks, sherry and sugar in a small bowl. Tip the egg whites into a separate large, clean and dry bowl and pour the cream into another large bowl.
+
+3. In a small frying pan (skillet) over a medium heat, toast the walnuts until lightly browned, then remove from the heat and crush lightly with the end of a rolling pin while still in the pan. Stir through the honey; it will fizz a little, but make sure it coats the walnuts well.
+
+4. Beat the egg whites to stiff peaks with an electric whisk. With the same whisk, beat the egg yolk mixture until thick and forming a ribbon trail. Then, again with the same whisk, whip the cream to soft peaks.
+
+5. With a large metal spoon, fold the cream into the egg yolk mixture, then gently fold in the egg whites until combined. Stir through the honeyed walnuts and spoon into the lined loaf pan, right to the top of the tin. Loosely lay a sheet of cling film over the top and then cover with a sheet of foil. Place in the freezer for a minimum of 5 hours before serving; it will keep in the freezer for up to 3 months.
+
+6. To serve, toast a handful of walnut halves in a small frying pan over a medium heat and allow to cool a little. Turn out the semifreddo, peeling back the cling film, and lift onto a board or platter. Top with toasted walnut halves and a good drizzle of dark honey.`
+  },
+  {
+    id: 373,
+    title: "Yiayia Argyro's Baked Gavros (Anchovies) from Volos",
+    author: "Anastasia Miari",
+    book: "Yiayia",
+    serves: "4",
+    time: "35 mins",
+    category: "Seafood",
+    ingredients: [
+      "800 g (1 lb 12 oz) fresh anchovies, gutted, heads removed and rinsed under running water",
+      "1 tablespoon sea salt flakes",
+      "1 teaspoon ground black pepper",
+      "2 tablespoons dried oregano",
+      "1 red (bell) pepper, chopped",
+      "3 garlic cloves",
+      "1 lemon, sliced",
+      "extra virgin olive oil, for cooking"
+    ],
+    method: `1. Preheat the oven to 200°C (425°F/gas 7).
+
+2. Place the anchovies in a baking tray (pan), then sprinkle with the salt, pepper and oregano.
+
+3. Sprinkle over the red pepper, followed by the whole peeled garlic cloves and slices of lemon. Finally, drizzle with a good glug of olive oil and bake in the oven for 20–25 minutes until lightly browned.`
+  },
+  {
+    id: 374,
+    title: "Yiayia Vasiliki's Zorka Pie from Corfu",
+    author: "Anastasia Miari",
+    book: "Yiayia",
+    serves: "4–6",
+    time: "1 hr 15 mins",
+    category: "Vegetarian",
+    ingredients: [
+      "2 tablespoons extra virgin olive oil, plus extra for greasing",
+      "2 red onions, roughly chopped",
+      "2 large garlic cloves, finely sliced",
+      "800 g (1 lb 12 oz) courgettes (zucchini), grated",
+      "60 g (2 oz) chopped fresh herbs, stalks included (Vasiliki uses a mix of dill, parsley, thyme, marjoram and spearmint)",
+      "2 spring onions (scallions), chopped (use the whole onion; swap for leeks if not in season)",
+      "200 g (7 oz) good-quality Greek yoghurt",
+      "120 ml (4 fl oz/½ cup) milk",
+      "2 eggs",
+      "pinch each of dried basil, dried marjoram, dried oregano, dried mint, sweet paprika, cayenne pepper and ground cloves",
+      "1 teaspoon ground coriander",
+      "½ teaspoon ground black pepper",
+      "250 g (9 oz) feta, crumbled",
+      "3–5 tablespoons rolled oats, plus extra for the dish",
+      "grated Parmesan, graviera or pecorino, to finish",
+      "sea salt"
+    ],
+    method: `1. Preheat the oven to 160°C (350°F/gas 4).
+
+2. Heat the olive oil in a large frying pan (skillet) over a low heat and fry the onions for 2 minutes, then add the garlic and cook until they are soft and caramelised, about another 2 minutes. Remove from the heat and allow to cool.
+
+3. In a bowl, combine the courgettes with the herbs, spring onions, yoghurt, milk and eggs, then add the herbs and spices. Fold the feta and onions and garlic into the mixture and stir to combine. Depending on the saltiness of your feta, you can also add a pinch of sea salt at this stage.
+
+4. Finally, add the oats to soak up some of the liquid from the vegetables. The amount you will need will depend on how wet your mixture is.
+
+5. Generously grease the bottom of a ceramic or Pyrex baking dish with olive oil and sprinkle in some more oats to cover the base of the dish with a fine layer. Pour in your zorka mix, followed by a generous sprinkle of grated cheese.
+
+6. Bake for 40–45 minutes until the top of the pie is golden.`
+  },
+  {
+    id: 375,
+    title: "Yiayia Despina's Whitebait Keftedes (Fritters) from Symi",
+    author: "Anastasia Miari",
+    book: "Yiayia",
+    serves: "8–10 (makes about 40–45 fritters)",
+    time: "45 mins plus salting",
+    category: "Seafood",
+    ingredients: [
+      "800 g (1 lb 12 oz) fresh whitebait (or anchovies or sardines, gutted and heads and tails removed)",
+      "1 teaspoon salt",
+      "3 tomatoes",
+      "1 onion, coarsely grated",
+      "2 eggs, beaten",
+      "80 ml (2¾ fl oz/⅓ cup) beer (lager)",
+      "80 g (3 oz) graviera or Parmesan, grated",
+      "2 teaspoons dried thyme",
+      "bunch of fresh mint (Despina uses spearmint, but peppermint is fine too), leaves picked and finely chopped",
+      "handful of fresh parsley, leaves finely chopped",
+      "1 teaspoon ground black pepper",
+      "290 g (10¼ oz/2⅓ cups) plain (all-purpose) flour",
+      "2 teaspoons baking powder",
+      "600 ml (20 fl oz/2½ cups) sunflower oil"
+    ],
+    method: `1. The night before making the keftedes, place the fish in a bowl and sprinkle over the salt. Cover and refrigerate.
+
+2. Grate the tomatoes into a large bowl, juice, skin and all. Chop any pieces of skin left at the end up and add them in too with the onion.
+
+3. If you're using fish larger than whitebait, slice the flesh away and remove the spines, then chop the flesh into quarters.
+
+4. Into the tomato bowl, add the fish, eggs, beer, cheese, herbs and pepper. Stir to combine.
+
+5. In a separate bowl, combine the flour and baking powder, then add the dry ingredients to the fish and herbs, ensuring everything is well combined and wet.
+
+6. In a large, deep dry frying pan (skillet) or wok, heat the oil over a medium-high heat. After a minute or so, when the oil is hot (when a tiny bit of the mix sizzles in the oil), take a large tablespoon-size scoop of the keftedes mixture and drop it into the hot oil. It should bubble and sizzle but not break apart. If it does break apart, then either the oil isn't hot enough yet or you've taken too big a scoop.
+
+7. Fry the fritters in batches for 1–2 minutes on each side until golden brown. Once cooked, drain on paper towels and repeat.
+
+8. Serve the fritters while they're still hot.`
+  },
+  {
+    id: 376,
+    title: "Yiayia Toula's Prawn Saganaki from Palaio Faliro",
+    author: "Anastasia Miari",
+    book: "Yiayia",
+    serves: "4",
+    time: "1 hr",
+    category: "Seafood",
+    ingredients: [
+      "1 kg (2 lb 4 oz) whole shell-on jumbo king prawns (shrimp)",
+      "350 g (12 oz) feta, cut into 1 cm (½ inch) thick slices",
+      "15 g (½ oz) mint, leaves picked and roughly torn (Toula uses spearmint, but you can use peppermint too)",
+      "1 teaspoon cracked black pepper",
+      "4 tomatoes, sliced",
+      "100 ml (3½ fl oz/scant ½ cup) extra virgin olive oil",
+      "crusty bread, to serve"
+    ],
+    method: `1. Preheat the oven to 180°C (400°F/gas 6).
+
+2. Gently peel the legs and shell from the prawns, leaving the tail and head intact (these have lots of flavour). Devein the prawns by gently running a knife along the top of the prawn and pulling out the dark 'string'. No need to go too deep for this, it's just under the surface.
+
+3. Layer the prawns in a deep baking dish. Follow this with a layer of the sliced feta (don't worry if the slices break up), then the mint leaves. Add the black pepper (Toula says there's no need for salt, there's enough in the feta).
+
+4. Finally, add the sliced tomatoes, completely covering the mint leaves below so they don't burn in the oven. Tuck the mint leaves behind the tomatoes if they are sticking out.
+
+5. Drizzle over the olive oil and bake in the oven for 40 minutes until the tomatoes have broken down and become a bit saucy. If you don't have super-ripe Mediterranean tomatoes they may sit on top more, but don't worry, it will still be delicious.
+
+6. Serve hot with crusty bread for dipping.`
+  },
+  {
+    id: 377,
+    title: "Yiayia Nitsa's Gigantes (Oven-baked Butter Beans) from Thessaloniki",
+    author: "Anastasia Miari",
+    book: "Yiayia",
+    serves: "4–5",
+    time: "2 hrs 30 mins plus soaking",
+    category: "Vegetarian",
+    ingredients: [
+      "500 g (1 lb 2 oz/2½ cups) dried butter (lima) beans, soaked overnight",
+      "1 tablespoon salt, plus extra as needed",
+      "200 ml (7 fl oz/scant 1 cup) olive oil",
+      "2 onions, roughly chopped",
+      "1 red (bell) pepper, chopped",
+      "1 red chilli, chopped",
+      "3 garlic cloves, roughly chopped",
+      "1 teaspoon ground pepper",
+      "½ bunch of spearmint, leaves chopped",
+      "½ bunch of parsley, chopped (including the stalks)",
+      "3 large tomatoes, grated into a bowl (add a tablespoon of tomato purée/paste if they're not in season and looking a little anaemic, or replace the tomatoes with 400 g/14 oz good-quality passata/sieved tomatoes)",
+      "700 ml (24 fl oz/scant 3 cups) water"
+    ],
+    method: `1. Drain the soaked beans, rinse them thoroughly in a sieve, then add them to a large saucepan.
+
+2. Cover with cold water, add the salt, then bring to the boil. Reduce the heat to medium and simmer for 1¼ hours.
+
+3. In a separate pan, heat the oil over a medium heat and fry the onions, red pepper, chilli and garlic for 10 minutes before adding in the herbs and seasoning with salt.
+
+4. Add the tomatoes or passata and allow the sauce to cook down for a further 5 minutes before removing from the heat.
+
+5. Preheat the oven to 200°C (425°F/gas 7).
+
+6. Once the beans are cooked, drain them and add them to a baking tray (pan) or casserole dish (Dutch oven). Pour over the sauce. Mix well, then top up with the water.
+
+7. Cover the beans with a lid or kitchen foil and bake in the oven for 30 minutes. After this time, check the beans – if they are looking a little dry, splash in a little more water. Remove the lid or foil and bake for a further 30 minutes until the beans are soft and the sauce is reduced.`
+  },
+  {
+    id: 378,
+    title: "Yiayia Anastasia's Arakas Laderos (Braised Peas) from Corfu",
+    author: "Anastasia Miari",
+    book: "Yiayia",
+    serves: "4",
+    time: "35 mins",
+    category: "Vegetarian",
+    ingredients: [
+      "2 large potatoes, peeled and chopped into 2 cm (¾ inch) thick rounds",
+      "1 red onion, finely chopped",
+      "2 garlic cloves, finely chopped",
+      "1 kg (2 lb 4 oz) peas (fresh or frozen is fine)",
+      "1 heaped tablespoon cracked black pepper",
+      "1 tablespoon coarse sea salt",
+      "180 ml (6 fl oz/¾ cup) olive oil",
+      "700 ml (24 fl oz/scant 3 cups) water",
+      "1 tablespoon tomato purée (paste)",
+      "To serve:",
+      "bread",
+      "olives",
+      "feta (optional)"
+    ],
+    method: `1. Put all the ingredients except the tomato purée into a large saucepan and bring to the boil, then simmer, covered, for 10 minutes.
+
+2. After this time, add the tomato purée and simmer, uncovered, for a further 15 minutes, or until the water has evaporated and left you with a nice, oily sauce.
+
+3. Serve with bread, olives and feta.`
+  },
+  {
+    id: 379,
+    title: "Yiayia Eleuteria's Roast Leg of Lamb with Oranges and Potatoes from Crete",
+    author: "Anastasia Miari",
+    book: "Yiayia",
+    serves: "4–6",
+    time: "2 hrs 30 mins",
+    category: "Lamb",
+    ingredients: [
+      "330 ml (11¼ fl oz/1⅓ cups) extra virgin olive oil",
+      "juice of 4 oranges, plus 1 orange, sliced, for garnishing",
+      "2 tablespoons honey",
+      "2 tablespoons Dijon mustard",
+      "2–3 kg (4 lb 8 oz–6 lb 9 oz) leg of lamb",
+      "7 large garlic cloves",
+      "½ teaspoon coarse sea salt",
+      "6 large potatoes, peeled and quartered",
+      "1 tablespoon dried oregano",
+      "3 bay leaves",
+      "240 ml (8¼ fl oz/scant 1 cup) water",
+      "sea salt flakes"
+    ],
+    method: `1. Preheat the oven to 200°C (425°F/gas 7).
+
+2. In a jug (pitcher), mix together the olive oil, orange juice, honey and mustard.
+
+3. Place the lamb in a large roasting tin and make four deep incisions in the meat with a small, sharp knife. Fill each incision with a clove of garlic and the coarse sea salt. Pour half the oil and orange juice mixture onto the lamb, then place the potatoes around the leg before pouring the rest of the orange mixture over it everything.
+
+4. Sprinkle over the oregano and add the bay leaves, followed by a scattering of sea salt flakes.
+
+5. Crush the remaining garlic cloves over the potatoes, then pour in the water.
+
+6. Cover the tray with foil and roast in the oven for 1 hour. After this time, check how the lamb is progressing and remove the foil so that it browns. Return to the oven and cook for a further 1 hour, checking it every 15 minutes or so by slicing into the thicker part of the leg and checking the colour on the inside. Top up with a little more water if needed. Yiayia Eleuteria likes hers cooked to medium, but if you prefer rare and want your lamb to still retain a little pink in the middle, keep an eye on it. If you're roasting a smaller leg, the total cooking time will be less – it may only need 30 minutes after taking the foil off.`
+  },
+  {
+    id: 380,
+    title: "Kyria Goula's Karavides Yiouvetsi (Crawfish Orzo) from Trikeri",
+    author: "Anastasia Miari",
+    book: "Yiayia",
+    serves: "6",
+    time: "50 mins",
+    category: "Seafood",
+    ingredients: [
+      "100 ml (3½ fl oz/scant ½ cup) extra virgin olive oil",
+      "2 large onions, finely chopped",
+      "2 large beef tomatoes",
+      "1.2 litres (40 fl oz/4¾ cups) water",
+      "1 tablespoon coarse sea salt",
+      "½ teaspoon black peppercorns",
+      "1 kg (2 lb 4 oz) crawfish (you can also use langoustines)",
+      "500 g (1 lb 2 oz) orzo",
+      "handful of parsley, chopped"
+    ],
+    method: `1. Heat the olive oil in a large saucepan over a medium-high heat and fry the onions. Let them sizzle a moment while you grate the tomatoes; the skin should be left in your hand at the end – don't use this in the dish. Add the grated tomato to the pan, stir, then cook for 5 minutes.
+
+2. Add 200 ml (7 fl oz/scant 1 cup) of the water, the salt and pepper, then reduce the heat to medium and cook for a further 10 minutes.
+
+3. Add the crawfish, followed by the remaining water. You want the water to just about cover the crawfish. After 8 minutes, remove the crawfish with a slotted spoon and set aside before stirring the orzo into the pan. Cook for a further 15 minutes with the lid off until the orzo is al dente. Stir often so that the pasta absorbs the stock like a risotto and doesn't stick to the bottom of the pan. Pop the crawfish back into the pan for 2 minutes with the lid on before the end of the cooking time to reheat. Transfer to a serving dish and garnish with fresh parsley.`
+  },
+  {
+    id: 381,
+    title: "Yiayia Olga's Melomakarona (Honey Biscuits) from Thessaly",
+    author: "Anastasia Miari",
+    book: "Yiayia",
+    serves: "Makes 40 biscuits",
+    time: "1 hr plus cooling",
+    category: "Baking",
+    ingredients: [
+      "290 ml (9¾ fl oz/scant 1¼ cups) corn oil, plus extra for greasing",
+      "80 ml (2¾ fl oz/⅓ cup) cognac",
+      "90 g (3¼ oz/¾ cup) icing (confectioner's) sugar",
+      "zest of 2 oranges",
+      "70 ml (2¼ fl oz/generous ¼ cup) orange juice (about 2–3 oranges)",
+      "20 g (¾ oz/5 teaspoons) baking powder",
+      "1 teaspoon bicarbonate of soda (baking soda)",
+      "1 teaspoon ground cloves",
+      "1 teaspoon ground cinnamon",
+      "700 g (1 lb 9 oz/generous 5½ cups) plain (all-purpose) flour",
+      "350 g (12 oz/1½ cups) caster (superfine) sugar",
+      "650 g (1 lb 7 oz/generous 1¾ cups) good-quality honey (Yiayia Olga uses Odysea)",
+      "500 ml (17 fl oz/2 cups) water",
+      "2 small cinnamon sticks",
+      "50 g (2 oz/scant ½ cup) chopped walnuts"
+    ],
+    method: `1. Preheat the oven to 200°C (425°F/gas 7) and grease a large baking sheet.
+
+2. In a large bowl, combine the oil, cognac, icing sugar, orange zest and juice, baking powder, bicarbonate of soda and spices. Next, gradually whisk in the flour (Yiayia Olga uses her hand as a whisk).
+
+3. Bring the mixture together, then work for a few minutes with your hands to ensure all the ingredients are combined into a thick, paste-like dough.
+
+4. Grease a large oven tray or two depending on size with a splash of corn oil, then begin to mould the melomakarona by taking a lump of the mixture with a large spoon, rolling it into an oval shape in your hands and flattening it ever so lightly (minimum 1 cm/½ inch thickness). Then take a grater and press it into the dough with the fine side, leaving a bumpy texture on top for the honey and walnuts to cling onto. Place onto the prepared baking sheet and repeat until you've used all the dough.
+
+5. Bake the biscuits in the oven for 15–20 minutes, checking on them after 10 minutes and again after 15 minutes. Once they've risen and are nicely browned, remove from the oven. You want them to be just a little bit squidgy in the middle – between a biscuit and a cake. Leave to cool.
+
+6. Meanwhile, make the syrup. In a large saucepan, combine the sugar, honey and water. Bring to the boil over a medium heat. After a few minutes it should begin to bubble and foam. Reduce the heat and gently simmer, using a spoon to scoop off the foam.
+
+7. Add the cinnamon sticks and simmer for a further 10 minutes. You don't want a very thick syrup but a light, golden consistency.
+
+8. Once the melomakarona have cooled, pour the syrup over them using a ladle. Yiayia Olga uses all of hers and turns the melomakarona over in the syrup mix so that base and top are soaked through. You can add as much syrup as you like, depending on how much honey you can handle. Sprinkle over the chopped walnuts.
+
+9. These will keep in an airtight container for a week, be it Christmas or any other time of year.`
+  },
+  {
+    id: 382,
+    title: "Kyria Penelope's Portokalopita (Orange Pie) from the Cyclades",
+    author: "Anastasia Miari",
+    book: "Yiayia",
+    serves: "8–12",
+    time: "1 hr 15 mins",
+    category: "Dessert",
+    ingredients: [
+      "500 g (1 lb 2 oz) ready-made filo pastry",
+      "230 g (8¼ oz/1 cup plus 1 tablespoon) granulated sugar",
+      "250 ml (8½ fl oz/1 cup) corn oil, plus extra for greasing",
+      "4 eggs",
+      "4 teaspoons baking powder",
+      "zest of 1 orange",
+      "250 g (9 oz) good-quality Greek yoghurt",
+      "For the syrup:",
+      "400 g (14 oz) sugar",
+      "750 ml (25 fl oz/3 cups) water",
+      "zest of 2 oranges"
+    ],
+    method: `1. Dry out the filo by leaving the sheets in a baking tray (pan) for a day or out in the sun for a couple of hours.
+
+2. Preheat the oven to 170°C (375°F/gas 5) and prepare a deep 48 x 23 cm (19 x 9 inch) baking dish by greasing the sides and lining it with baking parchment.
+
+3. In a bowl, whisk together the sugar, oil, eggs, baking powder and yoghurt with an electric whisk for 30 seconds until light and airy.
+
+4. Crunch up the filo sheets. They should crisp and break apart into small pieces with very little effort. You want to break up the sheets by crushing them between your fingers. Aim for 1 cm (½ inch) pieces, but some may be even smaller – that's fine, as long as you have a mix of sizes for a light and airy texture.
+
+5. Add the filo shards to the bowl of wet ingredients, ensuring all the filo is incorporated and using your hands to combine.
+
+6. Pour the mixture into the prepared dish and bake for 30–50 minutes until it's nicely brown on top and a knife inserted into the middle comes out clean.
+
+7. Meanwhile, make the syrup by combining all the ingredients in a saucepan and bringing to the boil, then reducing the heat and simmering for 15 minutes.
+
+8. Remove the portokalopita from the oven and allow to cool in the tray, then pour over the syrup.`
+  },
+  {
+    id: 383,
+    title: "Spinach and Ricotta Rotolo",
+    author: "Broadsheet",
+    book: "The Broadsheet Italian Cookbook",
+    serves: "4–6",
+    time: "3 hrs 30 mins",
+    category: "Pasta",
+    ingredients: [
+      "Pasta:",
+      "250 g type 00 flour",
+      "120 g egg",
+      "10 ml olive oil",
+      "1 pinch salt",
+      "Filling:",
+      "2 large bunches fresh or frozen spinach",
+      "500 g ricotta",
+      "250 g Parmigiano Reggiano, finely grated",
+      "1 egg",
+      "2 red chillies, chopped",
+      "2 garlic cloves, finely sliced",
+      "20 g unsalted butter",
+      "Salt to taste",
+      "Meat and sauce:",
+      "600 g–1 kg girello (eye of silverside) beef",
+      "150 g unsalted butter",
+      "50 ml olive oil",
+      "350 ml full cream",
+      "3 cloves garlic",
+      "3 onions, halved",
+      "250–300 ml dry white wine",
+      "Large sprig rosemary"
+    ],
+    method: `1. Remove the girello from the fridge and rest for at least an hour. Cut several incisions along the top of the girello with a small knife and stuff pieces of garlic and rosemary deep into the meat.
+
+2. On high heat, add olive oil to a large pot. Add the meat, turning to brown. While the meat is browning, add the onion and lower the heat to medium. Once the meat and onion have browned, add the white wine.
+
+3. Turn the heat to low, cover with a lid and simmer for 1.5–2 hours. Add water as necessary during this time if the sauce looks dry.
+
+4. Check the meat by pressing it firmly. When it begins to give slightly, it's ready. Remove the meat from the sauce and set aside for later. Add the cream to the sauce and continue cooking until the sauce has reduced by half.
+
+5. Remove the sauce from the heat, cover and set aside for later. Alternatively, the sauce can be left in the fridge overnight.
+
+6. To make the pasta, mix all ingredients in a bowl and knead for 15 minutes until the dough is smooth. Wrap in cling film and rest for 30 minutes.
+
+7. Using a domestic pasta machine, roll the pasta into two large rectangular sheets, around 15 cm x 40 cm. Start rolling on the widest setting: 10. On each setting roll the pasta out twice, stopping at mark 1.5.
+
+8. Once the two sheets are rolled out, place some clean tea towels on the bench, sprinkle with flour and place each pasta sheet onto them.
+
+9. Join the sheets together by dipping a pastry brush in water and brushing along the long 40 cm edge of one of the pasta sheets. Place the edge of the second sheet onto it, overlapping by about 2 cm. Smooth down the join gently, so you end up with one large sheet, roughly 30 cm x 40 cm.
+
+10. To make the filling, bring a pot of salted water to boil. Boil the spinach for 1 minute and set aside to cool. Squeeze excess water out and finely chop.
+
+11. Lightly coat a pan with olive oil and butter. Over medium heat, lightly fry the spinach, chilli and garlic for 3–5 minutes and set aside.
+
+12. In a bowl, mix the fried spinach, ricotta, cheese and egg. Season to taste.
+
+13. To assemble the rotolo, spoon the spinach and ricotta mixture evenly over the whole pasta sheet, until about 5 mm thick.
+
+14. Starting at the shortest edge of the sheet, gently roll the pasta into a 30 cm-long sausage, working away from yourself.
+
+15. Place the rotolo on a large clean tea towel and wrap as tightly as you can. Secure the ends with string or rubber bands to make a bonbon shape and hold the rotolo inside the towel.
+
+16. Fill a fish kettle or large pot with just enough salted water to cover the rotolo and bring to the boil. Add the rotolo. If necessary, you can bend the rotolo slightly to make it fit into the pot.
+
+17. Poach for 30–35 minutes, depending on the thickness of the rotolo.
+
+18. When ready, remove the rotolo to a bench and unwrap the tea towel immediately. Speed is important here – the pasta may stick to the tea towel and cause the rotolo to tear if you take too long.
+
+19. Let the rotolo cool slightly, then cut into thick slices ready for the sauce.
+
+20. Reheat the sauce as necessary, spoon onto a plate and add the warm rotolo slices and some grated parmesan.
+
+21. You can thinly slice the girello and eat it with the rotolo, or eat the meat with some salad and roast potatoes as a second course.
+
+Notes:
+
+Restaurant: Andre's Cucina & Polenta Bar, 94 Frome Street, Adelaide, SA. Established 2010`
+  },
+  {
+    id: 384,
+    title: "Pistachio and Pecorino Gnocchi",
+    author: "Broadsheet",
+    book: "The Broadsheet Italian Cookbook",
+    serves: "5",
+    time: "1 hr 30 mins",
+    category: "Pasta",
+    ingredients: [
+      "Gnocchi:",
+      "1 kg Pontiac potatoes",
+      "250 g plain white flour",
+      "1 egg, whisked",
+      "50 g Parmigiano Reggiano, grated",
+      "Salt and white pepper to taste",
+      "Sauce:",
+      "1 cup unsalted pistachios, roasted and roughly chopped",
+      "100 g Pecorino Romano",
+      "50 g Parmigiano Reggiano, grated",
+      "2 tbsp unsalted butter",
+      "Cracked black pepper to taste"
+    ],
+    method: `1. Bring a large pot of salted water to boil and cook the potatoes in their skins until just cooked through. Overcooking the potato will cause it to absorb more water, requiring more flour later on and resulting in heavier gnocchi.
+
+2. Drain the potatoes, peel and pass through a ricer or mouli grater. Spread the potato mix on a bench and add the salt, pepper, parmesan, beaten egg and about a ¼ of the flour. For best results, the potato should still be warm when working. Room temperature is okay, but never fridge cold.
+
+3. Meanwhile, put another pot of lightly salted water on to boil for blanching the gnocchi. (Alternately, they can be made 1–2 days before serving and refrigerated.)
+
+4. Use a dough scraper or palette knife to "chop" and toss the potato to distribute the egg and seasoning evenly. Sprinkle on half of the flour and gently knead until you have a uniform mass. The mix should not feel sticky. Add more flour as necessary.
+
+5. Roll the potato mass into a large log, then chop into 4–5 even pieces. Clean the bench top of any leftover bits of potato mix, then lightly dust the surface with flour. Roll each piece into a 2.5 cm-diameter log and line up all the logs parallel to one another. Use a long knife to cut the gnocchi into 3 cm–4 cm lengths.
+
+6. Dust all the gnocchi with the remaining flour. If there's any left over, it's usually a sign of a good batch. Shake the gnocchi in batches in a colander or sieve. This removes excess flour and helps round the gnocchi.
+
+7. Drop each batch into the simmering water. Once the gnocchi have risen to the surface, leave for a further 30 seconds and remove with a slotted spoon. Reserve half a cup of the cooking water. At this point the gnocchi can be dropped into iced water for later use, or straight into the sauce.
+
+8. To make the sauce melt the butter in a wide pan – big enough to accommodate all the gnocchi – over a medium-high heat. When the butter begins to brown, quickly add the cooked gnocchi and toss until they have some colour. Add the retained cooking water to loosen the gnocchi, then sprinkle in the parmesan. Reduce the heat and cook until you have a lightly thickened, creamy sauce.
+
+9. Transfer the gnocchi to plates, season with cracked black pepper, add a generous sprinkle of pecorino on top and finish with the pistachios.
+
+Notes:
+
+Restaurant: Bacco Osteria e Espresso, 2-12 Angel Place, Sydney, NSW. Established 2017`
+  },
+  {
+    id: 385,
+    title: "Tagliolini with Zucchini and Mint Puree",
+    author: "Broadsheet",
+    book: "The Broadsheet Italian Cookbook",
+    serves: "4",
+    time: "35 mins",
+    category: "Pasta",
+    ingredients: [
+      "6 large green zucchini",
+      "150 g shallots, diced",
+      "10 g of fresh mint, extra for garnish",
+      "400 g tagliolini",
+      "250 g cherry tomatoes, halved",
+      "1 long red chilli, thinly sliced",
+      "2 garlic cloves, finely sliced",
+      "150 ml of extra-virgin olive oil",
+      "100 ml white wine",
+      "200 g Parmigiano Reggiano"
+    ],
+    method: `1. Cut the zucchini into rough cubes and steam for 6–7 minutes until soft.
+
+2. Saute the shallots in olive oil and a pinch of salt until soft.
+
+3. Transfer the zucchini and shallots to a Thermomix or blender. Add the mint and blitz until smooth. Strain the puree into a bowl through a chinois (fine sieve) and cool over a tray of ice to retain the puree's colour.
+
+4. Boil a large pot of salted water. Cook the tagliolini until al dente.
+
+5. Meanwhile, in a separate pan, saute the cherry tomatoes, chilli, garlic and oil until everything has softened. Deglaze the pan with white wine and reduce slightly. Remove ⅓ of the tomatoes and reserve for later. Add the puree to the pan and mix to combine.
+
+6. Drain the pasta and add to the pan with the tomatoes and puree. Gently mix all ingredients together and spoon into serving bowls. Top with reserved tomatoes, grated parmesan and a drizzle of oil. Serve immediately.
+
+Notes:
+
+Restaurant: Pino's Vino e Cucina, 199 Lawrence Street, Alexandria, NSW. Established 2016`
+  },
+  {
+    id: 386,
+    title: "Pea and Farro Salad",
+    author: "Broadsheet",
+    book: "The Broadsheet Italian Cookbook",
+    serves: "4–6",
+    time: "40 mins",
+    category: "Salads",
+    ingredients: [
+      "Salad:",
+      "1 cup farro",
+      "1½ cups peas, cooked",
+      "5 leaves basil, chopped",
+      "5 leaves mint, chopped",
+      "1 shallot, finely diced",
+      "½ Lebanese cucumber, diced",
+      "½ stick celery, diced",
+      "Salt and pepper to taste",
+      "25 ml vinaigrette (see ingredients below)",
+      "Vinaigrette:",
+      "25 ml lemon juice",
+      "35 ml sherry vinegar",
+      "1 tbsp Dijon mustard",
+      "¼ tsp salt",
+      "200 ml extra-virgin olive oil",
+      "To serve:",
+      "Salted ricotta to serve"
+    ],
+    method: `1. Cook the farro in plenty of lightly salted water for 20–30 minutes or as per the instructions. Drain and allow to cool to room temperature.
+
+2. To make the vinaigrette, combine the vinegar, mustard, salt and lemon juice in a bowl. Slowly whisk in the oil. Do not emulsify.
+
+3. Combine the herbs, peas, farro, cucumber, celery, shallot seasoning and 25 ml vinaigrette. Place the dressed salad in bowl, coat with a fine grating of salted ricotta and serve.
+
+4. Store excess vinaigrette in the fridge for up to 1 week.
+
+Notes:
+
+Restaurant: Iceberg's Dining Room, 1 Notts Avenue, Bondi Beach, NSW. Established 2002`
+  },
+  {
+    id: 387,
+    title: "Potato Focaccia with Buffalo Ricotta and Eggplant Caponata",
+    author: "Broadsheet",
+    book: "The Broadsheet Italian Cookbook",
+    serves: "6–8",
+    time: "3 hrs 30 mins",
+    category: "Breads",
+    ingredients: [
+      "Focaccia:",
+      "180 g desiree potatoes, unpeeled and quartered",
+      "400 g type 00 flour",
+      "7 g dry yeast",
+      "3 g sugar",
+      "7 g salt",
+      "Olive oil for greasing",
+      "Buffalo ricotta:",
+      "300 g buffalo ricotta",
+      "50 ml milk",
+      "Salt and pepper to taste",
+      "Eggplant:",
+      "2 medium eggplants, 3 cm dice",
+      "500 ml sunflower oil for frying",
+      "Caponata:",
+      "60 g sugar",
+      "1 tbsp olive oil",
+      "2½ tbsp vegetable oil",
+      "125 ml red-wine vinegar",
+      "60 ml gluten-free soy sauce",
+      "60 ml water",
+      "3 cloves garlic, minced",
+      "2 tbsp store-bought fried shallots",
+      "2 tsp black pepper",
+      "½ tbsp cornflour",
+      "Garnish:",
+      "3 leaves basil, picked and chopped",
+      "1 celery stick, diced",
+      "1 tsp pine nuts, toasted"
+    ],
+    method: `This recipe must be started 3 hours ahead of time.
+
+1. To make the caponata, dissolve the sugar in the two oils in a heavy-based pan. Cook over a medium heat until the sugar turns a light-brown caramel colour.
+
+2. Remove from the heat and add vinegar, soy and water. Be prepared for it to bubble up and create hot steam. Stir over a low heat until the caramel is dissolved. Add the garlic, fried shallots and black pepper and bring back to the boil.
+
+3. Mix the cornflour and water together to make a slurry, then mix into the pot. Remove from the heat as soon as it returns to boil. Set aside and allow to cool.
+
+4. To make the eggplant, heat the sunflower oil in a heavy-based pan on a medium–high flame. Fry the eggplant until nicely browned, using batches to avoid overcrowding. Remove and drain on paper towel. If the eggplant is particularly greasy, drain a second time on clean towel.
+
+5. To make the focaccia, boil the potatoes until soft, then blend with a hand-held blender. Transfer to a measuring jug and add water until it reaches the 550 ml mark. Set aside.
+
+6. Place all the dry ingredients in large bowl and whisk together.
+
+7. When the potato mixture has cooled to 48°C, transfer it to the bowl with the flour and mix thoroughly by hand, ensuring there are no lumps. Wrap the dough in cling film and leave for 1 hour, until it has doubled.
+
+8. Grease a small, heavy baking tray and line with greaseproof paper. Add 3 tbsp of olive oil to the paper and use a brush to distribute.
+
+9. Unwrap the dough. Use a large spoon to knock it back and remove air bubbles to achieve an even bake. Place on the tray and add more oil on top.
+
+10. Use your fingers to spread the dough evenly over the tray, then season the top with salt. Leave for another hour to double again.
+
+11. Bake the focaccia at 200°C for 17 minutes. Remove from oven and place on cooling rack.
+
+12. To make the ricotta, whip with a whisk and add milk to loosen, then season to taste.
+
+13. To serve, place 2 tbsp of caponata, 80 g of fried eggplant and the basil and diced celery in a bowl. Season to taste and mix.
+
+14. Place the dressed eggplant caponata on a plate, followed by the ricotta. Garnish with toasted pine nuts. Slice the focaccia and serve to the side of the caponata.
+
+Notes:
+
+Restaurant: Carlton Wine Room, 172-174 Faraday Street, Carlton, VIC. Established 2011`
+  },
+  {
+    id: 388,
+    title: "Riso al Latte",
+    author: "Broadsheet",
+    book: "The Broadsheet Italian Cookbook",
+    serves: "4",
+    time: "50 mins",
+    category: "Breakfast",
+    ingredients: [
+      "½ cup shredded coconut",
+      "4 fresh figs",
+      "4 dried figs",
+      "½ tbsp honey",
+      "Zest and juice of ½ lime",
+      "200 g vialone nano or carnaroli rice",
+      "1 L Jersey milk",
+      "2 tbsp caster sugar",
+      "1 tsp vanilla paste",
+      "2–3 lime leaves (optional)"
+    ],
+    method: `1. Preheat the oven 180°C. Spread the coconut on a baking tray and cook for 6–8 minutes, mixing every 2 minutes, until the coconut is a nice golden colour.
+
+2. If using lime leaves, reduce oven to 70°C. Boil leaves for 1 minute, then place in the oven on a baking tray for 8–12 hours until completely dry. Blend or grind into a powder.
+
+3. Puree the fresh figs, honey, zest and juice in a blender.
+
+4. Cut the dried figs into 1 cm cubes and soak in a bowl with ½ cup of hot water. Set aside to cool.
+
+5. Place a heavy-based pot over a low heat. Add the rice, milk, vanilla paste and caster sugar. Cook very slowly for 30–35 minutes until the milk becomes creamy and the rice tender. Add more milk as needed.
+
+6. Transfer the rice to 4 bowls and spread the fig puree on top. Finish with the dried figs, roasted coconut and a dusting of lime-leaf powder.
+
+Notes:
+
+Restaurant: Fratelli Paradiso, 12-16 Challis Avenue, Potts Point, NSW. Established 2001`
+  },
+  {
+    id: 389,
+    title: "Hazelnut Semifreddo with Gianduja",
+    author: "Broadsheet",
+    book: "The Broadsheet Italian Cookbook",
+    serves: "8",
+    time: "4 hrs plus freezing",
+    category: "Dessert",
+    ingredients: [
+      "Hazelnut gelato:",
+      "135 g caster sugar",
+      "40 g dextrose",
+      "20 g skim milk powder",
+      "5 g gelato stabiliser",
+      "645 g full-cream milk (Jersey if possible)",
+      "165 g single pouring cream",
+      "100 g hazelnut paste",
+      "Hazelnut parfait (can be substituted with Nutella):",
+      "900 g or 6 scoops hazelnut gelato",
+      "500 ml single pouring cream",
+      "50 g icing sugar",
+      "Gianduja:",
+      "250 ml cream",
+      "150 g 70% chocolate",
+      "75 g hazelnut paste",
+      "75 g caster sugar",
+      "75 g roasted hazelnuts, crushed"
+    ],
+    method: `This recipe requires a gelato-making machine and must be started 4 hours ahead of time.
+
+1. To make the gelato, put the sugar, dextrose, stabiliser and skim milk powder in a bowl and mix to combine. Pour the milk and cream into a heavy-based saucepan over medium heat. Whisk in the sugar mixture gradually and continue to heat, until it reaches 85°C. Add the hazelnut paste and blend with a hand-held blender until smooth and combined. Remove from the heat, pour into a lidded container and leave to cool in the fridge or freezer until the mix reaches 4°C.
+
+2. Turn on your gelato maker and pour the mixture inside. Once it reaches −4°C or the consistency of soft serve (30–45 minutes) detach the canister, or scoop the gelato into a pre-cooled, lidded container. Transfer to the freezer and leave for 1–2 hours before using for the parfait.
+
+3. To make the parfait, line a 25 cm x 11 cm cake tin with plastic wrap and put it in the freezer, along with the bowl of an electric mixer, for 10 minutes.
+
+4. Place the cream and the icing sugar in the mixer bowl and whisk until soft peaks form. Change the attachment to the paddle and turn to low. Gradually add the hazelnut gelato and stop the mixer once mixed properly.
+
+5. Add the parfait to the lined cake tin and spread with a palette knife to form an even layer. Freeze for 2–3 hours, until hard.
+
+6. To make the gianduja sauce, add the cream, sugar and chocolate to a heatproof bowl. Place the bowl on top of a saucepan filled with cold water and set to a medium heat. Whisk to combine while heating. Once the chocolate has melted, add the hazelnut paste and whisk until smooth.
+
+7. To serve, remove the parfait from the freezer. Gently pull at the edges of the plastic wrap to remove the parfait from the mould. Cut into slices. Place a slice on each plate and drizzle with the gianduja sauce and crushed roasted hazelnuts.
+
+Notes:
+
+Restaurant: Pidapipó, 299 Lygon Street, Carlton, VIC. Established 2014`
+  },
+  {
+    id: 390,
+    title: "Raspberry Granita with Fior di Latte Gelato",
+    author: "Broadsheet",
+    book: "The Broadsheet Italian Cookbook",
+    serves: "4–6",
+    time: "3 hrs",
+    category: "Dessert",
+    ingredients: [
+      "Fior di latte gelato:",
+      "135 g caster sugar",
+      "35 g dextrose",
+      "20 g skim milk powder",
+      "5 g gelato stabiliser",
+      "645 g full-cream milk (Jersey if possible)",
+      "165 g single pouring cream",
+      "Raspberry granita:",
+      "750 g fresh raspberries",
+      "600 ml filtered water",
+      "250 g caster sugar"
+    ],
+    method: `This recipe requires a gelato-making machine.
+
+1. To make the gelato, put the sugar, dextrose, stabiliser and skim milk powder in a bowl and mix to combine.
+
+2. Add the milk and cream to a heavy-based saucepan and set to a medium heat. Gradually add the sugar mixture while whisking and heating. Once the mixture reaches 85°C, remove it from the heat, place into a lidded container and leave to cool in the freezer or fridge until it drops to 4°C.
+
+3. Turn on your gelato machine and pour the mixture into the canister. Once the mixture reaches −4°C or has the consistency of soft serve, scoop into a pre-chilled, lidded container. Transfer to the freezer and leave to harden for 1–2 hours.
+
+4. To make the granita, add all the ingredients to a bowl and blitz with a hand-held blender until smooth. Pour the mixture into a stainless steel tray and put into the freezer. Remove the tray every 30 minutes and break up the ice crystals with a fork. Do this until icy and easy to scoop (roughly 2 hours).
+
+5. To serve, scoop the granita into serving glasses and scoop the gelato on top.
+
+Notes:
+
+Restaurant: Pidapipó, 299 Lygon Street, Carlton, VIC. Established 2014`
+  },
+  {
+    id: 391,
+    title: "Tiramisu",
+    author: "Broadsheet",
+    book: "The Broadsheet Italian Cookbook",
+    serves: "12",
+    time: "1 hr plus chilling",
+    category: "Dessert",
+    ingredients: [
+      "Sugar syrup:",
+      "250 g caster sugar",
+      "250 ml water",
+      "Mascarpone mix:",
+      "2 egg yolks",
+      "125 g caster sugar",
+      "1 kg mascarpone",
+      "30 ml Strega liqueur",
+      "30 ml Sambuca liqueur",
+      "350 ml espresso",
+      "48 Pavesini biscuits",
+      "200 g crushed 70% dark chocolate",
+      "2 tbsp dark cocoa powder",
+      "Meringue:",
+      "375 g caster sugar",
+      "80 ml water",
+      "6 egg whites"
+    ],
+    method: `You will need to start this recipe at least 3 hours ahead of time.
+
+1. To make the sugar syrup, combine the sugar and water in a pot and bring to boil. Remove from heat, allow to cool and set aside.
+
+2. For the tiramisu, mix 2 egg yolks with sugar until creamy and pale. Whisk in mascarpone, Strega and Sambuca until the mixture is thick like piping cream – about 2 minutes. Take care not to overwork the mixture, or it may split. Put aside.
+
+3. For the meringue, place the sugar, water and a food thermometer in a pot over medium heat. Once the mix is getting close to 115°C, start whisking the egg whites in a mixer. The whites should be frothy when the sugar has reached temperature. At that point, slowly pour the syrup into the mixer in a thin stream, whisking on a high. Whisk for 5 minutes after the syrup has been poured in.
+
+4. Mix the espresso into the first batch of sugar syrup and warm slightly. Soak the biscuits in the mixture for a few seconds at a time. Line the bottom and sides of a 24 cm spring-form cake tin or a ceramic bowl with the soaked biscuits. Sprinkle half the chopped chocolate over the biscuits.
+
+5. Fold the meringue into the mascarpone mixture and place about half into the prepared tin or bowl, on top of the biscuits. Make another layer of soaked biscuits, sprinkle over the remaining chocolate and cover with the rest of the mascarpone mixture. Smooth the top and dust with dark cocoa powder.
+
+6. Refrigerate for 2–3 hours and serve.
+
+Notes:
+
+Restaurant: Grossi Florentino Grill, 80 Bourke Street, Melbourne, VIC. Established 1999`
+  },
+  {
+    id: 392,
+    title: "Courgette & Leek Ijeh (Arabic Frittata)",
+    author: "Sami Tamimi",
+    book: "Boustany",
+    serves: "4–6",
+    time: "45 mins",
+    category: "Breakfast",
+    ingredients: [
+      "250 g frozen peas, defrosted",
+      "2 courgettes (300 g)",
+      "1 small onion (150 g)",
+      "1 large leek, finely chopped (175 g)",
+      "50 g plain flour",
+      "15 g fresh parsley, finely chopped",
+      "10 g fresh mint leaves, thinly shredded",
+      "1⅓ tsp dried mint",
+      "1 tsp Aleppo chilli flakes (or regular chilli flakes)",
+      "½ tsp ground turmeric",
+      "1 tsp dill or fennel seeds, slightly crushed",
+      "3 large eggs, lightly beaten",
+      "salt and black pepper",
+      "3 tbsp olive oil",
+      "To serve:",
+      "lemon wedges",
+      "sour cream"
+    ],
+    method: `1. Put the peas into a food processor and blitz for a few seconds – you want them to be slightly crushed but not mushy. Place in a mixing bowl and leave aside.
+
+2. Trim the courgettes and peel the onion, then, using the coarse side of a box grater, grate them on to a clean tea towel or muslin. Gather the ends of the tea towel and twist hard over a bowl to squeeze out as much liquid as possible. Add the grated courgette and onion to the peas, along with the leek, flour, herbs, spices, eggs, 1¾ teaspoons of salt and a good grind of black pepper. Mix well to form a uniform batter.
+
+3. Place a large (28 cm) shallow non-stick pan (with a lid) on a medium heat and add the oil. When the oil is hot, add the ijeh mixture, smoothing it down to make an even patty. Partly cover the pan and cook for about 17 minutes on a low heat, shaking the pan a few times to make sure it doesn't stick at the bottom, and running a rubber spatula around the sides, until the edges start to get golden brown. Get a large flat plate and it place over the pan.
+
+4. Carefully invert the pan, plate and all, so that the ijeh ends up on the plate. Slide it back into the pan to cook uncovered for 15 minutes, until it is firm and cooked through. When ready to serve, slide the ijeh on to a serving plate, squeeze over a little lemon juice and serve with lemon wedges and sour cream on the side.`
+  },
+  {
+    id: 393,
+    title: "Smoky Chickpeas with Coriander Tahini",
+    author: "Sami Tamimi",
+    book: "Boustany",
+    serves: "4 as a side",
+    time: "40 mins",
+    category: "Snacks",
+    ingredients: [
+      "2 x 400 g tins of chickpeas, drained and rinsed",
+      "4 tbsp olive oil, plus more for drizzling",
+      "¾ tsp smoked paprika",
+      "¾ tsp Aleppo chilli flakes (or regular dried chilli flakes)",
+      "¾ tsp sweet paprika",
+      "¼ tsp ground cinnamon",
+      "salt",
+      "2 tbsp lemon juice",
+      "1 batch of tahini sauce (page 32)",
+      "30 g fresh coriander, chopped, plus a few more leaves to garnish"
+    ],
+    alts: [["Tahini sauce (page 32)", "Master tahini sauce, from Sami Tamimi's Falastin", "https://cdn.waterstones.com/images/1/4695/falastin_pr%20recipes.pdf"]],
+    method: `1. Preheat the oven to 200°C fan.
+
+2. Put the chickpeas into a medium bowl with the olive oil, spices and ⅓ teaspoon of salt, and mix well. Spread the chickpea mixture on a lined baking dish and roast for 30 minutes, stirring a couple of times. Remove from the oven, sprinkle over the lemon juice, mix and leave to cool.
+
+3. Place the tahini sauce and coriander in a free-standing blender or food processor and mix for a couple of minutes, until they form a smooth paste.
+
+4. When ready to serve, spread the tahini sauce on a serving plate, pile the chickpeas in the middle and garnish with a few coriander leaves and a drizzle of olive oil.`
+  },
+  {
+    id: 394,
+    title: "Garlic-infused Broccoli & Labneh Dip",
+    author: "Sami Tamimi",
+    book: "Boustany",
+    serves: "4",
+    time: "20 mins",
+    category: "Salads",
+    ingredients: [
+      "4 tbsp olive oil",
+      "3 large garlic cloves, peeled and thinly sliced",
+      "250 g broccoli florets",
+      "350 g labneh (page 23) or thick Greek yoghurt",
+      "1 tbsp lemon juice",
+      "1 red chilli, deseeded and finely chopped",
+      "10 g fresh dill, finely chopped",
+      "10 g fresh parsley, finely chopped",
+      "5 g fresh mint leaves, roughly shredded",
+      "½ tsp Aleppo chilli flakes (or regular chilli flakes)",
+      "salt and black pepper",
+      "2 tsp sumac"
+    ],
+    alts: [["Labneh (page 23)", "Labneh, from Sami Tamimi's Falastin (labneh balls)", "https://www.greatbritishchefs.com/recipes/labneh-balls-recipe"]],
+    method: `1. Heat the olive oil in a small frying pan over a medium–low heat. Add the garlic and cook for about 3–4 minutes, being careful not to burn it – you want it to be just golden brown. Carefully remove the garlic from the oil on to a plate lined with kitchen paper and leave both the garlic and oil aside to cool down.
+
+2. Blanch the broccoli florets in boiling salted water for 2 minutes, then remove using a slotted spoon, and refresh under cold water until cool. The broccoli should be bright green, with a good bite.
+
+3. Drain the broccoli well, roughly chop, and place in a large mixing bowl. Add the labneh or yoghurt, lemon juice, chopped red chilli, most of the herbs (reserving some to garnish), the chilli flakes, ½ teaspoon of salt and a good grind of black pepper.
+
+4. When ready to serve, spoon the broccoli mixture on to a plate, drizzle over the garlic oil and top with the reserved herbs and fried garlic. Finally sprinkle with the sumac and serve.`
+  },
+  {
+    id: 395,
+    title: "Crushed Broad Beans with Goat's Cheese & Preserved Lemon Salsa",
+    author: "Sami Tamimi",
+    book: "Boustany",
+    serves: "4–6 as a side",
+    time: "20 mins",
+    category: "Salads",
+    ingredients: [
+      "350 g frozen broad beans, defrosted",
+      "150 g frozen peas, defrosted",
+      "2 garlic cloves, crushed",
+      "2 tbsp lemon juice",
+      "3 tbsp olive oil",
+      "10 g fresh mint leaves, thinly shredded, plus a few to garnish",
+      "1 green chilli, deseeded and finely chopped",
+      "10 g fresh dill, finely chopped",
+      "10 g fresh parsley, finely chopped",
+      "salt and black pepper",
+      "120 g soft goat's cheese, crumbled",
+      "For the salsa:",
+      "1 green chilli, deseeded and finely chopped",
+      "1 preserved lemon, flesh removed and finely chopped (about 15 g)",
+      "2 tbsp sumac",
+      "2 tbsp olive oil"
+    ],
+    method: `1. Bring a medium saucepan of salted water to the boil, add the broad beans and peas and cook for 1 minute. Drain, rinse under cold water and set aside to drain again.
+
+2. Put the beans and peas into the bowl of a food processor and pulse for about 10–15 seconds, scraping down the sides of the bowl midway. You want a fairly rough texture here. Put the garlic, lemon juice and olive oil into a medium bowl, then add the mint, chilli, dill, parsley, ½ teaspoon of salt and a good grind of black pepper. Add the crushed beans and mix well.
+
+3. To make the salsa, in a small bowl mix together the green chilli, preserved lemon, sumac and olive oil.
+
+4. Spoon the broad bean mixture on to a serving plate and spread it out a little. Top with the salsa and the crumbled goat's cheese. Finish with mint leaves and a good drizzle of olive oil.`
+  },
+  {
+    id: 396,
+    title: "Two-lentil Mejadra",
+    author: "Sami Tamimi",
+    book: "Boustany",
+    serves: "6",
+    time: "1 hr 30 mins",
+    category: "Vegetarian",
+    ingredients: [
+      "200 g Egyptian or short-grain rice",
+      "150 g green lentils, rinsed",
+      "100 g red lentils, rinsed",
+      "2 tsp cumin seeds",
+      "1½ tbsp coriander seeds",
+      "2 tbsp olive oil",
+      "2 tsp tomato paste",
+      "½ tsp ground turmeric",
+      "1½ tsp ground allspice",
+      "1½ tsp ground cinnamon",
+      "375 ml cold water",
+      "For the salsa:",
+      "2–3 large onions (530 g)",
+      "2 tbsp olive oil",
+      "salt and black pepper",
+      "7 g fresh parsley, finely chopped",
+      "5 g fresh mint, finely shredded",
+      "4 spring onions, finely sliced (50 g)",
+      "2 tsp sumac",
+      "2 tsp lemon juice",
+      "To serve:",
+      "3 g fresh parsley leaves",
+      "1 tsp sumac",
+      "Greek yoghurt"
+    ],
+    method: `1. Preheat the oven to 170°C fan. Line a large oven tray with baking parchment.
+
+2. To make the salsa, peel the onions and cut them into wedges (2 cm at the thickest point). Place them in a large bowl and toss them with 1 tablespoon of olive oil, ⅓ teaspoon of salt and a grind of black pepper until coated. Place in a single layer on the prepared oven tray and roast for 45 minutes, until soft, golden and starting to caramelise. Take out of the oven and set aside.
+
+3. Meanwhile, rinse the rice well and place in a small bowl, add enough cold water to cover and set aside to soak for 10 minutes. Put the lentils into a small lidded saucepan, cover with plenty of water, bring to the boil and cook for 10 minutes, or until the green lentils have softened but still have a little bite (the red lentils will cook quicker and collapse at this point). Drain in a colander.
+
+4. Place a 24 cm sauté pan over a medium heat and toast the cumin and coriander seeds for a minute or two, until fragrant. Add 2 tablespoons of oil, the tomato paste and the spices – stir for a minute or two to combine, then add the drained rice, the lentils, the water, 1½ teaspoons of salt and a good grind of black pepper. Stir well to combine, then bring to the boil. Cover, turn the heat down to very low, and simmer for 15 minutes.
+
+5. Remove from the heat, lift off the lid and cover the pan with a clean tea towel. Seal tightly with the lid and set aside for 15 minutes.
+
+6. Put the cooked onion wedges into a medium bowl, add the remaining 1 tablespoon of olive oil and the rest of the salsa ingredients and mix well.
+
+7. When ready to serve, remove the lid and tea towel from the mejadra and place a large flat plate over the open pan. Carefully but quickly invert the pan, holding both sides firmly. Leave the pot on the plate for 2 minutes, then slowly lift it off. Top with the salsa, scatter over the parsley leaves and sprinkle with the sumac. Serve with yoghurt on the side.`
+  },
+  {
+    id: 397,
+    title: "Broad Beans with Lemon & Coriander",
+    author: "Sami Tamimi",
+    book: "Boustany",
+    serves: "4 as a main or 6 as a side",
+    time: "40 mins",
+    category: "Vegetarian",
+    ingredients: [
+      "2 large lemons",
+      "80 ml olive oil",
+      "1 large onion, finely chopped (150 g)",
+      "salt and black pepper",
+      "600 g fresh broad beans, trimmed and cut into 3 cm pieces",
+      "6 garlic cloves, crushed",
+      "500 ml vegetable stock",
+      "30 g fresh coriander, roughly chopped"
+    ],
+    method: `1. Zest one of the lemons (to get about 1 tablespoon of zest), then peel both lemons, making sure to remove any white pith). Cut the flesh into ½ cm chunks, discarding any seeds as you go – put both zest and flesh into a small bowl and set aside.
+
+2. Heat 3 tablespoons of the olive oil in a large pan (one for which you have a lid), then add the onion and ½ teaspoon of salt and cook over a medium heat, stirring occasionally, for 5 minutes, until the onion is soft. Mix in the beans and cook for a further 5 minutes, then add the garlic, stock, 1⅓ teaspoons of salt and a good grind of black pepper. Bring everything to the boil, then cover and cook on a low heat for 20 minutes. Remove the pan from the heat and add the coriander, chopped lemon and lemon zest, and the remaining olive oil.
+
+3. Serve warm or at room temperature, with rice, bulgur wheat or bread.`
+  },
+  {
+    id: 398,
+    title: "Tomato Kubbeh Neyeh",
+    author: "Sami Tamimi",
+    book: "Boustany",
+    serves: "4",
+    time: "20 mins plus chilling",
+    category: "Vegetarian",
+    ingredients: [
+      "185 g fine bulgur wheat",
+      "½ a small onion, finely chopped (60 g)",
+      "1 tbsp red pepper paste (page 29)",
+      "15 g fresh mint leaves",
+      "½ tsp dried oregano",
+      "2½ tsp baharat (page 39)",
+      "1 tsp Aleppo chilli flakes (or regular chilli flakes)",
+      "6 large very ripe tomatoes, 4 cut into quarters and the other 2 finely diced",
+      "1 tbsp tomato paste",
+      "salt",
+      "olive oil",
+      "To serve:",
+      "crisp lettuce/cabbage leaves",
+      "fresh mint leaves",
+      "thinly sliced radishes",
+      "chopped onions"
+    ],
+    alts: [["Baharat (page 39)", "Baharat, in Rumi extract (Readings)", "https://www.readings.com.au/news/a-recipe-from-rumi"]],
+    method: `1. Put the bulgur, onion, red pepper paste, mint, herbs and spices into the bowl of a food processor and blitz for 2–3 minutes, until all the ingredients are well incorporated into a fine paste. Add the quartered tomatoes, tomato paste and 1½ teaspoons of salt, and blitz until the tomatoes are very finely chopped, making sure not to over-process otherwise the mixture will become too runny. Add the diced tomatoes and mix well.
+
+2. Transfer the kubbeh to a flat dish, cover and chill for at least 30 minutes. The bulgur at this stage will absorb the tomato juices and become soft.
+
+3. Spread the kubbeh on a flat serving plate and drizzle generously with olive oil.
+
+4. Serve with crisp lettuce or cabbage leaves, mint, radishes, onions and good olives in bowls for everyone to help themselves.
+
+5. The way to eat this is like a taco, wrapping the kubbeh in the leaves, then topping it with the onion, mint and radishes.`
+  },
+  {
+    id: 399,
+    title: "Sweet Potato Kubbeh with Chilli Salsa",
+    author: "Sami Tamimi",
+    book: "Boustany",
+    serves: "Makes 24 pieces",
+    time: "2 hrs",
+    category: "Vegetarian",
+    ingredients: [
+      "For the shell:",
+      "3–4 sweet potatoes (700 g)",
+      "250 g coarse bulgur wheat",
+      "400 ml boiling water",
+      "1 onion, finely chopped (150 g)",
+      "1½ tsp Aleppo chilli flakes (or regular chilli flakes)",
+      "1 tbsp ground cumin",
+      "2 tsp ground coriander",
+      "2 garlic cloves, crushed",
+      "½ tsp dried oregano",
+      "20 g fresh parsley, finely chopped",
+      "10 g fresh dill, finely chopped",
+      "3 tbsp olive oil",
+      "2 tbsp cornflour",
+      "salt",
+      "about 500 ml sunflower oil, to fry",
+      "For the filling:",
+      "2½ tbsp olive oil",
+      "3 onions, halved and finely sliced (450 g)",
+      "40 g sumac",
+      "3 tbsp lemon juice",
+      "For the chilli salsa:",
+      "40 g fresh parsley, including stalks, roughly chopped",
+      "40 g fresh coriander, including stalks, roughly chopped",
+      "1 small green chilli, half the seeds removed, roughly chopped",
+      "110 ml olive oil",
+      "2 tbsp lemon juice",
+      "½ tsp caster sugar",
+      "4 tbsp water"
+    ],
+    method: `1. First make the kubbeh shell. Preheat the oven to 200°C fan. Wrap the sweet potatoes individually in foil, and place on a baking tray. Bake for about 50–60 minutes, until completely soft. Allow to cool, scoop out the insides, then mash the flesh and transfer to a large bowl.
+
+2. While the potatoes are cooking, place the bulgur wheat in a medium bowl and cover with the boiling water. Soak for 15 minutes. Drain well, then tip into a clean tea towel, draw the sides up and squeeze out as much water as possible.
+
+3. Add the soaked bulgur, onion, spices, garlic, herbs, oil, cornflour and 1¾ teaspoons of salt to the bowl of sweet potato flesh and, using your hands, mix well. Set aside.
+
+4. To make the filling, heat the olive oil in a large frying pan, then add the onions and cook for 15–18 minutes, stirring often, until they are soft and starting to caramelise. Remove the pan from the heat and add the sumac, lemon juice, ¾ teaspoon of salt and a good grind of black pepper. Mix well and set aside to cool completely.
+
+5. To form the kubbeh, divide the shell mixture into 24 equal-sized balls, weighing about 60 g each. Have a small bowl of water at hand in case the mixture is a bit sticky.
+
+6. Working one at a time, take a ball in the palm of one hand, and using the index finger of the opposite hand, form a deep well in the centre. Place about 1 tablespoon of the filling in the well, pushing down gently. Pinch the open sides of the shell together, smoothing down as you go, so that the filling is covered with the shell.
+
+7. Using both hands, shape the kubbeh into a slightly flattened pattie, about 8 cm wide, making sure no cracks appear. Transfer to a tray lined with baking parchment. Repeat until all the shell and filling mixtures are used up. Set aside until you are ready to fry.
+
+8. Place all the ingredients for the chilli salsa in a blender with 1 teaspoon of salt and blitz until you have a smooth paste. Transfer the salsa to a bowl and set aside, or cover and chill if cooking the kubbeh later.
+
+9. When ready to fry, put the sunflower oil into a 28 cm, high-sided frying pan and place on a medium–low heat. When the oil is hot (180°C, if you have a thermometer), add the kubbeh in batches of 4 or 5, and fry for 2–2½ minutes each side, until golden brown and crisp. Keep an eye on them – they can colour quickly due to the high sugar content of the sweet potato. Remove using a slotted spoon and put them on to a plate lined with kitchen paper. Keep warm in a preheated oven (150°C) on a lined oven tray while you continue with the remaining kubbeh.
+
+10. Transfer the kubbeh to a serving platter and serve warm, with the chilli salsa to dip them into.
+
+11. Kubbeh can be prepared a day in advance and kept in the fridge ready for frying. They also freeze well, and can be fried straight from the freezer. To freeze, lay them out on a tray first. Once frozen, transfer them into a sealable bag for storage. They keep in the freezer for up to 2 months.`
+  },
+  {
+    id: 400,
+    title: "Pan-baked Tahini, Halva & Coffee Brownie",
+    author: "Sami Tamimi",
+    book: "Boustany",
+    serves: "6",
+    time: "30 mins",
+    category: "Dessert",
+    ingredients: [
+      "150 g tahini paste",
+      "120 ml lukewarm water",
+      "110 g caster sugar",
+      "2 large eggs",
+      "20 g unsweetened cocoa powder",
+      "1 tbsp instant espresso coffee",
+      "30 g plain flour",
+      "½ tsp ground cardamom",
+      "⅛ tsp ground cloves",
+      "½ tsp baking powder",
+      "salt",
+      "40 g dark chocolate chips or chocolate roughly chopped into ½ cm pieces (70% cocoa solids)",
+      "For the toppings:",
+      "1½ tbsp sesame seeds",
+      "40 g dark chocolate chips or chocolate roughly chopped into ½ cm pieces (70% cocoa solids)",
+      "70 g plain or vanilla halva, broken into chunks",
+      "vanilla ice cream"
+    ],
+    method: `1. Preheat the oven to 175°C fan. Grease a 22 cm ovenproof tin or dish with sunflower oil and set aside.
+
+2. Put the tahini and water into the bowl of a free-standing mixer, with the paddle attachment in place, and mix on medium–high speed for 2 minutes, until pale and smooth. Reduce to low speed, add the sugar, then the eggs, one at a time, and mix for a further 2 minutes.
+
+3. Sift all the dry ingredients, using a fine sieve, and add them to the tahini mixture, along with ⅓ teaspoon of salt and the chocolate. Mix for a minute more. Pour the batter into the prepared tin.
+
+4. Sprinkle the top with the sesame seeds and chocolate and dot with the halva. Bake for 10–12 minutes, until the edges are set and the centre is not runny (it needs to be slightly wet). Set aside for 10 minutes before serving.
+
+5. Serve with vanilla ice cream.
+
+6. The brownie can be stored in the fridge for up to a week.`
+  },
+  {
+    id: 401,
+    title: "Spiced Apple, Walnut & Lemon Cake",
+    author: "Sami Tamimi",
+    book: "Boustany",
+    serves: "10–12",
+    time: "1 hr 45 mins",
+    category: "Cakes",
+    ingredients: [
+      "300 ml sunflower oil, plus more for greasing",
+      "320 g caster sugar",
+      "1 tsp vanilla bean paste",
+      "3 large eggs",
+      "4 Granny Smith apples, peeled, cored and cut into 2 cm cubes (460 g)",
+      "3 tbsp lemon juice",
+      "450 g plain flour, plus more for dusting",
+      "1½ tsp ground cinnamon",
+      "¾ tsp ground allspice",
+      "⅛ tsp ground cloves",
+      "1 tsp bicarbonate of soda",
+      "salt",
+      "150 g walnuts, finely chopped",
+      "For the glaze:",
+      "160 g icing sugar",
+      "1 tbsp lemon juice"
+    ],
+    method: `1. Preheat the oven to 150°C fan.
+
+2. Grease and flour a 24 cm bundt (fluted cake tin) and dust it well with about 2 tablespoons of flour, making sure the flour is well distributed. Tip the tin over your kitchen sink to get rid of any excess flour and set aside.
+
+3. Put the oil, sugar and vanilla into the bowl of a free-standing mixer, with a paddle attachment in place, and mix on high speed for 3 minutes, until the mixture is pale and smooth. While the mixer is running, add the eggs, one a time.
+
+4. Put the apples and 1 tablespoon of the lemon juice into a large mixing bowl, mix well and set aside.
+
+5. Sift all the dry ingredients, using a fine sieve, and add them to the egg mixture, along with 1 teaspoon of salt, the apples and walnuts. Mix for a minute or so on low speed, until well combined – you don't want to over-work it – then tip the batter into the prepared tin. Even it out with a spatula and bake for about 70–80 minutes, or until a skewer inserted in the centre comes out clean.
+
+6. Allow the cake to cool down completely before removing it from the tin. When the cake has cooled, put the icing sugar and lemon juice into a medium bowl and whisk well, until the mixture is very smooth. If the mixture is too thick, add a few more drops of lemon juice or cold water.
+
+7. Place the cake on a serving plate and drizzle the glaze all over it. Set aside for a few minutes, to allow the glaze to set slightly.
+
+8. This cake freezes well, and I freeze leftovers by wrapping them in baking parchment and popping them into a sealable bag.`
+  },
+  {
+    id: 402,
+    title: "Lemon & Pistachio Cookies",
+    author: "Sami Tamimi",
+    book: "Boustany",
+    serves: "?",
+    time: "50 mins plus chilling",
+    category: "Baking",
+    ingredients: [
+      "125 g pistachios, finely ground",
+      "125 g ground almonds",
+      "100 g caster sugar",
+      "½ tsp mastic, ground",
+      "⅓ tsp baking powder",
+      "salt",
+      "2 tsp finely chopped preserved lemon",
+      "1 tsp lemon zest",
+      "1 tsp vanilla bean paste",
+      "1 tbsp runny honey",
+      "1 egg, lightly whisked",
+      "15 g unsalted butter, at room temperature",
+      "2–3 tbsp icing sugar, sifted"
+    ],
+    method: `1. Put the ground pistachios, ground almonds, sugar, mastic, baking powder and ⅛ teaspoon of salt into a large mixing bowl and mix well, just enough to combine everything together. Add the preserved lemon, lemon zest, vanilla, honey, egg and butter and give everything a good mix, using a wooden spoon or spatula. The mixture should be slightly sticky.
+
+2. Place the icing sugar on a large plate and start rolling the batter into walnut-size balls, about 30 g each. Gently roll the balls in the icing sugar, making sure that they are well coated on all sides. Arrange on a large oven tray lined with baking parchment, evenly spaced out. Cover the tray and leave in the fridge for 30 minutes.
+
+3. Preheat the oven to 175°C fan and bake the cookies for 10–12 minutes, or until they start to get a bit of colour. Leave them to cool completely before serving.
+
+4. Once the cookies have been rolled, they can be kept in the freezer in an airtight container, for a few weeks. When they are already baked, they will keep in an airtight container for 5 days.`
+  },
+  {
+    id: 404,
+    title: "Prawn, Ginger, Edamame & Seeded Quinoa",
+    author: "DK",
+    book: "You Can Cook Everything",
+    serves: "2",
+    time: "30 mins",
+    category: "Salads",
+    ingredients: [
+      "100 g (3½ oz) quinoa, rinsed well",
+      "large pinch of salt",
+      "60 g (2 oz) mixed seeds",
+      "large pinch of dried chilli flakes",
+      "100 g (3½ oz) frozen podded edamame beans",
+      "150 g (5½ oz) cooked king prawns",
+      "½ cucumber, cut into cubes",
+      "100 g (3½ oz) radishes, chopped",
+      "1 large handful of coriander, leaves and stalks, roughly chopped",
+      "For the dressing:",
+      "1 tbsp toasted sesame oil",
+      "3 tbsp dark soy sauce or tamari",
+      "juice and finely grated zest of 1 lime",
+      "2 tsp runny honey",
+      "thumb-sized piece of fresh root ginger, peeled and finely grated"
+    ],
+    method: `1. Cook the quinoa in a medium saucepan of salted boiling water, stirring occasionally, for 15–20 minutes, until the grains have doubled in size and are tender with a slight bite.
+
+2. Meanwhile, put the seeds in a small frying pan over a medium-low heat and toast for 4–5 minutes, stirring regularly, until golden and the larger ones have started to pop. Remove from the heat, tip into a bowl, then mix in the chilli flakes and leave to cool.
+
+3. To make the dressing, mix all the ingredients with a balloon whisk in a large serving bowl until combined. Set aside.
+
+4. Put the frozen edamame into a small heatproof bowl, pour over some just-boiled water from a kettle and leave for 2–3 minutes to defrost, then drain through a metal sieve, shake off any excess water and tip into the bowl containing the dressing.
+
+5. Once the quinoa is cooked, drain through the metal sieve, then rinse under cold running water to cool. Leave the sieve over the sink for a few minutes to drain off any excess water.
+
+6. Tip the cooked cooled quinoa into the serving bowl. Add the prawns, cucumber, radishes, coriander and toasted seeds. Give everything a good mix, then divide the salad between two plates to serve.`
+  },
+  {
+    id: 405,
+    title: "Classic Cassoulet",
+    author: "DK",
+    book: "You Can Cook Everything",
+    serves: "4",
+    time: "5 hrs plus soaking",
+    category: "Poultry",
+    ingredients: [
+      "300 g (14 oz) dried haricot beans (or you could use flageolet or cannellini)",
+      "4 bay leaves",
+      "3 tbsp duck fat",
+      "150 g (5½ oz) salt pork or thickly cut pancetta, cut into 3 cm (1¼ in) dice",
+      "4 duck legs or confit duck legs",
+      "400 g (14 oz) Toulouse or garlicky sausages, each cut into 3–4 pieces",
+      "1 onion, peeled and finely chopped",
+      "2 carrots, peeled and finely chopped",
+      "2 celery sticks, finely chopped",
+      "1 bulb garlic, halved horizontally",
+      "1 handful of thyme sprigs",
+      "pinch of salt, plus extra to season",
+      "1.2 litres (2½ pints) Chicken Stock (see p.414) or shop-bought",
+      "100 g (3½ oz) fresh day-old breadcrumbs",
+      "1 handful of flat-leaf parsley, roughly chopped",
+      "freshly ground black pepper",
+      "baguette or crusty bread, to serve"
+    ],
+    method: `1. Soak the beans for 6–8 hours or overnight. The next day, drain the beans well, then tip them into a large saucepan and add the bay leaves. Pour in enough cold water to cover generously and bring to the boil over a medium-high heat, skimming any white foam from the surface. Turn the heat to medium-low, part-cover with the lid, and simmer for 1 hour, until the beans are tender, then drain well.
+
+2. Heat 1 tablespoon of the duck fat in a large casserole over a medium-high heat. Add the salt pork or pancetta and fry for 3–4 minutes, turning occasionally, until the fat renders into the pan and the meat is crisp. Using a slotted spoon, scoop it into a bowl.
+
+3. Add the remaining duck fat to the casserole. If using fresh duck legs, season them well with salt and pepper (if you're using confit duck there's no need for seasoning as they are salt-cured). Fry the duck legs or confit duck for 3–4 minutes on each side until deep golden and the skin is crisp. Scoop into the bowl with the slotted spoon.
+
+4. Add the sausage pieces to the casserole and cook for 4–5 minutes, until browned all over, then place in the bowl. Add the onion, carrots, celery, garlic and thyme with a pinch of salt, reduce the heat to medium and cook for 8–10 minutes, until the vegetables soften.
+
+5. Preheat the oven to 160°C (140°C fan/325°F/Gas 3). Add the cooked beans, stock, pork, fresh duck legs (but not the confit, if using) and sausages. Turn the heat up, bring to the boil, then cover with a lid and transfer to the oven for 1½ hours. If the pan is very full, put a roasting tray in the oven below the casserole to catch any drips.
+
+6. Remove the casserole from the oven and stir. Bring the duck legs to the surface, so the skin can crisp a little. If using confit duck legs, add these now placing them on top. Return to the oven, and cook, uncovered, for 1 hour, until cooked through.
+
+7. Scatter over the breadcrumbs, then return the casserole to the oven for a final 30 minutes, until golden and bubbling. Scatter with parsley and serve with slices of baguette or crusty bread.
+
+Notes:
+
+Cassoulet is a great one to make in advance. It will keep in the fridge for up to 3 days or freeze in individual portions for up to 3 months. To serve, defrost thoroughly before reheating in a pan over a medium heat. Bring to the boil, then simmer for at least 10 minutes to heat through.
+
+You can use 3 x 400 g (14 oz) cans of drained haricot beans instead of the dried ones, adding them in step 5.`
+  },
+  {
+    id: 406,
+    title: "Making Gnocchi",
+    author: "DK",
+    book: "You Can Cook Everything",
+    serves: "2 or 4 as a starter",
+    time: "1 hr 50 mins",
+    category: "Pasta",
+    ingredients: [
+      "500 g (1 lb 2 oz) white potatoes, such as Maris Piper, left whole",
+      "1 egg yolk",
+      "75 g (2½ oz) 00 flour",
+      "salt and freshly ground black pepper"
+    ],
+    method: `1. Preheat the oven to 190°C (170°C fan/375°F/Gas 5). Put the whole potatoes onto a baking tray and bake for 1 hour, until cooked all the way through when prodded with the point of a knife. You're looking to cook the potatoes thoroughly without browning them too much. Leave to steam and cool on the tray for 15 minutes. Slice the potatoes in half, then use a spoon to scoop out the flesh, discarding the skins (see above).
+
+2. Press the potato flesh through a potato ricer into a mound on a clean work surface. Alternatively, press the cooked potato flesh through a metal sieve.
+
+3. Make a well in the centre of the mashed potato and add the egg yolk, flour and a good pinch of salt and black pepper. Using a fork, start to gently fold the egg yolk mixture into the potato.
+
+4. Once the potato mixture starts to come together, use your hands to fold and knead it into a smooth and uniform dough. If it is a little sticky, knead in another sprinkling of flour. Cover and leave to rest at room temperature for 15 minutes.
+
+5. Cut the dough into 4 pieces. Lightly flour the work surface and use your hands to gently roll one of the pieces into a 30 cm (12 in) long cylinder or log, about 2 cm (¾ in) in diameter. Cut the cylinder into 15 pieces, each about 2 cm (¾ in) long. Repeat with the remaining gnocchi dough.
+
+6. Lightly flour a fork and gently roll the gnocchi over the top of the tines, making indented lines. Alternatively, using a pasta or gnocchi board, gently roll each piece with your thumb down the board, making similar indentations.
+
+7. Pour a kettle (or two) of just-boiled water into a large saucepan, season well with salt and bring to the boil over a medium-high heat. Add the gnocchi and cook (in batches) for about 2 minutes – they are cooked when they float to the surface, then drain well.
+
+Notes:
+
+To freeze the gnocchi, dust a large baking sheet with flour and arrange the uncooked gnocchi in a single layer. Once frozen, transfer the gnocchi to a sealable freezer bag and store for up to 3 months. Cook the gnocchi straight from frozen.`
+  },
+  {
+    id: 408,
+    title: "Turmeric Cod & Chickpea Traybake",
+    author: "DK",
+    book: "You Can Cook Everything",
+    serves: "2",
+    time: "35 mins",
+    category: "Seafood",
+    ingredients: [
+      "2 tbsp vegetable oil",
+      "2 garlic cloves, peeled and finely grated",
+      "thumb-sized piece of fresh root ginger, peeled and finely grated",
+      "2 tsp ground turmeric",
+      "400 g (14 oz) can chickpeas, drained and rinsed",
+      "200 g (7 oz) cherry tomatoes, halved",
+      "2 skinless, boneless cod fillets, about 150 g (5½ oz) each",
+      "2 handfuls of baby spinach leaves",
+      "200 g (7 oz) sugar snap peas",
+      "1 lime, juice of ½, ½ cut into quarters",
+      "4 tbsp plain or coconut yogurt",
+      "1 small handful of coriander, leaves picked",
+      "salt and freshly ground black pepper"
+    ],
+    method: `1. Preheat the oven to 200°C (180°C fan/400°F/Gas 6).
+
+2. Pour the oil into a small bowl, add the garlic, ginger and turmeric, then stir to combine.
+
+3. Tip the chickpeas and cherry tomatoes into a roasting tray, about 35 x 25 cm (14 x 10 in), and pour over one-third of the spice oil and mix well. Season both sides of the cod with salt and pepper, then nestle the fillets into the middle of the tray so that everything is roughly in a single layer.
+
+4. Spoon the remaining spice oil over the cod and bake in the centre of the oven for 8 minutes. Carefully remove the tray from the oven and scatter the spinach leaves and sugar snap peas over the chickpeas and tomatoes, but not the cod.
+
+5. Return the tray to the oven for 7–8 minutes, until the spinach wilts and the cod is cooked to your liking. It should have turned opaque white and readily flake into large chunks when prodded with a fork.
+
+6. Lift the cod onto two serving plates, then stir the wilted spinach and sugar snaps into the chickpeas and spoon onto the plates.
+
+7. Squeeze the lime juice over everything and season with salt and pepper to taste. Drizzle over the yogurt and scatter with the coriander leaves. Serve with the remaining lime wedges for squeezing over.`
+  },
+  {
+    id: 409,
+    title: "Japanese Soufflé Pancakes",
+    author: "DK",
+    book: "You Can Cook Everything",
+    serves: "2",
+    time: "30 mins",
+    category: "Breakfast",
+    ingredients: [
+      "4 medium eggs, at room temperature, separated",
+      "½ tsp vanilla extract",
+      "3 tbsp whole milk",
+      "60 g (2 oz) self-raising flour",
+      "½ tsp baking powder",
+      "pinch of salt",
+      "50 g (1¾ oz) caster sugar",
+      "vegetable/sunflower oil spray, for cooking",
+      "To serve (choose from a choice of toppings):",
+      "squirty cream and fresh sliced berries",
+      "butter and maple syrup",
+      "whipped cream with matcha and grated white chocolate"
+    ],
+    method: `1. Tip the egg yolks into a large bowl. Add the vanilla extract and milk and whisk until combined and frothy. Using a metal sieve, sift in the flour, baking powder and salt and whisk again to combine, set aside.
+
+2. In a separate mixing bowl, add the caster sugar to the egg whites. Using an electric hand whisk, beat until the mixture turns opaquely white, glossy and holds firm peaks.
+
+3. Using a metal spoon, add one-third of the whisked egg whites to the yolk batter. Making a figure-of-eight motion with the spoon, confidently fold the egg whites into the yolks until there are no visible pockets of egg white left. Repeat with the remaining egg whites until you have a light, fluffy pancake batter.
+
+4. Put a large non-stick frying pan (with a lid) over a lowish heat. You want it high enough that when the pancakes go in they ever so slightly sizzle, but low enough for them to steam and not burn. Spray the base of the pan with a generous amount of cooking oil. Using a large dessert spoon, add 3 scoops of batter, about 7.5 cm (3 in) in diameter, to the pan, making sure to leave space between each one. Add another scoop of batter on top of each pancake so they are now double in height. Add 1 tablespoon of water to the pan. Put the lid on and steam-fry the pancakes for 2 minutes.
+
+5. After this time, place a final spoonful of batter on top of each pancake – you want them to be high, rather than wide. Add another tablespoon of water to the pan, return the lid and cook for a further 2–3 minutes. By this point, you should have used up half of your pancake batter.
+
+6. Using a spatula, carefully flip the pancakes. They should come away from the pan easily and be evenly golden brown on the cooked side (if they won't flip, cook them for a minute more). Once flipped, add a final tablespoon of water to the pan, cover and cook for a further 2–3 minutes, until the second side is nicely browned. Remove from the pan and keep warm in a low oven.
+
+7. Repeat steps 4–6 with the remaining batter mix to make 3 more pancakes. Transfer the cooked pancakes to two plates and serve with the toppings of your choice – see some ideas above.`
+  },
+  {
+    id: 410,
+    title: "Grilled Sardines with Warm Nduja-honey Dressing",
+    author: "DK",
+    book: "You Can Cook Everything",
+    serves: "4",
+    time: "20 mins",
+    category: "Seafood",
+    ingredients: [
+      "8 sardines, gutted",
+      "For the nduja-honey dressing:",
+      "90 g (3¼ oz) nduja",
+      "2 tbsp extra-virgin olive oil",
+      "3 garlic cloves, thinly sliced",
+      "2 tbsp runny honey",
+      "juice and finely grated zest of 1 unwaxed lemon",
+      "salt and freshly ground black pepper",
+      "To serve:",
+      "flatbreads",
+      "plain yogurt",
+      "Pink Pickled Onions (see p.459)"
+    ],
+    method: `1. Preheat the grill to high.
+
+2. While the grill is heating, make the dressing. Fry the nduja in 1 tablespoon of the olive oil in a small saucepan over a medium-high heat for 2–3 minutes, breaking it up with the side of a spoon. Add the garlic and cook for 2 minutes, then remove the pan from the heat. Stir in the honey, lemon zest and juice and season lightly with salt, as the nduja is quite salty, and pepper.
+
+3. Put the sardines onto a baking tray and drizzle with the remaining olive oil and season with salt and pepper. Put the tray under the hot grill on the middle shelf for 3–4 minutes on each side, until the skin of the sardines browns and starts to bubble and blister.
+
+4. Place the sardines on a serving plate. Warm the dressing, if needed, then spoon it over the sardines and serve with flatbreads, yogurt and pickled onions.
+
+Notes:
+
+If you can't get hold of sardines, use 4 small prepared mackerel instead. Make 2 diagonal cuts, about 1 cm (½ in) deep, on each side of the fish. Grill the mackerel for 10–16 minutes, turning once, depending on the size of the fish, until the skin is golden and the flesh is cooked through – it should readily flake into large pieces once cooked.`
+  },
+  {
+    id: 411,
+    title: "Wasabi-marinated Octopus with Okra",
+    author: "Tim Anderson",
+    book: "Your Home Izakaya",
+    serves: "2",
+    time: "1 hr 15 mins plus marinating",
+    category: "Seafood",
+    ingredients: [
+      "2 large or 4 small octopus tentacles, raw or cooked (this is about 300 g (10½ oz) raw or 150–200 g (5–7 oz) cooked)",
+      "4 okra pods",
+      "1 tbsp prepared wasabi",
+      "1 tbsp mirin",
+      "1 tbsp sake",
+      "¼ tsp dashi powder (kombu rather than katsuo, if possible) or MSG",
+      "½ tsp sugar",
+      "2–3 pinches of salt",
+      "½ dried red chilli, finely snipped with scissors, or 1 pinch of red chilli (hot pepper) flakes (optional)",
+      "¼ lemon",
+      "1 small handful of chives, chopped"
+    ],
+    xrefs: [["Karaage 6.0 (page 104)", 413]],
+    method: `If your octopus is raw, cook it. Bring a large pan of water to a high simmer, then lower in the octopus and cook for 45 minutes–1 hour until tender but not soft (it should still be slightly chewy). Drain well, then transfer to a roasting tin and leave to air-dry for 10 minutes or so. Mince two of the okra pods and cut the other two into slices about 5 mm (¼ in) thick. Combine the wasabi, mirin, sake, dashi powder, sugar, salt, minced okra and chilli, if using, stirring well to dissolve the sugar. Place the octopus under a very hot grill (broiler) and cook for a few minutes on each side until lightly charred. Dice the octopus into bite-size chunks and mix with the sauce along with the sliced okra. Enjoy straight away or leave in the fridge to marinate for a few hours, up to two days. Serve at room temperature or cold, garnished with the lemon wedge and chopped chives.
+
+Notes:
+
+Meal for two with: Karaage 6.0 (page 104) and Baked Potatoes with Butter and Salmon Roe (page 86).
+
+Pair with: Green tea, whisky, dry sherry or rough, savoury sake.`
+  },
+  {
+    id: 412,
+    title: "Pepper Steak with Garlic Soy Sauce Butter",
+    author: "Tim Anderson",
+    book: "Your Home Izakaya",
+    serves: "2",
+    time: "20 mins",
+    category: "Beef",
+    ingredients: [
+      "1 tbsp oil",
+      "1 ribeye steak, 300–400 g (10½–14 oz) and ideally at least 2.5 cm (1 in) thick, patted dry with paper towels",
+      "a very generous amount of coarsely ground black pepper",
+      "4 tbsp water",
+      "2 tbsp soy sauce",
+      "1 tbsp sake",
+      "1 tbsp honey",
+      "20 g (¾ oz) butter",
+      "3 garlic cloves, thinly sliced"
+    ],
+    method: `Set a frying pan (skillet) over high heat and add the oil. Season the steak all over with the pepper. When the oil is smoking hot, lay the steak in the pan and cook it on one side until nicely browned, about 2–3 minutes. Turn and brown the other side, again for about 2 minutes. By this point the steak should be rare; keep cooking for a further 2 minutes for medium-rare and another 2 minutes after that for medium, flipping the steak every 20 seconds to form an even crust and cuisson. When the steak is cooked to your liking, remove it from the pan and leave to rest on a chopping board. Remove the pan from the heat and add the water, then set the pan back over the heat and add the soy sauce, sake, honey, butter and garlic. Simmer for 4–5 minutes until the liquid reduces slightly and the garlic infuses into the gravy, then remove from the heat. Slice the steak into bite-size cubes, about 2 cm (¾ in) wide, and toss through the pan sauce.
+
+Notes:
+
+Meal for two with: If you serve this over rice, with an egg yolk on top, it makes a killer shime.
+
+Pair with: Red wine, rich sake, strong, dark beer or oolong tea.
+
+Tip: Use your senses and intuition cooking steak or, better yet, a probe thermometer, to gauge the steak's doneness. And remember: if you're not sure how cooked it is, err on the side of rare. You can always cook it more. If you're using a cut other than ribeye, slice the steak across the grain as you usually would; otherwise, the meat will be too tough and chewy.`
+  },
+  {
+    id: 413,
+    title: "Karaage 6.0",
+    author: "Tim Anderson",
+    book: "Your Home Izakaya",
+    serves: "2–4",
+    time: "30 mins plus marinating",
+    category: "Poultry",
+    ingredients: [
+      "For the marinade:",
+      "10 garlic cloves",
+      "20 g (¾ oz) ginger root, peeled and thinly sliced",
+      "100 ml (3½ fl oz/scant ½ cup) white wine",
+      "3 tbsp mirin",
+      "2 tbsp vinegar",
+      "2 tbsp soy sauce",
+      "1 tbsp sesame oil",
+      "½ tsp salt",
+      "¼ tsp pepper",
+      "For the seasoned flour:",
+      "150 g (5 oz/1¼ cups) cornflour (cornstarch)",
+      "100 g (3½ oz/scant 1 cup) potato starch",
+      "1 tbsp sesame seeds",
+      "1 tsp curry powder",
+      "1 tsp pepper",
+      "1 tsp salt",
+      "The rest:",
+      "400 g (14 oz) (about 4–6) chicken thighs, boneless and skin on",
+      "about 2 litres (70 fl oz/8 cups) oil, for deep-frying",
+      "lemon or ponzu, store-bought or homemade (page 222), to serve (optional)"
+    ],
+    method: `For the marinade, blitz all the ingredients together in a food processor until no big chunks remain; alternatively, you can finely grate the garlic and ginger and just stir everything together. For the seasoned flour, simply stir all ingredients together until well mixed. Cut the chicken thighs into quarters (or thirds, if they're quite small) and toss through the marinade, then leave in the fridge for at least 4 hours and up to 24 hours.
+
+To cook, heat the oil in a deep saucepan to 180°C (350°F). Remove the chicken from the marinade, letting any excess drip off, then dredge in the seasoned flour, ensuring that all the nooks and crannies are well coated. Carefully lower the chicken into the oil in small batches, checking the temperature periodically to ensure it is between 170–180°C (340–350°F) and fry for about 8 minutes. If you have a meat thermometer, use it: the chicken is done when it reaches an internal temperature of at least 65°C (150°F). If you don't have a thermometer, use a knife to cut into the biggest piece of chicken at its thickest point. If it's still raw, keep cooking for another few minutes until it is cooked through. Remove the cooked chicken from the oil and drain on paper towels. Karaage is juicy and flavourful enough to be enjoyed without a dip, but it's also great with ponzu, or just a wedge of lemon.
+
+Notes:
+
+Meal for two with: Rice and salad.
+
+Pair with: Lager, shōchū or iced green tea.`
+  },
+  {
+    id: 414,
+    title: "Keema Curry Rice Gratin",
+    author: "Tim Anderson",
+    book: "Your Home Izakaya",
+    serves: "2–4",
+    time: "1 hr",
+    category: "Curries",
+    ingredients: [
+      "200 g (7 oz/1 cup) rice",
+      "1 knob of butter, plus a little more, for greasing",
+      "1 small onion, diced",
+      "1 garlic clove, grated",
+      "1 cm (½ in) ginger root, peeled and finely chopped",
+      "200 g (7 oz) minced (ground) beef",
+      "2 tbsp hot curry powder",
+      "1 tbsp garam masala",
+      "a few pinches of black pepper",
+      "1 tbsp tomato purée (paste)",
+      "400 g (14 oz) tin of tomatoes, chopped",
+      "1 tbsp ketchup",
+      "2 tbsp soy sauce",
+      "½ tsp Worcestershire sauce",
+      "50 g (2 oz) frozen peas",
+      "1 egg",
+      "100 g (3½ oz) mozzarella or similar mild cheese, grated",
+      "1 handful of crispy fried onions (optional)",
+      "beni shōga (red pickled ginger) or fukujin pickles, to taste"
+    ],
+    method: `Cook the rice. Preheat the oven to 180°C (350°F/gas 6) and butter a gratin dish or small baking dish about 20 cm (8 in) in diameter and at least 2.5 cm (1 in) deep.
+
+Melt the knob of butter in a frying pan (skillet) over a medium heat and add the onions. Cook for about 8 minutes until the onions soften and brown lightly, then add the garlic, ginger root and minced beef, and sauté for about 10 minutes, stirring occasionally, until the mixture has browned and cooked through. Stir in the spices and tomato purée and cook for another 2–3 minutes, stirring constantly. Add the tinned tomatoes, ketchup, soy sauce and Worcestershire sauce and cook for a further 10 minutes or so for all of the flavours to come together. Stir in the peas and remove from heat.
+
+Pack the rice into the bottom of the prepared dish in an even layer. Top with the curry, then use a spoon to make a little hollow in the curry and rice in the centre of the dish. Crack the egg into this hollow, then cover everything with cheese. Transfer to the oven and bake for 15–18 minutes until the cheese has melted and the egg white has set. Scatter over the fried onions, if using, and enjoy piping hot. Serve with plenty of pickles on the side.
+
+Notes:
+
+Meal for two with: Salad or similar; the Lightly Pickled Cucumbers with Garlic and Sesame Oil (page 47) are nice.
+
+Pair with: Lager or black tea.`
+  },
+  {
+    id: 415,
+    title: "Frying Pan Kebab Khashkhash",
+    author: "Adam Liaw",
+    book: "Tonight's Dinner",
+    serves: "4",
+    time: "1 hr 10 mins plus marinating",
+    category: "Lamb",
+    ingredients: [
+      "500 g (1 lb 2 oz) minced (ground) lamb",
+      "1 large green chilli, seeded and finely chopped",
+      "1 large red chilli, seeded and finely chopped",
+      "6 garlic cloves, crushed",
+      "1 teaspoon Aleppo pepper or hot paprika",
+      "1 teaspoon Aleppo seven-spice (al-bhar al-halabi) or garam masala",
+      "¼ teaspoon ground cinnamon",
+      "1 teaspoon salt, plus extra to season",
+      "¼ teaspoon freshly ground black pepper",
+      "¼ cup finely shredded parsley, plus extra leaves to serve",
+      "3 tablespoons olive oil, plus extra for oiling",
+      "8 large tomatoes",
+      "½ small red onion, finely sliced",
+      "½ teaspoon ground sumac",
+      "lemon wedges, to serve"
+    ],
+    method: `1. In a bowl, combine the lamb, chopped chillies, garlic, Aleppo pepper, seven-spice, cinnamon, salt, pepper, the shredded parsley and 2 tablespoons of the olive oil. Mix well by hand to combine, then press firmly into a small rectangular tray (or back into the same tray the lamb came in). Marinate in the fridge for at least 2 hours.
+
+2. Heat your oven to 200°C (390°F) fan-forced.
+
+3. Halve the tomatoes and remove any stalks. Place the tomatoes, cut side down, in a lightly oiled baking tray and roast for 45 minutes. Slip the skins off the tomatoes. In a bowl, crush the flesh with a fork, seasoning well with salt. Keep warm while you cook the kebabs.
+
+4. Remove the lamb mixture from the fridge and turn it out onto a cutting board, maintaining the rectangular shape. Cut into four thick kebabs.
+
+5. Heat a frying pan over a high heat and add the remaining 1 tablespoon of olive oil. Fry the kebabs on all sides for about 5 minutes until well browned and cooked through.
+
+6. Transfer the warm crushed tomatoes to a serving plate. Place the kebabs on top. Scatter with the onion, parsley leaves and the sumac. Serve with lemon wedges.
+
+Notes:
+
+Aleppo pepper is a bright red pepper powder used in Syrian cooking. Aleppo seven-spice is a spice blend that commonly includes ground ginger, allspice, black pepper, cardamom, nutmeg, cinnamon and cloves. The substitutions I've suggested will work just fine, though.`
+  },
+  {
+    id: 416,
+    title: "Lemongrass Pork Belly on Rice",
+    author: "Adam Liaw",
+    book: "Tonight's Dinner",
+    serves: "4",
+    time: "25 mins plus marinating",
+    category: "Pork",
+    ingredients: [
+      "500 g (1 lb 2 oz) pork belly, skin removed, cut into 1 cm (½ in) wide strips",
+      "vegetable oil, for brushing (as needed)",
+      "Marinade:",
+      "½ small brown onion, finely diced",
+      "3 garlic cloves, roughly chopped",
+      "1 lemongrass stem, trimmed and finely chopped",
+      "1 tablespoon sugar",
+      "1 tablespoon fish sauce",
+      "1 tablespoon vegetable oil",
+      "1 teaspoon dark soy sauce",
+      "¼ teaspoon freshly ground black pepper",
+      "Nuoc cham:",
+      "1 red bird's eye chilli, roughly chopped",
+      "2 garlic cloves, roughly chopped",
+      "juice of 1 lemon",
+      "1 tablespoon white vinegar",
+      "2 teaspoons sugar, or to taste",
+      "1–2 tablespoons fish sauce, or to taste",
+      "To serve:",
+      "cooked white rice",
+      "4 eggs, fried",
+      "1 Lebanese (short) cucumber, sliced",
+      "1 tomato, sliced",
+      "coriander (cilantro) sprigs",
+      "mint leaves",
+      "lime wedges"
+    ],
+    method: `1. Combine the marinade ingredients in a press-seal bag or bowl and add the pork belly. Seal or cover, then marinate for at least 1 hour, but preferably overnight.
+
+2. Heat a barbecue grill or chargrill pan over a high heat and grill the pork belly for about 3 minutes on each side until just cooked through. Brush or drizzle the meat with a little oil during cooking as needed.
+
+3. For the nuoc cham, pound the chilli and garlic to a coarse paste in a mortar and pestle. Add the lemon juice, vinegar, sugar and fish sauce and mix to combine, then dilute with a few tablespoons of cold water, to taste.
+
+4. Serve the grilled pork on the rice, topping each serve with a fried egg, some sliced cucumber and tomato, some herbs, a good drizzle of the nuoc cham and a lime wedge.
+
+Notes:
+
+If you don't have lemongrass, just leave it out. I know that might sound a little weird, given that this dish is called 'lemongrass pork belly' – but honestly, it will still taste great without it.`
+  },
+  {
+    id: 417,
+    title: "Japanese Curry Sausages",
+    author: "Adam Liaw",
+    book: "Tonight's Dinner",
+    serves: "4",
+    time: "30 mins",
+    category: "Curries",
+    ingredients: [
+      "2 teaspoons vegetable oil",
+      "8 thick pork or beef sausages",
+      "80 g (2¾ oz) butter",
+      "2 large brown onions, sliced",
+      "80 g (2¾ oz) plain (all-purpose) flour",
+      "2 tablespoons curry powder",
+      "2 tablespoons garam masala",
+      "6 cups (1.5 litres/51 fl oz) chicken stock, plus extra if needed",
+      "2 tablespoons tomato sauce (ketchup)",
+      "1 teaspoon worcestershire sauce",
+      "2 tablespoons dark soy sauce",
+      "2 teaspoons fish sauce",
+      "1 apple, peeled and grated",
+      "cooked rice, to serve",
+      "pickled cocktail onions, to serve"
+    ],
+    method: `1. Heat a large frying pan over a low–medium heat and add the oil and sausages. Cook the sausages, turning frequently, for about 10 minutes until cooked through.
+
+2. While the sausages are cooking, heat a large saucepan over a medium heat and add the butter and onion. Fry the onion for about 5 minutes until fragrant and softened. Stir in the flour to form a roux, then cook for a further few minutes until it turns a light brown colour. Add the curry powder and garam masala and stir until combined with the roux. When the roux is fragrant, add the stock a little at a time, stirring until a smooth sauce develops. You can add more stock or water if it becomes too thick.
+
+3. Add the tomato sauce, worcestershire sauce, soy sauce, fish sauce and grated apple, then simmer for about 15 minutes, stirring occasionally until the sauce is smooth and fragrant. Taste and adjust the seasoning as required.
+
+4. Transfer the curry sauce to a serving dish and place the sausages on top. Serve with rice and pickled cocktail onions.
+
+Notes:
+
+If using a packet of Japanese curry roux, just boil your chosen vegetables (potato, carrot and onion are common) in a large saucepan but don't drain them. Finely chop the roux and stir it into the vegetable cooking water to make a sauce. Add the cooked sausages and serve.`
+  },
+  {
+    id: 418,
+    title: "Pouding Chômeur",
+    author: "Adam Liaw",
+    book: "Tonight's Dinner",
+    serves: "8",
+    time: "1 hr plus chilling",
+    category: "Dessert",
+    ingredients: [
+      "3 cups (450 g/1 lb) plain (all-purpose) flour",
+      "2 tablespoons baking powder",
+      "½ cup (115 g/4 oz) caster (superfine) sugar",
+      "1 teaspoon salt",
+      "125 g (4½ oz) butter, cold and cubed",
+      "450 ml (15 fl oz) milk",
+      "1 teaspoon natural vanilla extract",
+      "thick cream or vanilla ice cream, to serve",
+      "Brown sugar syrup:",
+      "400 g (14 oz) soft brown sugar",
+      "1½ cups (375 ml/12½ fl oz) water",
+      "25 g (1 oz) butter",
+      "1 teaspoon natural vanilla extract"
+    ],
+    method: `1. For the brown sugar syrup, combine the sugar and water in a saucepan and simmer for about 3 minutes, then stir the butter and vanilla through. Set aside.
+
+2. Mix the flour, baking powder, sugar and salt together in a large bowl. Rub the butter into the flour to form coarse crumbs, then make a well in the centre and add the milk and vanilla. Fold the milk into the dry ingredients to produce a lumpy batter.
+
+3. Lightly grease a 24 cm (9½ in) round baking dish or similar (capacity about 10 cups/2.5 litres/85 fl oz). Pour the batter into the dish and refrigerate for at least 30 minutes.
+
+4. Heat your oven to 190°C (375°F) fan-forced. Pour the syrup over the batter and bake for 30 minutes until the surface is golden and the batter cooked through.
+
+5. Stand for 10 minutes, then serve warm, with cream or ice cream.
+
+Notes:
+
+You can add a drizzle of maple syrup over the top of the pudding if you like, but I like the simplicity of the brown sugar caramel that forms in the base. Plenty of good-quality cream or ice cream is a must.`
+  },
+  {
+    id: 419,
+    title: "Sour Cream & Pecan Cheesecake",
+    author: "Adam Liaw",
+    book: "Tonight's Dinner",
+    serves: "8",
+    time: "1 hr 45 mins plus chilling",
+    category: "Cakes",
+    ingredients: [
+      "Biscuit base:",
+      "300 g (10½ oz) digestive biscuits",
+      "1 cup (100 g/3½ oz) pecans",
+      "120 g (4½ oz) butter, melted",
+      "1 teaspoon sea salt",
+      "Filling:",
+      "500 g (1 lb 2 oz) cream cheese, softened",
+      "300 g (10½ oz) sour cream",
+      "100 g (3½ oz) caster (superfine) sugar",
+      "3 eggs",
+      "1 teaspoon vanilla bean paste"
+    ],
+    method: `1. For the biscuit base, line the base of a 22 cm (8¾ in) springform tin with baking paper. Pulse the biscuits to a coarse powder in a food processor, then add the pecans and pulse until coarsely chopped. Remove to a bowl and mix the butter and salt through. Press the mixture into the springform tin to form a base and sides, then refrigerate for 30 minutes.
+
+2. Heat your oven to 160°C (320°F) conventional. Clean out the food processor, then process the filling ingredients until smooth and combined. Pour the filling into the crust and bake for 1 hour.
+
+3. Remove from the oven and cool in the tin, then refrigerate the cheesecake overnight for the filling to set and develop a more dense and creamy texture.
+
+4. Slice to serve.
+
+Notes:
+
+This cheesecake has a very thick crust, both on the base and sides – which is I think the key to a great cheesecake. If you find that the crust extends too far above the filling (which is likely), I'd suggest not cutting it off, but instead pushing it on top of the baked filling like a crumble.`
+  },
+  {
+    id: 420,
+    title: "Hojicha Cheesecake",
+    author: "Helen Goh",
+    book: "Baking and the Meaning of Life",
+    serves: "10–12",
+    time: "1 hr 15 mins plus cooling",
+    category: "Cakes",
+    ingredients: [
+      "15 g hojicha powder",
+      "1 teaspoon vanilla extract",
+      "300 ml thickened (double) cream, at room temperature",
+      "600 g cream cheese, at room temperature",
+      "200 g caster sugar",
+      "¼ teaspoon fine sea salt",
+      "20 g plain flour",
+      "10 g unsweetened cocoa powder (preferably Dutch-processed)",
+      "4 eggs, at room temperature, lightly beaten"
+    ],
+    method: `1. Preheat the oven to 200°C fan-forced. Press 2 large sheets (about 40 cm) of baking paper in a cross-like formation into a high-sided 20 cm round cake tin (preferably with a removable base). There will be a generous overhang – this is as it should be.
+
+2. Place the hojicha powder in a medium bowl. Add the vanilla, then slowly whisk in the cream by hand until it is smooth and combined. Be careful not to whisk too vigorously; you want the mixture to be lump-free but not to thicken too much. Set it aside for now.
+
+3. Combine the cream cheese, sugar and salt in the bowl of an electric mixer fitted with the paddle attachment and beat on medium–low speed, until smooth and creamy, about 2 minutes. Sift the flour and cocoa into the bowl and mix on low speed just to combine. Add the lightly beaten eggs, about one-quarter at a time, and beat on medium speed, scraping down the base and sides of the bowl regularly until the eggs are fully incorporated. Finally, add the hojicha cream mixture and beat on low until combined.
+
+4. Pour the batter through a fine-mesh sieve into the prepared tin. Gently tap the tin a few times on the countertop to remove any air bubbles, then bake on the middle rack of the oven for about 45 minutes, until slightly puffed up and golden brown, but still a little wobbly in the centre. Remove the cake from the oven and cool in the tin on a wire rack for 2–3 hours, until it is at room temperature. The cheesecake can be eaten at room temperature or cold (see Serving tip). Either way, cut it with a hot knife (dipped in hot water, then wiped dry with a tea towel) for lovely clean slices.
+
+Notes:
+
+Serve the cheesecake at room temperature or refrigerate and serve cold. It will be slightly denser when chilled, but no less delicious.`
+  }
+];
 
 
 const CUISINE_META = {
@@ -12217,7 +14964,14 @@ const CUISINE_META = {
   "Simon Bajada":        { cuisine: "Baltic",             flag: "🌲" },
   "Tama Carey":          { cuisine: "Sri Lankan",         flag: "🇱🇰" },
   "Emma Warren":         { cuisine: "Spanish",            flag: "🇪🇸" },
-  "Helen Goh":           { cuisine: "Australian",         flag: "🇦🇺" }
+  "Helen Goh":           { cuisine: "Australian",         flag: "🇦🇺" },
+  "Alison Roman": { cuisine: "American", flag: "🇺🇸" },
+  "José Pizarro": { cuisine: "Spanish", flag: "🇪🇸" },
+  "Anastasia Miari": { cuisine: "Greek", flag: "🇬🇷" },
+  "Broadsheet": { cuisine: "Italian", flag: "🇮🇹" },
+  "Sami Tamimi": { cuisine: "Palestinian", flag: "🇵🇸" },
+  "DK": { cuisine: "International", flag: "🌍" },
+  "Tim Anderson": { cuisine: "Japanese", flag: "🇯🇵" }
 };
 
 const RECIPE_SUMMARIES = {
@@ -12564,6 +15318,76 @@ const RECIPE_SUMMARIES = {
   346: "Featherlight sponge squares folded like napkins around fresh blackberry lime jam and whipped white chocolate cream.",
   347: "A showstopper of no-churn hazelnut praline ice cream on chocolate cake, cloaked in Italian meringue with warm chocolate sauce.",
   348: "A gluten-free layered carrot cake built on buckwheat flour and ground almonds, iced with brown sugar cream cheese and buckwheat praline.",
+  349: "A springform quiche with grated, salted and squeezed zucchini, onion, feta and greens in a deep, wholemeal crust.",
+  350: "A peppery parmesan and cornmeal crust, pressed rather than rolled, holding jammy garlicky tomatoes and capers.",
+  351: "Maple syrup boiled until it caramelises, then set into a custard in a buttery pressed crust, for a pumpkin pie without the pumpkin.",
+  352: "A cocoa crust filled with dark and milk chocolate, honey and sour cream: easy, glossy and well balanced.",
+  353: "A big shared bowl of silky chocolate pudding, set with egg yolks and cornflour and topped with flaky salt.",
+  354: "A tall, fuzzy coconut and buttermilk cake, sliced into layers, filled with salty vanilla frosting and coated in toasted coconut.",
+  355: "A cross between buttercream and cream cheese frosting: rich, salty and spreadable, and good on almost any cake.",
+  356: "Butter, icing sugar, melted chocolate and sour cream beaten into a light, bittersweet and effortless chocolate frosting.",
+  357: "A flaky butter crust with a little wholemeal, spelt or rye flour for nuttiness, made for savoury galettes and quiches.",
+  358: "Egg yolk and butter dough with sprinkles, pressed into a cake tin and baked flat, then cut into birthday-cake wedges.",
+  359: "Buttery, crumbly shortbread coins rolled in egg wash and sugar for crisp edges and finished with flaky salt.",
+  360: "Crumbly walnut and cinnamon cookies rolled in cinnamon sugar, somewhere between shortbread and a Mexican wedding cookie.",
+  361: "A sturdy, nutty shortbread made in the food processor, pressed into a tin and cut into thin wedges while warm.",
+  362: "Oxtail browned in lard and braised with Palo Cortado sherry, smoked pimentón and tomato until it falls off the bone.",
+  363: "Leftover braised oxtail folded through a nutty béchamel, then crumbed and fried into crisp croquetas.",
+  364: "Pork fillet rolled around serrano ham and melting cheese, crumbed and fried, served with mustard mayo and chips.",
+  365: "Ribs marinated overnight in oregano, garlic, lemon and white wine, then roasted until dark, caramelised and tender.",
+  366: "A one-pot roast chicken with anchovy-garlic butter under the skin, over rice cooked with cumin, orange and apricots.",
+  367: "Short vermicelli cooked in a mackerel-bone stock with tomato, onion and garlic, topped with crisp-skinned mackerel fillets.",
+  368: "An Easter soup of chickpeas, white beans and spinach with salt cod meatballs and quartered eggs.",
+  369: "Sardines smoked over lavender and rosemary, served with chilled tomato salmorejo, egg and lemon thyme croutons.",
+  370: "Roasted beetroot, blood orange, pomegranate and bitter leaves with goat's cheese and a sharp membrillo dressing.",
+  371: "A Moorish-style Lenten stew thickened with a fried bread and almond paste, served with manchego toasts.",
+  372: "A loaf-tin semifreddo of eggs, cream and Pedro Ximénez sherry, folded with honeyed walnuts.",
+  373: "Fresh anchovies baked with oregano, red pepper, whole garlic and lemon, served the Volos way with bread.",
+  374: "A pastry-free Corfiot pie of grated courgette, herbs, yoghurt, feta and oats, with a spicy kick.",
+  375: "Crisp fritters of whitebait, grated tomato and onion, beer, cheese and spearmint, fried in batches.",
+  376: "Shell-on king prawns layered with feta, mint and sliced tomato, baked in olive oil until saucy.",
+  377: "Butter beans simmered, then baked in a tomato sauce with spearmint, red pepper and chilli.",
+  378: "Peas and potatoes braised in plenty of olive oil with garlic, pepper and tomato, mopped up with bread.",
+  379: "A Cretan Easter roast: lamb studded with garlic over potatoes, in an orange juice, honey and mustard bath.",
+  380: "Crawfish cooked in a grated tomato broth, then orzo stirred in until it absorbs the stock like a risotto.",
+  381: "Soft, spiced orange and cognac biscuits soaked in honey syrup and finished with chopped walnuts.",
+  382: "Crunched-up filo baked in an orange yoghurt batter, then doused in orange syrup.",
+  383: "A spinach and ricotta pasta roll poached in a tea towel and served in a slow-cooked silverside and cream sauce.",
+  384: "Friulian potato gnocchi tossed through browned butter, parmesan and pecorino, finished with roasted pistachios.",
+  385: "Tagliolini with cherry tomato, chilli and garlic, bound with a bright steamed zucchini and mint puree.",
+  386: "Cold peas and farro with herbs, cucumber, celery and shallot, dressed with a sharp mustard vinaigrette and salted ricotta.",
+  387: "A light potato focaccia with a crunchy top, served with whipped buffalo ricotta and sticky sweet-and-sour eggplant caponata.",
+  388: "Slow-cooked milk rice with vanilla, topped with fig puree, dried figs, toasted coconut and lime-leaf powder.",
+  389: "A hazelnut gelato parfait frozen in a loaf tin, sliced and finished with warm chocolate gianduja and crushed hazelnuts.",
+  390: "A tart fresh raspberry granita scooped over fior di latte gelato.",
+  391: "A light tiramisu with Italian meringue folded into the mascarpone, and Strega and Sambuca for an aniseed edge.",
+  392: "A thick Palestinian frittata of courgette, leek, peas, herbs and eggs, flipped and served with lemon and sour cream.",
+  393: "Roasted spiced chickpeas piled on a coriander tahini sauce, like a deconstructed hummus.",
+  394: "Blanched broccoli folded through labneh with herbs and chilli, topped with garlic oil, fried garlic and sumac.",
+  395: "Roughly crushed broad beans and peas with herbs and chilli, topped with goat's cheese and a preserved lemon salsa.",
+  396: "Rice with green and red lentils and warm spices, turned out and topped with a roasted onion and sumac salsa.",
+  397: "Whole young broad beans braised with onion and garlic, then finished with chopped lemon, zest and coriander.",
+  398: "A raw, vegan summer kubbeh of bulgur, ripe tomato and mint, eaten wrapped in lettuce leaves like a taco.",
+  399: "Sweet potato and bulgur shells stuffed with sumac onions, fried until crisp and served with a green chilli salsa.",
+  400: "A fudgy tahini and coffee brownie with cardamom, baked in a pan and dotted with halva.",
+  401: "An oil-based bundt of Granny Smith apple, walnuts and warm spices, finished with a lemon glaze.",
+  402: "Soft ma'akaroon of ground pistachio and almond with preserved lemon, honey and mastic, rolled in icing sugar.",
+  404: "A main-meal quinoa salad with prawns, edamame, cucumber, radish and toasted seeds in a ginger, lime and sesame dressing.",
+  405: "A slow-cooked French bean stew with duck legs, Toulouse sausage and salt pork under a golden breadcrumb crust.",
+  406: "Step-by-step potato gnocchi: bake the potatoes whole so the dough stays dry, then rice, knead, shape and boil.",
+  408: "Cod, chickpeas and cherry tomatoes roasted in a ginger and turmeric oil, with spinach, sugar snaps, yoghurt and lime.",
+  409: "Tall, fluffy pancakes made from a meringue-lightened batter and steam-fried over a low heat.",
+  410: "Sardines grilled until blistered and spooned with a warm nduja, garlic, lemon and honey dressing.",
+  411: "Charred, cooked octopus tossed in a wasabi, mirin and sake marinade with okra for the slippery texture of the raw original.",
+  412: "A thick ribeye crusted in black pepper, sliced and tossed through a garlic, soy, honey and butter pan sauce.",
+  413: "Chicken thigh marinated in garlic, ginger and white wine, coated in a seasoned cornflour and potato starch mix and deep-fried.",
+  414: "Rice topped with a beef keema curry, a baked egg and melted cheese, served with pickles.",
+  415: "A Syrian lamb kebab shaped in a tray and pan-fried, served on roasted, crushed tomatoes with sumac onion.",
+  416: "Grilled lemongrass pork belly on rice with a fried egg, fresh vegetables, herbs and nuoc cham.",
+  417: "Sausages in a dark Japanese-style curry roux sauce with apple, served with rice and pickled onions.",
+  418: "A Quebec batter pudding baked under a brown sugar syrup, served warm with cream or ice cream.",
+  419: "A baked cheesecake with sour cream, in a thick digestive and pecan crust.",
+  420: "A hojicha-spiked Basque cheesecake: smoky, toasty tea with a little cocoa in a rich, creamy, deeply golden bake.",
 };
 
 // Build ingredient → recipe map
@@ -13005,7 +15829,14 @@ const AUTHOR_META = {
   "Simon Bajada":       { initials:"SB", color:"#4A6B8A", bg:"rgba(74,107,138,0.12)", desc:"An Australian food writer and photographer living in Stockholm. Baltic maps the rye, dairy, forest and preserving traditions of Estonia, Latvia and Lithuania." },
   "Tama Carey":         { initials:"TC", color:"#CC7A22", bg:"rgba(204,122,34,0.12)", desc:"Chef at Sydney's Lankan Filling Station. Lanka Food is Sri Lankan cooking taken seriously: two curry powders, coconut everywhere, and heat that is built rather than added." },
   "Emma Warren":        { initials:"EW", color:"#A63A3A", bg:"rgba(166,58,58,0.12)",  desc:"Spanish home cooking from a cook who learned it in Catalan and Balearic kitchens. Spanish at Home is sofrit, picada and long braises, the foundations rather than the flourishes." },
-  "Helen Goh":          { initials:"HG", color:"#B0583F", bg:"rgba(176,88,63,0.12)", desc:"Ottolenghi's long-time pastry collaborator and co-author of Sweet, writing from Melbourne and London. Baking and the Meaning of Life is baking as an act of giving, remembering and belonging, with the precision to back it up." }
+  "Helen Goh":          { initials:"HG", color:"#B0583F", bg:"rgba(176,88,63,0.12)", desc:"Ottolenghi's long-time pastry collaborator and co-author of Sweet, writing from Melbourne and London. Baking and the Meaning of Life is baking as an act of giving, remembering and belonging, with the precision to back it up." },
+  "Alison Roman": { initials:"AR", color:"#C2563A", bg:"rgba(194,86,58,0.12)", desc:"Sweet Enough is a dessert book for people who like their sweets salty, tangy and not too sugary. Pies, tarts, cookies and tall cakes, with savoury tarts and quiches slipped in." },
+  "José Pizarro": { initials:"JP", color:"#B5482F", bg:"rgba(181,72,47,0.12)", desc:"Chef and restaurateur from Extremadura, cooking in London. Andalusia is a trip from Seville to Aracena: sherry-braised oxtail, croquetas, ribs and salmorejo." },
+  "Anastasia Miari": { initials:"AM", color:"#2F6F9F", bg:"rgba(47,111,159,0.12)", desc:"Yiayia gathers time-perfected recipes from Greece's grandmothers, village by village. Beans, greens, fish and sweets cooked the way they have always been cooked." },
+  "Broadsheet": { initials:"BS", color:"#3E7C59", bg:"rgba(62,124,89,0.12)", desc:"The Broadsheet Italian Cookbook collects recipes from the best Italian restaurants and chefs in Australia, each credited to the kitchen it came from." },
+  "Sami Tamimi": { initials:"ST", color:"#8A6A2E", bg:"rgba(138,106,46,0.12)", desc:"Co-author of Jerusalem and Falastin, cooking solo. Boustany updates the Palestinian classics of his childhood: kubbeh, mejadra, tahini and date sweets." },
+  "DK": { initials:"DK", color:"#5A6B7A", bg:"rgba(90,107,122,0.12)", desc:"You Can Cook Everything is a compilation guide from the publisher DK, with step-by-step technique pages and tested everyday dishes, so it has no single author." },
+  "Tim Anderson": { initials:"TA", color:"#B23A48", bg:"rgba(178,58,72,0.12)", desc:"MasterChef winner and former English teacher in Kyushu. Your Home Izakaya brings Japanese pub food home: fried chicken, grilled things and carbs for the end of the night." }
 };
 
 // ══════════════════════════════════════════════════════
